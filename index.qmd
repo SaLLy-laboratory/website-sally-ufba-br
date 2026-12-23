@@ -1,6 +1,6 @@
 ---
-pagetitle: "Statistical Learning Laboratory, UFBA"
-description: "Grupo de pesquisa da UFBA em estatística, ciência de dados e inteligência artificial: pesquisa, formação e consultoria."
+pagetitle: "Statistical Learning Laboratory"
+description: "Centro de pesquisa, formação e consultoria em estatística, ciência de dados e inteligência artificial."
 image: assets/img/brand/logo-sally-social.png
 listing:
   - id: chart
@@ -30,7 +30,7 @@ listing:
 <h1 class="hero-h1">Transformando dados em conhecimento</h1>
 ```
 
-[O Statistical Learning Laboratory (SaLLy) é um grupo de pesquisa da Universidade Federal da Bahia, coordenado pelo Prof. Paulo Canas Rodrigues. Desenvolvemos métodos de estatística, ciência de dados e inteligência artificial, formamos estudantes e ajudamos instituições a usar melhor os seus dados.]{.lead}
+[O Statistical Learning Laboratory (SaLLy) é um centro de pesquisa, formação e consultoria em estatística, ciência de dados e inteligência artificial. Reúne o grupo de pesquisa liderado pelo Prof. Paulo Canas Rodrigues e os seus principais colaboradores e estudantes.]{.lead}
 
 ::: {.actions}
 [Conheça nossa pesquisa](research/index.qmd){.btn-sally}

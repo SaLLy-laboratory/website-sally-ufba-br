@@ -1,6 +1,6 @@
 ---
-pagetitle: "Statistical Learning Laboratory, Federal University of Bahia"
-description: "A research group at the Federal University of Bahia in statistics, data science and artificial intelligence: research, training and consultancy."
+pagetitle: "Statistical Learning Laboratory"
+description: "A hub for research, training and consultancy in statistics, data science and artificial intelligence."
 image: ../assets/img/brand/logo-sally-social.png
 listing:
   - id: chart
@@ -30,7 +30,7 @@ listing:
 <h1 class="hero-h1">Transforming data into knowledge</h1>
 ```
 
-[The Statistical Learning Laboratory (SaLLy) is a research group at the Federal University of Bahia, Brazil, led by Prof. Paulo Canas Rodrigues. We develop methods in statistics, data science and artificial intelligence, we train students, and we help institutions make better use of their data.]{.lead}
+[The Statistical Learning Laboratory (SaLLy) is a hub for research, training and consultancy in statistics, data science and artificial intelligence. It brings together the research group led by Prof. Paulo Canas Rodrigues and its main collaborators and students.]{.lead}
 
 ::: {.actions}
 [See our research](research/index.qmd){.btn-sally}
