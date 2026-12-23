@@ -1,5 +1,5 @@
 ---
-pagetitle: "Statistical Learning Laboratory, UFBA"
+pagetitle: "Statistical Learning Laboratory"
 description: "Grupo de pesquisa da UFBA em estatística, ciência de dados e inteligência artificial: pesquisa, formação e consultoria."
 image: assets/img/brand/logo-sally-social.png
 listing:

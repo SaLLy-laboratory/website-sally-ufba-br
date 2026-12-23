@@ -1,5 +1,5 @@
 ---
-pagetitle: "Statistical Learning Laboratory, Federal University of Bahia"
+pagetitle: "Statistical Learning Laboratory"
 description: "A research group at the Federal University of Bahia in statistics, data science and artificial intelligence: research, training and consultancy."
 image: ../assets/img/brand/logo-sally-social.png
 listing:
