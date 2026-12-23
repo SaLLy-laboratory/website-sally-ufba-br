@@ -1,0 +1,10 @@
+---
+title: "Hasnain Iftikhar e Paulo Canas Rodrigues editam número especial da revista Stats"
+date: 2026-12-01
+description: "Previsão de séries temporais com modelos estatísticos, aprendizado de máquina, deep learning e modelos fundacionais."
+categories: [Pesquisa, Publicações]
+---
+
+Os membros do SaLLy Hasnain Iftikhar e Paulo Canas Rodrigues são editores convidados do número especial *Advances in Time Series Analysis and Forecasting: Statistical, Machine Learning, Deep Learning, and Foundation Models* da revista *Stats* (MDPI).
+
+O número especial recebe artigos sobre análise e previsão de séries temporais até 25 de maio de 2027. Veja a [página do número especial](https://www.mdpi.com/journal/stats/special_issues/58CTG29K93) e a área de [previsão de séries temporais](../../../research/forecasting.qmd).

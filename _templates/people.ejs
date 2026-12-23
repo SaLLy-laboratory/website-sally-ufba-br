@@ -1,0 +1,51 @@
+```{=html}
+<%
+const P = (typeof templateParams !== 'undefined' && templateParams) ? templateParams : {};
+const lang = P.lang || 'pt', root = P.root || '';
+const L = lang === 'en'
+  ? {email:'Email', website:'Website', cv:'CV', none:'No one listed yet.', leads:'Leads', lead:'Lead', and:'and'}
+  : {email:'E-mail', website:'Site', cv:'CV', none:'Ninguém listado ainda.', leads:'Coordena', lead:'Coordenação', and:'e'};
+// the eight research areas: name and page (keep in step with publications.ejs and director.ejs)
+const TH = lang === 'en'
+  ? {forecasting:['Time series forecasting','forecasting'], ml:['Machine learning','machine-learning'], deeplearning:['Deep learning and AI','deep-learning'], genai:['Generative AI','generative-ai'], bigdata:['Big data','big-data'], spatiotemporal:['Spatio-temporal modelling','spatio-temporal'], genetics:['Statistical genetics','genetics'], sports:['Sports analytics','sports-analytics']}
+  : {forecasting:['Previsão de séries temporais','forecasting'], ml:['Aprendizado de máquina','machine-learning'], deeplearning:['Deep learning e inteligência artificial','deep-learning'], genai:['IA generativa','generative-ai'], bigdata:['Big data','big-data'], spatiotemporal:['Modelagem espaço-temporal','spatio-temporal'], genetics:['Estatística genética','genetics'], sports:['Análise esportiva','sports-analytics']};
+// country of origin as small flags next to the name (field origin: a code, or a list of codes)
+const CN = lang === 'en'
+  ? {BR:'Brazil',PT:'Portugal',PE:'Peru',NG:'Nigeria',TD:'Chad',MU:'Mauritius',IR:'Iran',PK:'Pakistan',PL:'Poland',ID:'Indonesia',KE:'Kenya',CU:'Cuba',CO:'Colombia',CM:'Cameroon',RW:'Rwanda',ZA:'South Africa',ZW:'Zimbabwe',SZ:'Eswatini',DE:'Germany',FR:'France',IT:'Italy',ES:'Spain',GB:'United Kingdom',US:'United States',AR:'Argentina',CL:'Chile',MX:'Mexico',GH:'Ghana',ET:'Ethiopia',SN:'Senegal',UG:'Uganda',TZ:'Tanzania',AO:'Angola',MZ:'Mozambique',CV:'Cabo Verde',IN:'India',CN:'China',PH:'Philippines'}
+  : {BR:'Brasil',PT:'Portugal',PE:'Peru',NG:'Nigéria',TD:'Chade',MU:'Maurício',IR:'Irã',PK:'Paquistão',PL:'Polônia',ID:'Indonésia',KE:'Quênia',CU:'Cuba',CO:'Colômbia',CM:'Camarões',RW:'Ruanda',ZA:'África do Sul',ZW:'Zimbábue',SZ:'Essuatíni',DE:'Alemanha',FR:'França',IT:'Itália',ES:'Espanha',GB:'Reino Unido',US:'Estados Unidos',AR:'Argentina',CL:'Chile',MX:'México',GH:'Gana',ET:'Etiópia',SN:'Senegal',UG:'Uganda',TZ:'Tanzânia',AO:'Angola',MZ:'Moçambique',CV:'Cabo Verde',IN:'Índia',CN:'China',PH:'Filipinas'};
+const flags = it => { let o = it.origin || []; if (typeof o === 'string') o = o.split(/[\s,\/]+/); o = o.filter(Boolean).map(c => c.toUpperCase());
+  return o.length ? ' <span class="flags">' + o.map(c => '<img class="flag" src="' + root + 'assets/img/flags/' + c.toLowerCase() + '.svg" alt="' + (CN[c] || c) + '" title="' + (CN[c] || c) + '" width="20" height="15">').join('') + '</span>' : ''; };
+const LINKS = [['email',L.email],['website',L.website],['lattes','Lattes'],['orcid','ORCID'],['scholar','Google Scholar'],['linkedin','LinkedIn'],['researchgate','ResearchGate'],['cvlac','CvLAC'],['cv',L.cv]];
+const initials = n => n.split(' ').filter(w => w.length > 2 || w === n.split(' ')[0]).map(w => w[0]).slice(0,2).join('').toUpperCase();
+const join = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' ' + L.and + ' ' + a[a.length - 1];
+// research pages live in research/ (PT) and en/research/ (EN); P.research is the path from this page to that folder
+const rdir = P.research || 'research/';
+let list = items.slice();
+if (P.theme) list = list.filter(i => (i.themes || []).includes(P.theme) && i.group !== 'alumni');
+const rank = {director:0, leader:1, postdoc:2, phd:3, msc:4, undergrad:5, collaborator:6};
+const leadsHere = i => P.theme && (i.leads || []).includes(P.theme);
+if (P.theme) list.sort((a,b) => (leadsHere(b) - leadsHere(a)) || (rank[a.group]??9) - (rank[b.group]??9) || a.name.localeCompare(b.name));
+else list.sort((a,b) => a.name.localeCompare(b.name, 'pt'));
+%>
+<% if (list.length === 0) { %><p class="text-muted"><%= L.none %></p><% } %>
+<div class="people-grid<%= P.compact ? '' : ' with-bio' %>">
+<% for (const item of list) {
+     const role = lang === 'en' ? item.role_en : item.role_pt;
+     const bio = lang === 'en' ? item.bio_en : item.bio_pt;
+     const links = item.links || {};
+     const leads = (item.leads || []).filter(t => TH[t]); %>
+  <div class="person">
+    <% if (item.photo) { %><img class="ph" src="<%= root %>assets/img/people/<%= item.photo %>" alt="<%= item.name %>" loading="lazy" width="84" height="84"><% } else { %><div class="initials" aria-hidden="true"><%= initials(item.name) %></div><% } %>
+    <div>
+      <p class="nm"><%= item.name %><%= flags(item) %></p>
+      <p class="rl"><%= P.showRole ? [leadsHere(item) ? L.lead : role, item.institution].filter(Boolean).join(', ') : (item.institution || role) %></p>
+      <% if (!P.compact) { %>
+      <% if (leads.length) { %><p class="leads"><%= L.leads %>: <%= join(leads.map(t => '<a class="t-' + t + '" href="' + rdir + TH[t][1] + '.html"><span class="theme-dot"></span>' + TH[t][0] + '</a>')) %></p><% } %>
+      <% if (bio) { %><p class="bio"><%= bio %></p><% } %>
+      <div class="links"><% for (const [k, label] of LINKS) { if (links[k]) { %><a href="<%= k === 'email' ? 'mailto:' + links[k] : links[k] %>"><%= label %></a><% } } %></div>
+      <% } %>
+    </div>
+  </div>
+<% } %>
+</div>
+```

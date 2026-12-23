@@ -1,0 +1,10 @@
+---
+title: "SaLLy é laboratório associado do INCT em Democracia Digital"
+date: 2026-11-01
+description: "O SaLLy passa a integrar a rede do Instituto Nacional de Ciência e Tecnologia em Democracia Digital (INCT.DD)."
+categories: [Parcerias, Pesquisa]
+---
+
+O SaLLy é um dos laboratórios associados do Instituto Nacional de Ciência e Tecnologia em Democracia Digital (INCT.DD), coordenado pelo professor Wilson Gomes, da UFBA. Os INCTs são redes de pesquisa de longo prazo que reúnem pesquisadores e instituições em áreas estratégicas para o Brasil.
+
+Na fase 2025–2030, o INCT.DD reúne mais de 80 pesquisadores brasileiros e mais de 30 internacionais. Os membros do SaLLy Paulo Canas Rodrigues e Crysttian Paixão participam como pesquisadores, com experiência em estatística, ciência de dados, aprendizado estatístico e inteligência artificial. Veja a área de [big data](../../../research/big-data.qmd).

@@ -1,0 +1,40 @@
+---
+title: "2nd SaLLy Day: o poder da inteligência artificial"
+date: 2024-11-30
+place: "Evento online"
+description: "Aprendizado de máquina e suas fronteiras com a estatística, mesa-redonda sobre o papel da estatística na IA e minicurso de RAG com R e Python."
+image: ../assets/img/brand/card2ndsallyday.jpg
+---
+
+A segunda edição do SaLLy Day foi online, com transmissão ao vivo, e tratou da inteligência artificial e de suas aplicações.
+
+**Data:** 30 de novembro de 2024\
+**Local:** online
+
+[Livro de resumos (PDF)](../assets/docs/livro-de-resumos-2nd-sally-day.pdf){.btn-sally}
+[Programa preliminar (PDF)](../assets/docs/programa-preliminar-2nd-sally-day.pdf){.btn-sally-outline}
+
+## Programa
+
+| Horário | Atividade |
+|---|---|
+| 09h15–09h30 | Abertura |
+| 09h30–10h30 | Palestra de abertura: *Aprendizagem de máquina e as fronteiras com a Estatística e a Ciência de Dados*, Luciano Rebouças Oliveira (Instituto de Computação, UFBA) |
+| 10h30–10h45 | Intervalo |
+| 10h45–12h15 | Mesa-redonda: *O papel da Estatística na Inteligência Artificial*. Com Jorge Mendes (Universidade Nova de Lisboa), Júnia Ortiz (Senai Cimatec), Téo Calvo (Instituto Aaron Swartz) e Wagner Bonat (UFPR). Moderação: João Vítor Rocha (SaLLy) |
+| 12h15–14h00 | Almoço |
+| 14h00–17h15 | Minicurso: *Transforme seus PDFs em chatbots: um guia completo para RAG com R e Python*, Magno T. F. Severino (Insper) |
+| 17h30–18h30 | Sessão de pôsteres |
+| 18h30–18h45 | Encerramento e premiação |
+
+: {.programme}
+
+## Pôsteres
+
+Foram apresentados 14 pôsteres, com vídeo de 2 minutos cada, sobre temas como dados de contagem da malária, mortes violentas no Piauí, detecção de vazamentos em redes de água com deep learning, XGBoost para dados desbalanceados, IA explicável na indústria, detecção de Alzheimer e atividade de raios no Brasil. Os resumos estão no livro de resumos.
+
+## Comissões
+
+**Comissão organizadora:** João Vítor Rocha da Silva (presidente), Ana Caroline Pinheiro da Cruz, Ana Carolina Andrade, Augusto Perin, Beatriz Lopes, Carlos Senra, Jonatha Pimentel, Kim Leone Silva, Maria Andreina Moreira e Paulo Canas Rodrigues.
+
+**Comissão científica:** Paulo Canas Rodrigues (presidente), Crysttian Paixão, João Vítor Rocha da Silva, Olawale Awe, Rodrigo Bulhões e Valdério Anselmo Reisen.

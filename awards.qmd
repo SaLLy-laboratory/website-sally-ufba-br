@@ -1,0 +1,48 @@
+---
+title: "Prêmios e distinções"
+description: "Prêmios e distinções recebidos por membros do Statistical Learning Laboratory (SaLLy)."
+---
+
+Prêmios, distinções e reconhecimentos recebidos por membros do SaLLy e por trabalhos feitos no grupo. Conhece algum que falta? Escreva para [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+## 2026
+
+**1º lugar no Prêmio de Iniciação Científica da UFBA (PIBIC/PIBITI), categoria Multidisciplinar.** F. O. Silva, com o projeto *Data Science and Spatio-Temporal Modeling and Forecasting for Disasters*, orientado por Paulo Canas Rodrigues.
+
+## 2025
+
+**IBS Distinguished Lecture.** Paulo Canas Rodrigues foi convidado pela International Biometric Society (IBS) para proferir uma Distinguished Lecture: *From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI*.
+
+**ISI Service Award 2025.** Paulo Canas Rodrigues recebeu o prêmio de serviço do International Statistical Institute (ISI) por presidir o grupo de interesse especial do ISI em ciência de dados.
+
+**Highly Cited Papers da Web of Science.** Três artigos do grupo na revista *Mathematics* entraram na lista de artigos altamente citados da Web of Science: [previsão da inflação](https://doi.org/10.3390/math13071121) (Iftikhar et al., 2025), [previsão do preço do Bitcoin](https://doi.org/10.3390/math12233666) (Qureshi et al., 2024) e [previsão do preço do petróleo Brent](https://doi.org/10.3390/math11163548) (Iftikhar et al., 2023).
+
+**Menção honrosa no prêmio de melhor dissertação de mestrado da UFBA, Ciências Exatas e Naturais.** Kim Leone Silva, pela dissertação sobre análise e previsão de material particulado em Minas Gerais com modelos estatísticos, redes neurais e modelos híbridos, orientada por Paulo Canas Rodrigues.
+
+## 2024
+
+**1º lugar no prêmio de melhor dissertação de mestrado da UFBA, Ciências Exatas e Naturais.** Nayguel Costa, pela dissertação sobre *deep active learning* para classificação de fácies sísmicas, orientada por Paulo Canas Rodrigues e L. R. Oliveira.
+
+**1º lugar, melhor pôster do IX Encontro Baiano de Estatística (EBEST 2024).** Ana Caroline Pinheiro da Cruz, com um trabalho sobre previsão hierárquica de focos de queimadas no Brasil.
+
+**ASA Educational Ambassador 2024.** Paulo Canas Rodrigues foi escolhido Educational Ambassador de 2024 pelo Committee on International Relations in Statistics da American Statistical Association (ASA).
+
+## 2023
+
+**3º lugar, melhor pôster do 1st SaLLy Day (empate).** Arthur Rios de Azevedo, com *MDM: desenvolvimento de pacote e aplicações*, e João Vítor Rocha da Silva, com um trabalho sobre eficiência na NBA com aprendizado de máquina e análise de séries temporais.
+
+## 2022
+
+**Prêmio de artigo de destaque, Crop Science Society of America (dezembro de 2022).** CSSA Division Outstanding Paper Award para o artigo de Rodrigues et al., *Crop Science*, 2021 ([doi:10.1002/csc2.20476](https://doi.org/10.1002/csc2.20476)). O prêmio considera o avanço do conhecimento, a clareza, a originalidade e o impacto do trabalho.
+
+**2º melhor pôster, 4th Conference on Statistics and Data Science (1 a 3 de dezembro de 2022).** Silva, J. V. R. e Rodrigues, P. C.: *Different faces of defense: studying the National Basketball Association's (NBA) defensive positions*.
+
+**3º melhor pôster, 4th Conference on Statistics and Data Science (1 a 3 de dezembro de 2022).** Solci, C. C., Reisen, V. A. e Rodrigues, P. C.: *Robust local bootstrap for stationary time series with missing data*.
+
+## 2021
+
+**1º lugar, IASC Data Analysis Competition 2021 (maio de 2021).** Pimentel, J., Bulhões, R., Mesquita, V. e Rodrigues, P. C.: *Spatio-temporal modelling of Brazilian wildfires*. International Association for Statistical Computing ([resultado](https://iasc-isi.org/2021/05/26/results-of-the-iasc-data-analysis-competition-2021/)).
+
+## 2019
+
+**Melhor artigo, ICW-Telkomnika (19 e 20 de novembro de 2019).** Sulandari, W., Subanar, Suhartono, Utami, H., Lee, M. H. e Rodrigues, P. C.: *SSA-based hybrid forecasting models and applications*. 2nd International Conference and Workshop on Telecommunication, Computing, Electrical, Electronics and Control.

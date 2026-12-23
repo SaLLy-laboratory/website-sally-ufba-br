@@ -1,0 +1,18 @@
+---
+title: "Notícias"
+description: "Notícias do Statistical Learning Laboratory (SaLLy): artigos, prêmios, palestras, cursos, visitas, eventos e pessoas."
+listing:
+  - id: all
+    contents: ../data/news.yml
+    template: ../_templates/news-list.ejs
+    sort: "date desc"
+    date-format: "YYYY-MM-DD"
+    template-params:
+      lang: pt
+      root: "../"
+---
+
+Tudo o que acontece no SaLLy: novos artigos, prêmios, palestras e seminários, cursos, visitas, eventos e pessoas que chegam ou defendem os seus trabalhos. Escolha um ano ou um assunto para filtrar a lista. Também publicamos novidades no [LinkedIn](https://www.linkedin.com/company/sally-ufba/) e no [Instagram](https://www.instagram.com/sally.laboratory/) do SaLLy.
+
+::: {#all}
+:::

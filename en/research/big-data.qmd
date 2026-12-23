@@ -1,0 +1,54 @@
+---
+title: "Big data"
+description: "Methods and applications for large volumes of data, with a focus on social media text."
+listing:
+  - id: team
+    contents: ../../data/people.yml
+    template: ../../_templates/people.ejs
+    template-params:
+      lang: en
+      root: "../../"
+      theme: bigdata
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs
+    template-params:
+      lang: en
+      theme: bigdata
+      max: 8
+---
+
+::: {.theme-row .t-bigdata}
+Big data are data sets that are too large, too fast or too varied for traditional methods. We develop methods and applications to extract information from these data, with a focus on text from social media and other sources.
+:::
+
+## What we study
+
+- Natural language processing: statistical and AI analysis of text from social media and other sources.
+- Data science with parallel processing of large volumes of data.
+- Computational modelling and simulation, for example in epidemiology and animal health.
+- Applied statistics and statistics education.
+
+## Where we apply it
+
+Digital democracy and public debate (SaLLy is an associated laboratory of the National Institute of Science and Technology in Digital Democracy), health, environment, e-commerce and education.
+
+## Team
+
+Team leader: Crysttian Paixão.
+
+::: {#team}
+:::
+
+## Recent publications
+
+::: {#pubs}
+:::
+
+[See all publications](../publications.qmd)
+
+Would you like to collaborate in this area? Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[All research areas](index.qmd)

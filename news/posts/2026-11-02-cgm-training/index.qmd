@@ -1,0 +1,10 @@
+---
+title: "SaLLy oferece treinamento em amostragem para auditoria à Controladoria de Salvador"
+date: 2026-03-03
+description: "Estatística e amostragem aplicadas à auditoria, para profissionais da CGM."
+categories: [Formação, Consultoria]
+---
+
+O SaLLy ofereceu um treinamento especializado em *Estatística e Amostragem Aplicadas à Auditoria*, conduzido pelo seu diretor, Paulo Canas Rodrigues, para profissionais da Controladoria Geral do Município de Salvador (CGM).
+
+O treinamento tratou do uso de métodos estatísticos e de técnicas de amostragem nos processos de auditoria, para apoiar decisões baseadas em dados, com mais eficiência e confiabilidade no setor público. Quer um treinamento para a sua equipe? Veja a página de [consultoria](../../../consultancy.qmd).

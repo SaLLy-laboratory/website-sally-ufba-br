@@ -1,0 +1,10 @@
+---
+title: "Luana Azevêdo starts a research stay at the University of Porto"
+date: 2026-09-01
+description: "A CAPES grant for seven months of research in Portugal, from September 2026 to March 2027."
+categories: [Students, Research]
+---
+
+Luana Lúcia Alves de Azevêdo, a SaLLy member and PhD student in the Graduate Programme in Statistics and Data Science (PGECD/UFBA), received a CAPES grant for a seven-month research stay, from September 2026 to March 2027.
+
+At the Faculty of Economics of the University of Porto, Luana works with Paula Brito and Paulo Teles on the project *Spatio-Temporal Analysis and Clustering of Interval Time Series for Environmental Data in Brazil*, about spatio-temporal analysis and clustering of interval time series with environmental data.

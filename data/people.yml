@@ -1,0 +1,1086 @@
+# SaLLy people / Pessoas do SaLLy
+# One record per person. The site builds all people lists from this file (PT and EN).
+# Um registro por pessoa. O site monta todas as listas de pessoas a partir deste arquivo.
+#
+# group: director | leader | postdoc | phd | msc | undergrad | collaborator | alumni
+# themes: forecasting | ml | deeplearning | genai | bigdata | spatiotemporal | genetics | sports
+# leads: the research areas a person coordinates (shown on the People page and the research pages)
+# country: two-letter code of the country where the person is based (BR, PT, DE, ...). The home page counts countries from this field.
+# origin: two-letter code of the person's country of origin, shown as a flag next to the name (a list for two, e.g. [CU, BR]).
+#         Flag files are in assets/img/flags/ (from flag-icons, MIT licence). Leave empty if not known.
+# photo: file name in assets/img/people/ (360x360 px). Leave empty to show initials.
+# check: note for the editors. It is NOT shown on the site. Delete it once confirmed.
+# Alumni also use: degree (degree_pt), year, thesis, now_pt, now_en. Alumni are the former members listed on the old site.
+# bios: position, institution and research interests only (no project, paper or thesis details).
+
+- id: paulo-canas-rodrigues
+  name: Paulo Canas Rodrigues
+  group: director
+  role_pt: Diretor e pesquisador principal
+  role_en: Director and principal investigator
+  institution: UFBA
+  country: BR
+  origin: [PT, BR]
+  photo: paulo-canas-rodrigues.jpg
+  themes: [forecasting, ml, deeplearning, genai, bigdata, spatiotemporal, genetics, sports]
+  leads: [genai]
+  bio_pt: Professor de Estatística e Ciência de Dados da Universidade Federal da Bahia (UFBA) e bolsista de produtividade do CNPq. Presidente da International Association for Statistical Computing (IASC), membro do Conselho do International Statistical Institute (ISI) e ex-presidente da International Society for Business and Industrial Statistics (ISBIS). Pesquisa previsão de séries temporais, aprendizado estatístico e inteligência artificial, com aplicações em meio ambiente, energia, saúde, agricultura e finanças.
+  bio_en: Professor of Statistics and Data Science at the Federal University of Bahia (UFBA), Brazil, and CNPq research productivity fellow. President of the International Association for Statistical Computing (IASC), Council Member of the International Statistical Institute (ISI) and Past President of the International Society for Business and Industrial Statistics (ISBIS). He works on time series forecasting, statistical learning and artificial intelligence, with applications in the environment, energy, health, agriculture and finance.
+  links: {email: paulocanas@gmail.com, website: 'https://www.paulocanas.org/', lattes: 'https://lattes.cnpq.br/0029960374321970', orcid: 'https://orcid.org/0000-0002-1248-9910', scholar: 'https://scholar.google.com/citations?user=KBtSLIEAAAAJ', linkedin: 'https://www.linkedin.com/in/paulocanas/', researchgate: 'https://www.researchgate.net/profile/Paulo-Rodrigues-42'}
+  check: IASC President and ISBIS Past President (President 2023-2025) confirmed online (IASC news, Jan 2026; ISI election page). ISI Council membership not checked online. Editorial roles still to add if wanted.
+
+- id: arthur-rios-de-azevedo
+  name: Arthur Rios de Azevedo
+  group: alumni
+  role_pt: Ex-membro
+  role_en: Former member
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: arthur-rios-de-azevedo.jpg
+  themes: [sports, ml]
+  bio_pt: 'Estatístico e mestrando em Matemática na UFBA. Interesses de pesquisa: inteligência de negócios, aprendizado estatístico e análise esportiva.'
+  bio_en: 'Statistician and MSc student in Mathematics at UFBA, Brazil. Research interests: business intelligence, statistical learning and sports analytics.'
+  degree: Research coordinator, sports analytics
+  degree_pt: Coordenador de pesquisa, análise esportiva
+  year: ''
+  thesis: ''
+  now_pt: ''
+  now_en: ''
+  links: {email: arthur.rios.az@hotmail.com}
+  check: 'Moved to alumni (Paulo, Dec 2026). Add his current position. Lattes link not found online: ask Paulo.'
+
+- id: crysttian-paixao
+  name: Crysttian Paixão
+  group: leader
+  role_pt: Coordenador de pesquisa
+  role_en: Research team leader
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: crysttian-paixao.jpg
+  themes: [bigdata, ml]
+  leads: [bigdata]
+  bio_pt: 'Professor na Universidade Federal da Bahia (UFBA). Interesses de pesquisa: modelagem matemática e computacional, inteligência artificial, aprendizado de máquina e mineração de texto.'
+  bio_en: 'Professor at the Federal University of Bahia (UFBA), Brazil. Research interests: mathematical and computational modelling, artificial intelligence, machine learning and text mining.'
+  links: {email: crysttianpaixao@ufba.br, lattes: 'https://lattes.cnpq.br/6914542088971040', orcid: 'https://orcid.org/0000-0002-3809-4490', scholar: 'https://scholar.google.com/citations?user=aK2KFy4AAAAJ'}
+
+- id: joao-vitor-rocha-da-silva
+  name: João Vítor Rocha da Silva
+  group: leader
+  role_pt: Coordenador de pesquisa
+  role_en: Research team leader
+  institution: PRODEB
+  country: BR
+  origin: BR
+  photo: joao-vitor-rocha-da-silva.jpg
+  themes: [sports, forecasting, ml]
+  leads: [sports]
+  bio_pt: 'Estatístico e cientista de dados (Tech Lead) na PRODEB. Interesses de pesquisa: análise esportiva, séries temporais e aprendizado não supervisionado.'
+  bio_en: 'Statistician and Tech Lead Data Scientist at PRODEB, Brazil. Research interests: sports analytics, time series and unsupervised learning.'
+  links: {email: rochajoaovitor1@yahoo.com, lattes: 'https://lattes.cnpq.br/7043482589231046', orcid: 'https://orcid.org/0000-0003-0707-5040', linkedin: 'https://www.linkedin.com/in/rochajoaovitor1/', scholar: 'https://scholar.google.com/citations?user=N5E5cXMAAAAJ&hl=pt-BR'}
+
+- id: jonatha-pimentel
+  name: Jonatha Pimentel
+  group: leader
+  role_pt: Coordenador de pesquisa
+  role_en: Research team leader
+  institution: UFPE
+  country: BR
+  origin: BR
+  photo: jonatha-pimentel.jpg
+  themes: [ml, spatiotemporal]
+  leads: [ml]
+  bio_pt: 'Doutorando em Estatística na Universidade Federal de Pernambuco (UFPE). Interesses de pesquisa: aprendizado estatístico, métodos computacionais e visualização de dados.'
+  bio_en: 'PhD candidate in Statistics at the Federal University of Pernambuco (UFPE), Brazil. Research interests: statistical learning, computational methods and data visualisation.'
+  links: {email: jsppimentel9@gmail.com, lattes: 'https://lattes.cnpq.br/5906035652176254', orcid: 'https://orcid.org/0000-0003-2982-5383', linkedin: 'https://www.linkedin.com/in/jsppimentel/', scholar: 'https://scholar.google.com.br/citations?user=7vWKiEkAAAAJ&hl=pt-BR'}
+  check: 'Google Scholar (Dec 2026): PhD candidate, UFPE.'
+
+- id: javier-linkolk-lopez
+  name: Javier Linkolk López
+  group: leader
+  role_pt: Coordenador de pesquisa
+  role_en: Research team leader
+  institution: Universidad Peruana Unión / Universidad de Valparaíso
+  country: PE
+  origin: PE
+  photo: javier-linkolk-lopez.jpg
+  themes: [forecasting, ml, deeplearning]
+  leads: [forecasting]
+  bio_pt: 'Professor e pesquisador na Universidad Peruana Unión (Peru), também vinculado à Universidad de Valparaíso (Chile). Interesses de pesquisa: previsão de séries temporais, aprendizado de máquina e reconhecimento de padrões, e poluição do ar.'
+  bio_en: 'Professor and researcher at the Universidad Peruana Unión, Peru, also affiliated with the Universidad de Valparaíso, Chile. Research interests: time series forecasting, machine learning and pattern recognition, and air pollution.'
+  links: {email: javierlinkolk@gmail.com, cv: 'https://ctivitae.concytec.gob.pe/appDirectorioCTI/VerDatosInvestigador.do?id_investigador=70980', orcid: 'https://orcid.org/0000-0003-0847-0552', website: 'https://sites.google.com/view/javierlinkolk/home', scholar: 'https://scholar.google.com/citations?user=05q6oH8AAAAJ'}
+  check: Affiliations from his Google Scholar profile (Dec 2026).
+
+- id: nayguel-costa
+  name: Nayguel Costa
+  group: leader
+  role_pt: Coordenador de pesquisa
+  role_en: Research team leader
+  institution: Petrobras
+  country: BR
+  origin: BR
+  photo: nayguel-costa.jpg
+  themes: [deeplearning, ml]
+  leads: [deeplearning]
+  bio_pt: 'Geofísico na Petrobras e mestre em Matemática pela UFBA. Interesses de pesquisa: geociências, aprendizado de máquina, deep learning e redes neurais.'
+  bio_en: 'Geophysicist at Petrobras and MSc in Mathematics from UFBA, Brazil. Research interests: geosciences, machine learning, deep learning and neural networks.'
+  links: {email: nayguele@gmail.com, lattes: 'https://lattes.cnpq.br/8798973834391382', orcid: 'https://orcid.org/0009-0006-4703-4760'}
+  check: 'LinkedIn (Dec 2026): Geophysicist at Petrobras, Rio de Janeiro.'
+
+- id: olawale-awe
+  name: Olawale Awe
+  group: leader
+  role_pt: Coordenador de pesquisa
+  role_en: Research team leader
+  institution: Ludwigsburg University of Education
+  country: DE
+  origin: NG
+  photo: olawale-awe.jpg
+  themes: [ml, forecasting]
+  leads: [ml]
+  bio_pt: 'Professor visitante Alexander von Humboldt na Universidade de Educação de Ludwigsburg (Alemanha) e professor pesquisador na UFBA. Interesses de pesquisa: aprendizado de máquina, IA explicável, econometria de séries temporais e ciência de dados em saúde.'
+  bio_en: 'Alexander von Humboldt Visiting Professor at the Ludwigsburg University of Education, Germany, and Research Professor at UFBA, Brazil. Research interests: machine learning, explainable AI, time series econometrics and health data science.'
+  links: {email: olawaleawe@gmail.com, orcid: 'https://orcid.org/0000-0002-0442-4519', linkedin: 'https://www.linkedin.com/in/o-olawale-awe-ph-d-mba-969951157/', researchgate: 'https://www.researchgate.net/profile/Olushina-Awe', scholar: 'https://scholar.google.com/citations?user=_p_FZKcAAAAJ'}
+  check: Bio updated from his ORCID record (Humboldt visiting professor, Ludwigsburg). Please confirm.
+
+- id: rodrigo-bulhoes
+  name: Rodrigo Bulhões
+  group: leader
+  role_pt: Coordenador de pesquisa
+  role_en: Research team leader
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: rodrigo-bulhoes.jpg
+  themes: [spatiotemporal]
+  leads: [spatiotemporal]
+  bio_pt: 'Professor no Departamento de Estatística da UFBA. Interesses de pesquisa: estatística bayesiana, modelos espaço-temporais e modelos com variáveis latentes.'
+  bio_en: 'Professor at the Department of Statistics, Federal University of Bahia (UFBA), Brazil. Research interests: Bayesian statistics, spatio-temporal models and latent variable models.'
+  links: {email: rbulhoes@ufba.br, lattes: 'https://lattes.cnpq.br/1728048599664810', orcid: 'https://orcid.org/0000-0003-3668-6860', website: 'https://www.est.ufba.br/bulhoes', researchgate: 'https://www.researchgate.net/profile/Rodrigo-Bulhoes'}
+
+- id: vanda-lourenco
+  name: Vanda Lourenço
+  group: leader
+  role_pt: Coordenadora de pesquisa
+  role_en: Research team leader
+  institution: NOVA University Lisbon
+  country: PT
+  origin: PT
+  photo: vanda-lourenco.jpg
+  themes: [genetics]
+  leads: [genetics]
+  bio_pt: 'Professora no Departamento de Matemática da Universidade NOVA de Lisboa (Portugal). Interesses de pesquisa: genética estatística, estatística robusta e estudos de associação genética.'
+  bio_en: 'Professor at the Department of Mathematics, NOVA University Lisbon, Portugal. Research interests: statistical genetics, robust statistics and genetic association studies.'
+  links: {email: vmilheiro@gmail.com, orcid: 'https://orcid.org/0000-0001-8338-7279', scholar: 'https://scholar.google.com/citations?user=5deKIacAAAAJ'}
+
+- id: carlo-correa-solci
+  name: Carlo Corrêa Solci
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: UFES
+  country: BR
+  origin: BR
+  photo: carlo-correa-solci.jpg
+  themes: [forecasting]
+  bio_pt: 'Doutor em Engenharia Ambiental pela Universidade Federal do Espírito Santo (UFES). Interesses de pesquisa: análise e previsão de séries temporais, bootstrap, estatística robusta e imputação de dados.'
+  bio_en: 'PhD in Environmental Engineering from the Federal University of Espírito Santo (UFES), Brazil. Research interests: time series analysis and forecasting, bootstrap, robust statistics and data imputation.'
+  links: {email: cpibic@gmail.com, lattes: 'https://lattes.cnpq.br/1987723887969761', orcid: 'https://orcid.org/0000-0003-3906-4215'}
+
+- id: florencio-m-oliveira-filho
+  name: Florêncio M. Oliveira Filho
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: Universidade SENAI CIMATEC
+  country: BR
+  origin: BR
+  photo: florencio-m-oliveira-filho.jpg
+  themes: [forecasting]
+  bio_pt: 'Professor na Universidade SENAI CIMATEC, em Salvador. Interesses de pesquisa: sistemas complexos, análise de séries temporais, métodos de autocorrelação e correlação cruzada, e sinais eletrofisiológicos.'
+  bio_en: 'Professor at SENAI CIMATEC University, Salvador, Brazil. Research interests: complex systems, time series analysis, autocorrelation and cross-correlation methods, and electrophysiological signals.'
+  links: {email: florenciofh@yahoo.com.br, lattes: 'https://lattes.cnpq.br/4658060085712228', orcid: 'https://orcid.org/0000-0002-8675-6444', researchgate: 'https://www.researchgate.net/lab/Florencio-Mendes-Oliveira-Filho-Lab', scholar: 'https://scholar.google.com/citations?user=_o6i67UAAAAJ'}
+  check: Position from his Lattes summary (Escavador, Dec 2026).
+
+- id: mauricio-santana-lordelo
+  name: Maurício Santana Lordêlo
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: UEFS
+  country: BR
+  origin: BR
+  photo: mauricio-santana-lordelo.jpg
+  themes: [genetics]
+  bio_pt: Professor no Departamento de Ciências Exatas da Universidade Estadual de Feira de Santana (UEFS). Bacharel em Estatística (UFBA), mestre em Estatística (UFPE) e doutor em Ciências (ESALQ/USP).
+  bio_en: Professor at the Department of Exact Sciences, State University of Feira de Santana (UEFS), Brazil. BSc in Statistics (UFBA), MSc in Statistics (UFPE) and PhD in Sciences (ESALQ/USP).
+  links: {email: mslordelo@uefs.br, lattes: 'https://lattes.cnpq.br/5670397295752348', orcid: 'https://orcid.org/0000-0002-3791-1815'}
+  check: 'Name written Maurício Santana Lordêlo, as in the news from Paulo''s CV (the old site had Mauricio Santana Lordelo): please confirm.'
+
+- id: hasnain-iftikhar
+  name: Hasnain Iftikhar
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: University of Peshawar
+  country: PK
+  origin: PK
+  photo: hasnain-iftikhar.jpg
+  themes: [forecasting]
+  bio_pt: 'Doutorando em Estatística na Universidade de Peshawar (Paquistão), com mestrado (MSc e MPhil) em Estatística. Especialista de disciplina no Departamento de Educação de Peshawar e jovem assessor (young advisor) da Universidad Peruana Unión (Peru). Interesses de pesquisa: séries temporais, regressão, economia da energia e estatística aplicada.'
+  bio_en: 'PhD scholar in Statistics at the University of Peshawar, Pakistan, with MSc and MPhil degrees in Statistics. Subject specialist at the Education Department in Peshawar and young advisor at Universidad Peruana Unión, Peru. Research interests: time series, regression, energy economics and applied statistics.'
+  links: {email: hasnain@stat.qau.edu.pk, linkedin: 'https://www.linkedin.com/in/hasnain-iftikhar-982269162', orcid: 'https://orcid.org/0000-0002-8533-5410', researchgate: 'https://www.researchgate.net/profile/Hasnain-Iftikhar-3', scholar: 'https://scholar.google.com/citations?user=VwT8Rb4AAAAJ'}
+
+- id: majela-penton-machado
+  name: Majela Pentón Machado
+  group: collaborator
+  role_pt: Colaboradora
+  role_en: Collaborator
+  institution: UFBA
+  country: BR
+  origin: [CU, BR]
+  photo: majela-penton-machado.jpg
+  themes: [ml]
+  bio_pt: Professora no Departamento de Matemática da UFBA, com doutorado em Matemática pelo IMPA. Atua nas áreas de otimização e análise convexa, desenvolvendo algoritmos numéricos aplicados à ciência de dados, considerando aspectos teóricos e computacionais. É membro do grupo Mulheres na Otimização, que promove a colaboração entre pesquisadoras e fomenta a participação de novas mulheres na área.
+  bio_en: Professor at the Department of Mathematics, Federal University of Bahia (UFBA), Brazil, with a PhD in Mathematics from IMPA. She works on optimisation and convex analysis, developing numerical algorithms for data science, with both theoretical and computational aspects. She is a member of the group Mulheres na Otimização (Women in Optimisation), which promotes collaboration among women researchers and encourages more women to join the field.
+  links: {email: majentcha@gmail.com, lattes: 'https://lattes.cnpq.br/2841990574625521', linkedin: 'https://www.linkedin.com/in/majela-pent%C3%B3n-machado-060ba7294/', orcid: 'https://orcid.org/0000-0003-1975-8017', scholar: 'https://scholar.google.com/citations?user=nDV5u7EAAAAJ'}
+
+- id: mohammad-kazemi
+  name: Mohammad Kazemi
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: University of Guilan
+  country: IR
+  origin: IR
+  photo: mohammad-kazemi.jpg
+  themes: [forecasting, ml]
+  bio_pt: 'Professor assistente no Departamento de Estatística da Universidade de Guilan (Irã). Interesses de pesquisa: dados de alta dimensão, aprendizado de máquina, seleção de variáveis, análise espectral singular e estatística robusta.'
+  bio_en: 'Assistant Professor at the Department of Statistics, University of Guilan, Iran. Research interests: high-dimensional data, machine learning, variable selection, singular spectrum analysis and robust statistics.'
+  links: {email: m.kazemie64@yahoo.com, orcid: 'https://orcid.org/0000-0002-9042-6552', linkedin: 'https://www.linkedin.com/in/mohammadkazemi1364/', scholar: 'https://scholar.google.com/citations?user=JhpVURIAAAAJ&hl=en', researchgate: 'https://www.researchgate.net/profile/Mohammad-Kazemi-29'}
+
+- id: naushad-mamode-khan
+  name: Naushad Mamode Khan
+  group: leader
+  role_pt: Coordenador de pesquisa
+  role_en: Research team leader
+  institution: University of Mauritius
+  country: MU
+  origin: MU
+  photo: naushad-mamode-khan.jpg
+  themes: [forecasting, spatiotemporal]
+  bio_pt: 'Professor Associado de Estatística no Departamento de Economia e Estatística da Universidade de Maurício. Interesses de pesquisa: séries temporais de valores inteiros (contagens), modelagem espacial, computação estatística, teoria de distribuições, dados longitudinais e análise multivariada.'
+  bio_en: 'Associate Professor of Statistics at the Department of Economics and Statistics, University of Mauritius. Research interests: integer-valued (count) time series, spatial models, statistical computing, distribution theory, longitudinal data and multivariate analysis.'
+  links: {email: n.mamodekhan@uom.ac.mu, orcid: 'https://orcid.org/0000-0002-9125-7121', linkedin: 'https://mu.linkedin.com/in/naushad-mamode-khan-48300522a', researchgate: 'https://www.researchgate.net/profile/Naushad-Mamode-Khan', scholar: 'https://scholar.google.com/citations?user=qSaXsW8AAAAJ'}
+  leads: [forecasting]
+
+- id: rahim-mahmoudvand
+  name: Rahim Mahmoudvand
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: Bu-Ali Sina University
+  country: IR
+  origin: IR
+  photo: rahim-mahmoudvand.jpg
+  themes: [forecasting]
+  bio_pt: 'Professor Associado de Estatística na Universidade Bu-Ali Sina (Irã). Interesses de pesquisa: estatística e ciências atuariais.'
+  bio_en: 'Associate Professor of Statistics at Bu-Ali Sina University, Iran. Research interests: statistics and actuarial science.'
+  links: {email: r.mahmodvand@gmail.com, orcid: 'https://orcid.org/0000-0003-2157-0582', website: 'https://basu.ac.ir/en/~r.mahmoudvand', linkedin: 'https://www.linkedin.com/in/rahim-mahmoudvand-537a6638/', scholar: 'https://scholar.google.com/citations?user=1wlkvGQAAAAJ&hl=en'}
+
+- id: sergio-arciniegas-alarcon
+  name: Sergio Arciniegas-Alarcón
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: Universidad de La Sabana
+  country: CO
+  origin: CO
+  photo: sergio-arciniegas-alarcon.jpg
+  themes: [genetics]
+  bio_pt: 'Doutor em Estatística e Experimentação Agronômica pela ESALQ/USP. Interesses de pesquisa: imputação de dados faltantes, modelos AMMI, validação cruzada para aproximações de posto inferior em dados multivariados, aplicações da decomposição por valores singulares e experimentos com interação genótipo × ambiente.'
+  bio_en: 'PhD in Statistics and Agronomic Experimentation from ESALQ/USP. Research interests: missing value imputation, AMMI models, cross-validation for lower-rank approximations to multivariate data, applications of singular value decomposition, and trials with genotype-by-environment interaction.'
+  links: {email: salarcon@alumni.usp.br, lattes: 'https://lattes.cnpq.br/1753941141129859', scholar: 'https://scholar.google.com/citations?user=vIlWxLEAAAAJ', researchgate: 'https://www.researchgate.net/profile/Sergio-Arciniegas-Alarcon', website: 'https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001050451', cvlac: 'https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001050451'}
+  check: Listed on the Universidad de La Sabana research portal (pure.unisabana.edu.co) as 'Investigador Junior' (Minciencias category). Please confirm his position.
+
+- id: valderio-anselmo-reisen
+  name: Valdério Anselmo Reisen
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: valderio-anselmo-reisen.jpg
+  themes: [forecasting, spatiotemporal]
+  bio_pt: 'Professor Visitante na UFBA, também vinculado à Universidade Federal do Espírito Santo (UFES) e à CentraleSupélec (França). Interesses de pesquisa: séries temporais, métodos robustos, bootstrap, modelos espaço-temporais e análise multivariada.'
+  bio_en: 'Visiting Professor at the Federal University of Bahia (UFBA), Brazil, also affiliated with the Federal University of Espírito Santo (UFES) and CentraleSupélec, France. Research interests: time series, robust methods, bootstrap, spatio-temporal models and multivariate analysis.'
+  links: {email: valderioanselmoreisen@gmail.com, lattes: 'https://lattes.cnpq.br/9401938646002189', orcid: 'https://orcid.org/0000-0002-8313-7648', scholar: 'https://scholar.google.com/citations?user=jxGWHMsAAAAJ'}
+
+- id: vanessa-barros-de-oliveira
+  name: Vanessa Barros de Oliveira
+  group: collaborator
+  role_pt: Colaboradora
+  role_en: Collaborator
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: vanessa-barros-de-oliveira.jpg
+  themes: [forecasting, ml]
+  bio_pt: 'Professora no Departamento de Matemática da UFBA. Interesses de pesquisa: modelos de regressão, séries temporais, ciência de dados e aprendizado de máquina.'
+  bio_en: 'Professor at the Department of Mathematics, Federal University of Bahia (UFBA), Brazil. Research interests: regression models, time series, data science and machine learning.'
+  links: {email: vanessa.barros@ufba.br, lattes: 'https://lattes.cnpq.br/9888265391011186', orcid: 'https://orcid.org/0000-0001-5639-9485', website: 'https://vbarrosoliveira.com/', linkedin: 'https://www.linkedin.com/in/vanessa-barros-de-oliveira-a7555521b/'}
+
+- id: winita-sulandari
+  name: Winita Sulandari
+  group: collaborator
+  role_pt: Colaboradora
+  role_en: Collaborator
+  institution: Universitas Sebelas Maret
+  country: ID
+  origin: ID
+  photo: winita-sulandari.jpg
+  themes: [forecasting, ml, deeplearning]
+  bio_pt: 'Professora assistente no Departamento de Estatística da Universitas Sebelas Maret (Indonésia). Interesses de pesquisa: previsão de séries temporais com padrões complexos, análise espectral singular, séries temporais fuzzy e redes neurais.'
+  bio_en: 'Assistant Professor at the Department of Statistics, Universitas Sebelas Maret, Surakarta, Indonesia. Research interests: forecasting time series with complex patterns, singular spectrum analysis, fuzzy time series and neural networks.'
+  links: {email: wnidha@yahoo.com, scholar: 'https://scholar.google.com/citations?user=83QEjNsAAAAJ'}
+  check: No Lattes/ORCID links on old site (empty).
+
+- id: sunecher-yuvraj
+  name: Sunecher Yuvraj
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: University of Technology, Mauritius
+  country: MU
+  origin: MU
+  photo: sunecher-yuvraj.jpg
+  themes: [forecasting]
+  bio_pt: 'Doutor em Estatística. Professor (Senior Lecturer) e chefe interino do Departamento de Contabilidade, Finanças e Economia da University of Technology, Mauritius (UTM). Fez pós-doutorado no SaLLy (2023–2024). Interesses de pesquisa: séries temporais de contagem.'
+  bio_en: 'PhD in Statistics. Senior Lecturer and Acting Head of the Department of Accounting, Finance and Economics at the University of Technology, Mauritius (UTM). Postdoctoral researcher at SaLLy (2023–2024). Research interests: count time series.'
+  links: {email: ysunecher@utm.ac.mu, researchgate: 'https://www.researchgate.net/profile/Yuvraj-Sunecher'}
+
+- id: zeinab-jannoo
+  name: Zeinab Jannoo
+  group: collaborator
+  role_pt: Colaboradora
+  role_en: Collaborator
+  institution: University of Mauritius
+  country: MU
+  origin: MU
+  photo: zeinab-jannoo.jpg
+  themes: [forecasting]
+  bio_pt: 'Professora (Senior Lecturer) de Estatística na Universidade de Maurício, doutora em Estatística pela Universiti Teknologi MARA (Malásia). Fez pós-doutorado no SaLLy (2023–2024). Interesses de pesquisa: bioestatística e psicometria.'
+  bio_en: 'Senior Lecturer in Statistics at the University of Mauritius, with a PhD in Statistics from Universiti Teknologi MARA, Malaysia. Postdoctoral researcher at SaLLy (2023–2024). Research interests: biostatistics and psychometrics.'
+  links: {}
+
+- id: ana-carolina-andrade
+  name: Ana Carolina Andrade
+  group: undergrad
+  role_pt: Estudante de graduação
+  role_en: Undergraduate student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: ana-carolina-andrade.jpg
+  themes: [forecasting]
+  bio_pt: 'Estudante de graduação em Estatística na UFBA. Interesses de pesquisa: tratamento e análise de dados, previsão, visualização e modelagem de dados.'
+  bio_en: 'Undergraduate student in Statistics at the Federal University of Bahia (UFBA), Brazil. Research interests: data processing and analysis, forecasting, data visualisation and modelling.'
+  links: {email: aaguanaes@gmail.com, linkedin: 'https://www.linkedin.com/in/carol-guanaes'}
+
+- id: ana-caroline-pinheiro-da-cruz
+  name: Ana Caroline Pinheiro da Cruz
+  group: collaborator
+  role_pt: Colaboradora
+  role_en: Collaborator
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: ana-caroline-pinheiro-da-cruz.jpg
+  themes: [forecasting]
+  bio_pt: 'Bacharela em Estatística pela UFBA. Interesses de pesquisa: séries temporais hierárquicas e reconciliação de previsões.'
+  bio_en: 'BSc in Statistics from UFBA, Brazil. Research interests: hierarchical time series and forecast reconciliation.'
+  links: {email: anacarolinep.cruz@gmail.com, lattes: 'https://lattes.cnpq.br/8519628508626141', linkedin: 'https://linkedin.com/in/ana-caroline-pinheiro-595822255'}
+  check: 'LinkedIn: defended final BSc project (TCC 2). Moved from students to collaborators; confirm.'
+
+- id: augusto-perin
+  name: Augusto Perin
+  group: msc
+  role_pt: Estudante de mestrado
+  role_en: MSc student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: augusto-perin.jpg
+  themes: [ml]
+  bio_pt: 'Mestrando na UFBA, DevOps e arquiteto de soluções. Interesses de pesquisa: dados, bancos de dados e infraestrutura em computação em nuvem.'
+  bio_en: 'MSc student at UFBA, Brazil, and DevOps engineer and solutions architect. Research interests: data, databases and cloud infrastructure.'
+  links: {email: augustooperin21@gmail.com, lattes: 'https://www.lattes.cnpq.br/9048390503875360', linkedin: 'https://www.linkedin.com/in/augustoperin/', orcid: 'https://orcid.org/0009-0004-9846-5347'}
+
+- id: armand-diffo-dsonwa
+  name: Armand Diffo Dsonwa
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: University of Pisa
+  country: IT
+  origin: CM
+  photo: armand-diffo-dsonwa.jpg
+  themes: [forecasting, ml]
+  bio_pt: 'Mestrando (Master of Science) na Universidade de Pisa (Itália) e mestre em Ciência de Dados pelo African Institute for Mathematical Sciences (AIMS), Camarões. Interesses de pesquisa: previsão de séries temporais, modelos híbridos robustos e aprendizado de máquina.'
+  bio_en: 'Master of Science student at the University of Pisa, Italy, with an MSc in Data Science from the African Institute for Mathematical Sciences (AIMS), Cameroon. Research interests: time series forecasting, robust hybrid models and machine learning.'
+  links: {email: armand.diffo@aims-cameroon.com, linkedin: 'https://www.linkedin.com/in/armand-diffo-dsonwa-3b9883296'}
+
+- id: beatriz-lopes
+  name: Beatriz Lopes
+  group: undergrad
+  role_pt: Estudante de graduação
+  role_en: Undergraduate student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: beatriz-lopes.jpg
+  themes: [spatiotemporal]
+  bio_pt: 'Estudante de graduação em Estatística na UFBA. Interesses de pesquisa: visualização e modelagem de dados espaciais e temporais.'
+  bio_en: 'Undergraduate student in Statistics at the Federal University of Bahia (UFBA), Brazil. Research interests: visualisation and modelling of spatial and temporal data.'
+  links: {email: beatrizlopes@ufba.br, lattes: 'https://lattes.cnpq.br/1186117919642163'}
+
+- id: breno-paz
+  name: Breno Paz
+  group: undergrad
+  role_pt: Estudante de graduação
+  role_en: Undergraduate student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: breno-paz.jpg
+  themes: [ml, forecasting]
+  bio_pt: 'Estudante do Bacharelado Interdisciplinar em Ciência e Tecnologia da UFBA. Interesses de pesquisa: análise de dados e aprendizado de máquina.'
+  bio_en: 'Undergraduate student in the Interdisciplinary Bachelor’s in Science and Technology at UFBA, Brazil. Research interests: data analysis and machine learning.'
+  links: {email: brenluz@outlook.com, lattes: 'https://lattes.cnpq.br/5171006623974287', linkedin: 'https://linkedin.com/in/breno-paz-0b734b309/'}
+
+- id: caio-nunes
+  name: Caio Nunes
+  group: msc
+  role_pt: Estudante de mestrado
+  role_en: MSc student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: caio-nunes.jpg
+  themes: [ml]
+  bio_pt: 'Engenheiro de Computação, mestrando em Estatística e Ciência de Dados na UFBA e especialista em dados no Grupo Boticário. Interesses de pesquisa: desafios e impactos da inteligência artificial.'
+  bio_en: 'Computer engineer, MSc student in Statistics and Data Science at UFBA and data specialist at Grupo Boticário, Brazil. Research interests: the challenges and impacts of artificial intelligence.'
+  links: {email: caio.olubini@gmail.com, lattes: 'https://lattes.cnpq.br/1718067685349908', linkedin: 'https://linkedin.com/in/caio-nunes-7966b269'}
+
+- id: carlos-andre-silva
+  name: Carlos André Silva
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: carlos-andre-silva.jpg
+  themes: [forecasting]
+  bio_pt: 'Bacharel em Estatística e mestre pela UFBA, com especialização em Estatística e Probabilidade pela Unicamp. Interesses de pesquisa: estimação robusta, regressão linear e detecção de valores atípicos.'
+  bio_en: 'BSc in Statistics and MSc from UFBA, Brazil, with a postgraduate specialisation in Statistics and Probability from Unicamp. Research interests: robust estimation, linear regression and outlier detection.'
+  links: {lattes: 'https://lattes.cnpq.br/2983431425641550', linkedin: 'https://www.linkedin.com/in/carlos-andré-pereira-de-jesus-silva-56bbb836'}
+  check: Finished the MSc (Paulo, Dec 2026). Add programme, year and dissertation title.
+
+- id: carlos-senra
+  name: Carlos Senra
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: CS Consultoria
+  country: BR
+  origin: BR
+  photo: carlos-senra.jpg
+  themes: [forecasting, deeplearning]
+  bio_pt: 'Bacharel em Estatística pela UFBA e cientista de dados na CS Consultoria. Interesses de pesquisa: inteligência artificial e séries temporais.'
+  bio_en: 'BSc in Statistics from UFBA and data scientist at CS Consultoria, Brazil. Research interests: artificial intelligence and time series.'
+  links: {email: crsbsenra@gmail.com, linkedin: 'https://www.linkedin.com/in/carlos-senra/'}
+  check: Job from LinkedIn (Dec 2026).
+
+- id: charles-loick-bahoken
+  name: Charles Loick Bahoken
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: AIMS Cameroon
+  country: CM
+  origin: CM
+  photo: charles-loick-bahoken.jpg
+  themes: [forecasting, ml]
+  bio_pt: 'Mestre em Ciência de Dados pelo African Institute for Mathematical Sciences (AIMS), Camarões. Interesses de pesquisa: previsão de séries temporais, visão computacional, dados climáticos e aprendizado de máquina.'
+  bio_en: 'MSc in Data Science from the African Institute for Mathematical Sciences (AIMS), Cameroon. Research interests: time series forecasting, computer vision, climate data and machine learning.'
+  links: {email: charles.bahoken@aims-cameroon.org, linkedin: 'https://www.linkedin.com/in/lo%C3%AFck-bahoken-1b5900325/'}
+  check: Finished the AIMS Cameroon MSc (2023-2024). Current position not found online.
+
+- id: diego-souza
+  name: Diego Souza
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: diego-souza.jpg
+  themes: [ml]
+  bio_pt: 'Estatístico e mestre em Matemática pela UFBA. Interesses de pesquisa: estatística computacional, aprendizado estatístico e inferência bayesiana.'
+  bio_en: 'Statistician with an MSc in Mathematics from the Federal University of Bahia (UFBA), Brazil. Research interests: computational statistics, statistical learning and Bayesian inference.'
+  links: {email: seg.diego1355@gmail.com, lattes: 'https://lattes.cnpq.br/6310544091524718', orcid: 'https://orcid.org/0000-0003-4753-9030', linkedin: 'https://linkedin.com/in/diego-santos-souza-53829568'}
+  check: Finished the MSc (Paulo, Dec 2026). Add year and dissertation title.
+
+- id: emerson-amaral
+  name: Emerson Amaral
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: emerson-amaral.jpg
+  themes: [forecasting]
+  bio_pt: 'Bacharel em Estatística e mestrando em Estatística e Ciência de Dados na UFBA. Interesses de pesquisa: análise e previsão de séries temporais e econometria.'
+  bio_en: 'BSc in Statistics and MSc student in Statistics and Data Science at the Federal University of Bahia (UFBA), Brazil. Research interests: time series analysis and forecasting, and econometrics.'
+  links: {email: emerson.mrlv@gmail.com, lattes: 'https://lattes.cnpq.br/3232330487382091', linkedin: 'https://www.linkedin.com/in/amaralemerson/'}
+  check: 'LinkedIn (PGECD-UFBA post, Dec 2026): MSc student at PGECD with an achievement at SINAPE 2026. Confirm the details.'
+
+- id: gustavo-lubarino
+  name: Gustavo Lubarino
+  group: undergrad
+  role_pt: Estudante de graduação
+  role_en: Undergraduate student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: gustavo-lubarino.jpg
+  themes: [spatiotemporal]
+  bio_pt: 'Estudante de Geografia na UFBA e servidor do IBGE. Interesses de pesquisa: ciência de dados aplicada às ciências ambientais.'
+  bio_en: 'Geography student at UFBA and staff member of the Brazilian Institute of Geography and Statistics (IBGE). Research interests: data science applied to environmental science.'
+  links: {email: gustavolubarino@ufba.br, lattes: 'https://lattes.cnpq.br/9515107058235351'}
+
+- id: jackson-munyao
+  name: Jackson Munyao
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: KCB Bank Group
+  country: KE
+  origin: KE
+  photo: jackson-munyao.jpg
+  themes: [forecasting]
+  bio_pt: 'Mestre em Ciência de Dados pelo African Institute for Mathematical Sciences (AIMS), Camarões, e cientista de dados e estatístico no KCB Bank Group. Interesses de pesquisa: séries temporais, séries temporais hierárquicas e aprendizado de máquina.'
+  bio_en: 'MSc in Data Science from the African Institute for Mathematical Sciences (AIMS), Cameroon, and data scientist and statistician at KCB Bank Group. Research interests: time series, hierarchical time series and machine learning.'
+  links: {email: jackson.munyao@aims-cameroon.org, linkedin: 'https://www.linkedin.com/in/jackson-munyao-16235320a'}
+  check: Position from LinkedIn (Dec 2026).
+
+- id: kevine-ngoufo
+  name: Kevine Ngoufo
+  group: collaborator
+  role_pt: Colaboradora
+  role_en: Collaborator
+  institution: AIMS Cameroon
+  country: CM
+  origin: CM
+  photo: kevine-ngoufo.jpg
+  themes: [forecasting, ml, deeplearning]
+  bio_pt: 'Mestre em Ciência de Dados pelo African Institute for Mathematical Sciences (AIMS), Camarões, com formação em engenharia elétrica. Interesses de pesquisa: previsão de séries temporais, inferência estatística, deep learning e aprendizado de máquina.'
+  bio_en: 'MSc in Data Science from the African Institute for Mathematical Sciences (AIMS), Cameroon, with a background in electrical engineering. Research interests: time series forecasting, statistical inference, deep learning and machine learning.'
+  links: {linkedin: 'https://www.linkedin.com/in/kevine-ngoufo-b1401733b'}
+  check: Finished the AIMS Cameroon MSc (2023-2024). Current position not found online.
+
+- id: kim-leone-silva
+  name: Kim Leone Silva
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: kim-leone-silva.jpg
+  themes: [forecasting, deeplearning, bigdata]
+  bio_pt: 'Mestre em Matemática pela UFBA. Interesses de pesquisa: análise e previsão de séries temporais, redes neurais recorrentes e mineração de texto.'
+  bio_en: 'MSc in Mathematics from the Federal University of Bahia (UFBA), Brazil. Research interests: time series analysis and forecasting, recurrent neural networks and text mining.'
+  links: {email: k.leone_silva@hotmail.com, lattes: 'https://lattes.cnpq.br/4234453341183971', orcid: 'https://orcid.org/0009-0003-0609-4167', linkedin: 'https://www.linkedin.com/in/kimleone/'}
+  check: Finished the MSc (Paulo, Dec 2026). Add year and dissertation title.
+
+- id: loic-kouokam
+  name: Loic Kouokam
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: TU Dresden
+  country: DE
+  origin: CM
+  photo: loic-kouokam.jpg
+  themes: [forecasting, ml]
+  bio_pt: 'Mestrando em Physics of Life na Technische Universität Dresden (Alemanha). Interesses de pesquisa: séries temporais, aprendizado de máquina, ciência do clima e robótica.'
+  bio_en: 'MSc student in Physics of Life at TU Dresden, Germany. Research interests: time series analysis and forecasting, machine learning, climate science and robotics.'
+  links: {email: kouokamloico@gmail.com, linkedin: 'https://www.linkedin.com/in/loic-sitchedio-kouokam-8a2673261/'}
+  check: Finished AIMS MSc; now MSc at TU Dresden. Moved to collaborators; confirm.
+
+- id: luana-azevedo
+  name: Luana Azevêdo
+  group: phd
+  role_pt: Estudante de doutorado
+  role_en: PhD student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: luana-azevedo.jpg
+  themes: [forecasting, deeplearning, spatiotemporal]
+  bio_pt: 'Doutoranda em Estatística e Ciência de Dados na UFBA, em doutorado sanduíche na Universidade do Porto (Portugal) até março de 2027, e professora do Departamento de Matemática e Estatística da Universidade Federal de Rondônia (UNIR). Interesses de pesquisa: análise de séries temporais, aprendizado de máquina e deep learning.'
+  bio_en: 'PhD student in Statistics and Data Science at the Federal University of Bahia (UFBA), Brazil, on a visiting PhD stay at the University of Porto, Portugal, until March 2027, and lecturer at the Department of Mathematics and Statistics of the Federal University of Rondônia (UNIR). Research interests: time series analysis, machine learning and deep learning.'
+  links: {email: luana.azevedo@unir.br, linkedin: 'https://br.linkedin.com/in/luanalazevedo', lattes: 'https://lattes.cnpq.br/4369551730295085'}
+  check: 'Name written Azevêdo, as in her full name Luana Lúcia Alves de Azevêdo used in the news: please confirm.'
+
+- id: maiara-antunes
+  name: Maiara Antunes
+  group: undergrad
+  role_pt: Estudante de graduação
+  role_en: Undergraduate student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: maiara-antunes.jpg
+  themes: [forecasting]
+  bio_pt: 'Bacharela em Ciência e Tecnologia e estudante de graduação em Estatística na UFBA. Interesses de pesquisa: ciência de dados, séries temporais e estatística aplicada à segurança pública.'
+  bio_en: 'Bachelor in Science and Technology and undergraduate student in Statistics at UFBA, Brazil. Research interests: data science, time series and statistics for public security.'
+  links: {email: mysantunes@gmail.com, linkedin: 'https://linkedin.com/in/maiara-antunes-340b651b9'}
+
+- id: maria-andreina-oliveira-moreira
+  name: Maria Andreina Oliveira Moreira
+  group: collaborator
+  role_pt: Colaboradora
+  role_en: Collaborator
+  institution: Ambev
+  country: BR
+  origin: BR
+  photo: maria-andreina-oliveira-moreira.jpg
+  themes: [forecasting]
+  bio_pt: 'Bacharela em Estatística pela UFBA e analista de dados na Ambev. Interesses de pesquisa: análise e previsão de séries temporais e bioestatística.'
+  bio_en: 'BSc in Statistics from UFBA and data analyst at Ambev, Brazil. Research interests: time series analysis and forecasting, and biostatistics.'
+  links: {email: maria.andreina@ufba.br, lattes: 'https://lattes.cnpq.br/1580854788889832', linkedin: 'https://www.linkedin.com/in/andreina-oliveira-007634202/'}
+  check: Position from LinkedIn (Dec 2026). Add year and final project title.
+
+- id: matheus-meirelles
+  name: Matheus Meirelles
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: matheus-meirelles.jpg
+  themes: [forecasting, ml, deeplearning]
+  bio_pt: 'Estatístico e mestre em Estatística e Ciência de Dados pela UFBA. Atua com análise de dados, ensino e consultoria. Interesses de pesquisa: inferência e aprendizado de máquina.'
+  bio_en: 'Statistician with an MSc in Statistics and Data Science from UFBA, Brazil. He works in data analysis, teaching and consultancy. Research interests: statistical inference and machine learning.'
+  links: {lattes: 'https://lattes.cnpq.br/4019814277932775', linkedin: 'https://www.linkedin.com/in/matheus-meirelles-a79a68233/'}
+  check: Finished the MSc (Paulo, Dec 2026). Add year and dissertation title.
+
+- id: nguinabe-josue
+  name: Josue Nguinabe
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: CentricAI / AfriMedlink
+  country: RW
+  origin: TD
+  photo: nguinabe-josue.jpg
+  themes: [forecasting, deeplearning]
+  bio_pt: 'Cientista de dados na CentricAI e cofundador e líder da AfriMedlink, em Kigali (Ruanda). Mestre pelo African Master’s in Machine Intelligence (AMMI). Interesses de pesquisa: previsão de séries temporais, séries temporais hierárquicas e deep learning.'
+  bio_en: 'Data scientist at CentricAI and co-founder and lead of AfriMedlink, Kigali, Rwanda. MSc from the African Master’s in Machine Intelligence (AMMI). Research interests: time series forecasting, hierarchical time series and deep learning.'
+  links: {email: josue.nguinabe@aims-cameroon.org, linkedin: 'https://www.linkedin.com/in/josue-nguinabe/', researchgate: 'https://www.researchgate.net/profile/Nguinabe-Josue', scholar: 'https://scholar.google.com/citations?user=LNVoTI4AAAAJ'}
+  check: 'From LinkedIn: co-founder of AfriMedlink (Kigali) and data scientist at CentricAI since January 2026 (SaLLy LinkedIn post).'
+
+- id: rafael-araujo
+  name: Rafael Araújo
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: rafael-araujo.jpg
+  themes: [ml]
+  bio_pt: 'Bacharel em Estatística pela UFBA. Interesses de pesquisa: aprendizado supervisionado e classificação, incluindo classificação bayesiana.'
+  bio_en: 'BSc in Statistics from the Federal University of Bahia (UFBA), Brazil. Research interests: supervised learning and classification, including Bayesian classification.'
+  links: {email: rafaelsca@hotmail.com}
+  check: Finished the BSc. Current position not found online.
+
+- id: raphaela-meira
+  name: Raphaela Meira
+  group: undergrad
+  role_pt: Estudante de graduação
+  role_en: Undergraduate student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: raphaela-meira.jpg
+  themes: [forecasting]
+  bio_pt: 'Estudante do Bacharelado Interdisciplinar em Saúde da UFBA. Interesses de pesquisa: séries temporais e ciência de dados para a qualidade de vida.'
+  bio_en: 'Undergraduate student in the Interdisciplinary Bachelor’s in Health at UFBA, Brazil. Research interests: time series and data science for quality of life.'
+  links: {linkedin: 'https://www.linkedin.com/in/raphaela-meira-a353a6265/', lattes: 'https://lattes.cnpq.br/1154126142461015'}
+
+- id: rommel-tchinda
+  name: Rommel Tchinda
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: AIMS Cameroon
+  country: CM
+  origin: CM
+  photo: rommel-tchinda.jpg
+  themes: [forecasting, ml, deeplearning]
+  bio_pt: 'Mestre em Ciência de Dados pelo African Institute for Mathematical Sciences (AIMS), Camarões, e mestre em Eletrônica, Eletrotécnica e Automação. Interesses de pesquisa: séries temporais, deep learning e estatística bayesiana.'
+  bio_en: 'MSc in Data Science from the African Institute for Mathematical Sciences (AIMS), Cameroon, and MSc in Electronics, Electrotechnics and Automation. Research interests: time series, deep learning and Bayesian statistics.'
+  links: {email: rommel.tchinda@aims-cameroon.org, linkedin: 'https://www.linkedin.com/in/rommel-tchinda-2a187a26a'}
+  check: Finished the AIMS Cameroon MSc (2023-2024). Current position not found online.
+
+- id: steve-takouan-tchounga
+  name: Steve Takouan Tchounga
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: University of Freiburg
+  country: DE
+  origin: CM
+  photo: steve-takouan-tchounga.jpg
+  themes: [forecasting, deeplearning]
+  bio_pt: 'Doutorando na Universidade de Freiburg (Alemanha). Interesses de pesquisa: previsão de séries temporais, séries temporais hierárquicas, aprendizado de máquina e deep learning.'
+  bio_en: 'PhD student at the University of Freiburg, Germany. Research interests: time series forecasting, hierarchical time series, machine learning and deep learning.'
+  links: {email: steve.takouan@aims-cameroon.org, linkedin: 'https://linkedin.com/in/steve-takouan-tchounga-599477250', lattes: 'https://lattes.cnpq.br/8467799488806118'}
+  check: Finished AIMS MSc; now PhD at University of Freiburg. Moved to collaborators; confirm.
+
+- id: tecla-kyalo
+  name: Tecla Kyalo
+  group: collaborator
+  role_pt: Colaboradora
+  role_en: Collaborator
+  institution: AIMS Cameroon
+  country: CM
+  origin: KE
+  photo: tecla-kyalo.jpg
+  themes: [ml]
+  bio_pt: 'Mestre em Ciência de Dados pelo African Institute for Mathematical Sciences (AIMS), Camarões. Interesses de pesquisa: estatística aplicada, análise de dados e aprendizado de máquina.'
+  bio_en: 'MSc in Data Science from the African Institute for Mathematical Sciences (AIMS), Cameroon. Research interests: applied statistics, data analysis and machine learning.'
+  links: {email: teclakyalo2@gmail.com, linkedin: 'https://www.linkedin.com/in/tecla-kyalo-7b1b65251'}
+  check: Finished the AIMS Cameroon MSc (2023-2024). Current position not found online.
+
+- id: vinicius-soares
+  name: Vinícius Soares
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: vinicius-soares.jpg
+  themes: [forecasting, ml]
+  bio_pt: 'Bacharel em Estatística pela UFBA. Interesses de pesquisa: aprendizado de máquina, séries temporais e ciência de dados.'
+  bio_en: 'BSc in Statistics from the Federal University of Bahia (UFBA), Brazil. Research interests: machine learning, time series and data science.'
+  links: {email: vinicius4burame@gmail.com, lattes: 'https://lattes.cnpq.br/0230387669914275', linkedin: 'https://www.linkedin.com/in/vin%C3%ADcius-soares-916ba0232/'}
+  check: Finished the BSc. Current position not found online.
+
+- id: matheus-augusto
+  name: Matheus Augusto
+  group: phd
+  role_pt: Estudante de doutorado
+  role_en: PhD student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: matheus-augusto.jpg
+  themes: [ml, deeplearning, genai]
+  bio_pt: 'Engenheiro de Controle e Automação, mestre em Ciência da Computação e doutorando em Estatística (UFBA). Tech Lead de Machine Learning Engineering na Localiza&Co. Interesses de pesquisa: inferência estatística, aprendizado de máquina, inteligência artificial e visão computacional.'
+  bio_en: 'Control and automation engineer, MSc in Computer Science and PhD student in Statistics at UFBA, Brazil. Tech Lead in Machine Learning Engineering at Localiza&Co. Research interests: statistical inference, machine learning, artificial intelligence and computer vision.'
+  links: {email: matheus.agt.engenharia@gmail.com, linkedin: 'https://www.linkedin.com/in/matheus-augusto-ods/', lattes: 'https://lattes.cnpq.br/2830724738008479'}
+
+- id: jakub-paderewski
+  name: Jakub Paderewski
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: Warsaw University of Life Sciences (SGGW)
+  country: PL
+  origin: PL
+  photo:
+  themes: [genetics]
+  bio_pt: 'Pesquisador na Warsaw University of Life Sciences (SGGW), Polônia. Interesses de pesquisa: métodos estatísticos para ensaios de cultivares e ecologia vegetal.'
+  bio_en: 'Researcher at the Warsaw University of Life Sciences (SGGW), Poland. Research interests: statistical methods for crop variety trials and plant ecology.'
+  links: {scholar: 'https://scholar.google.com/citations?user=h6FiYrEAAAAJ'}
+  check: Institution from his Google Scholar profile (Dec 2026). No photo available (Paulo).
+
+- id: camila-braz
+  name: Camila Braz
+  group: alumni
+  role_pt: Ex-membro
+  role_en: Former member
+  institution: ''
+  country: BR
+  origin: BR
+  photo:
+  themes: []
+  degree: ''
+  year: ''
+  thesis: ''
+  now_pt: Cientista de dados na SEI Bahia e mestranda em Estatística na UFBA
+  now_en: Data scientist at SEI Bahia and MSc student in Statistics at UFBA
+  links: {lattes: 'https://lattes.cnpq.br/2339623855354710'}
+  check: Current position from LinkedIn (Dec 2026). Add degree, years at SaLLy and thesis title.
+
+- id: everton-costa
+  name: Everton Costa
+  group: alumni
+  role_pt: Ex-membro
+  role_en: Former member
+  institution: ''
+  country: BR
+  origin: BR
+  photo:
+  themes: []
+  degree: ''
+  year: ''
+  thesis: ''
+  now_pt: Doutorando na UFPE
+  now_en: PhD student at UFPE
+  links: {lattes: 'https://lattes.cnpq.br/3909546551093908'}
+  check: Add degree, years at SaLLy, thesis title and current position (the 'now' lines are from the old site and may be outdated).
+
+- id: ines-gomes-mota
+  name: Inês Gomes Mota
+  group: alumni
+  role_pt: Ex-membro
+  role_en: Former member
+  institution: ''
+  country: BR
+  origin: PT
+  photo:
+  themes: []
+  degree: ''
+  year: ''
+  thesis: ''
+  now_pt: Doutoranda
+  now_en: PhD candidate
+  links: {}
+  check: Add degree, years at SaLLy, thesis title and current position (the 'now' lines are from the old site and may be outdated).
+
+- id: isaac-de-oliveira
+  name: Isaac de Oliveira
+  group: alumni
+  role_pt: Ex-membro
+  role_en: Former member
+  institution: ''
+  country: BR
+  origin: BR
+  photo:
+  themes: []
+  degree: ''
+  year: ''
+  thesis: ''
+  now_pt: Estudante de graduação na UFBA
+  now_en: BSc student at UFBA
+  links: {lattes: 'https://lattes.cnpq.br/8528695383243938'}
+  check: Add degree, years at SaLLy, thesis title and current position (the 'now' lines are from the old site and may be outdated).
+
+- id: marcelo-fonseca
+  name: Marcelo Fonseca
+  group: alumni
+  role_pt: Ex-membro
+  role_en: Former member
+  institution: ''
+  country: BR
+  origin: BR
+  photo:
+  themes: []
+  degree: ''
+  year: ''
+  thesis: ''
+  now_pt: Mestrando na UFBA
+  now_en: MSc student at UFBA
+  links: {lattes: 'https://lattes.cnpq.br/1701356038283212'}
+  check: Add degree, years at SaLLy, thesis title and current position (the 'now' lines are from the old site and may be outdated).
+
+- id: marla-lorrani
+  name: Marla Lorrani
+  group: alumni
+  role_pt: Ex-membro
+  role_en: Former member
+  institution: ''
+  country: BR
+  origin: BR
+  photo:
+  themes: []
+  degree: ''
+  year: ''
+  thesis: ''
+  now_pt: Estudante de graduação na UFBA
+  now_en: BSc student at UFBA
+  links: {lattes: 'https://lattes.cnpq.br/8573893457354386'}
+  check: Add degree, years at SaLLy, thesis title and current position (the 'now' lines are from the old site and may be outdated).
+
+- id: patrick-messala
+  name: Patrick Messala
+  group: alumni
+  role_pt: Ex-membro
+  role_en: Former member
+  institution: ''
+  country: BR
+  origin: BR
+  photo:
+  themes: []
+  degree: ''
+  year: ''
+  thesis: ''
+  now_pt: Estatístico e cientista de dados
+  now_en: Statistician and data scientist
+  links: {lattes: 'https://lattes.cnpq.br/2156685071240993'}
+  check: Add degree, years at SaLLy, thesis title and current position (the 'now' lines are from the old site and may be outdated).
+
+- id: renan-bispo
+  name: Renan Bispo
+  group: alumni
+  role_pt: Ex-membro
+  role_en: Former member
+  institution: ''
+  country: BR
+  origin: BR
+  photo:
+  themes: []
+  degree: ''
+  year: ''
+  thesis: ''
+  now_pt: Estatístico e cientista de dados
+  now_en: Statistician and data scientist
+  links: {lattes: 'https://lattes.cnpq.br/2814870143313959'}
+  check: Add degree, years at SaLLy, thesis title and current position (the 'now' lines are from the old site and may be outdated).
+
+- id: tatiana-assis
+  name: Tatiana Assis
+  group: alumni
+  role_pt: Ex-membro
+  role_en: Former member
+  institution: ''
+  country: BR
+  origin: BR
+  photo:
+  themes: []
+  degree: PhD (co-supervised), ESALQ/USP
+  degree_pt: Doutorado (coorientação), ESALQ/USP
+  year: '2020'
+  thesis: Generalizations of the AMMI and GGE models to understand the interaction between genotypes and environments and between QTL and environments
+  now_pt: Estatística e cientista de dados, doutora
+  now_en: Statistician and data scientist, PhD
+  links: {lattes: 'https://lattes.cnpq.br/2820253315860306'}
+  check: 'PhD details from Lattes (Escavador): ESALQ/USP 2016-2020, supervisor C. T. dos Santos Dias, co-supervisor Paulo. Current position unknown.'
+
+- id: victor-barreto
+  name: Victor Barreto
+  group: alumni
+  role_pt: Ex-membro
+  role_en: Former member
+  institution: ''
+  country: BR
+  origin: BR
+  photo:
+  themes: []
+  degree: ''
+  year: ''
+  thesis: ''
+  now_pt: Mestrando na USP
+  now_en: MSc student at USP
+  links: {lattes: 'https://lattes.cnpq.br/8412051563487590'}
+  check: Add degree, years at SaLLy, thesis title and current position (the 'now' lines are from the old site and may be outdated).
+
+- id: miriam-c-sitienei
+  name: Miriam C. Sitienei
+  group: collaborator
+  role_pt: Colaboradora
+  role_en: Collaborator
+  institution: AIMS Rwanda
+  country: RW
+  origin: KE
+  photo: miriam-c-sitienei.jpg
+  themes: [ml]
+  bio_pt: 'Tutora-chefe (Head Tutor) no African Institute for Mathematical Sciences (AIMS), em Ruanda. Bacharela em Estatística Aplicada, com mestrado e doutorado em Bioestatística. Interesses de pesquisa: inferência estatística e bayesiana, quantificação de incerteza e aprendizado de máquina em saúde pública.'
+  bio_en: 'Head Tutor at the African Institute for Mathematical Sciences (AIMS), Rwanda. She holds a BSc in Applied Statistics and an MSc and PhD in Biostatistics. Research interests: statistical and Bayesian inference, uncertainty quantification and machine learning for public health.'
+  links: {email: miriam.chepleting@aims.ac.rw, linkedin: 'https://www.linkedin.com/in/miriam-c-sitienei-phd-87a021105/', scholar: 'https://scholar.google.com/citations?user=yMsSng8AAAAJ', orcid: 'https://orcid.org/0000-0003-1088-7883', researchgate: 'https://www.researchgate.net/profile/Miriam-Sitienei'}
+  check: Paulo's bio says Teaching Assistant; AIMS Rwanda posts on LinkedIn (2026) call her Head Tutor. Origin KE from her ORCID record (BSc, MSc and PhD at the University of Eldoret, Kenya).
+
+- id: ayanda-blessing-khumalo
+  name: Ayanda Blessing Khumalo
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: Bokamoso Tech
+  country: ''
+  origin: SZ
+  photo: ayanda-blessing-khumalo.jpg
+  themes: [forecasting, ml, deeplearning]
+  bio_pt: 'Cientista de dados na Bokamoso Tech. Mestre em Ciência de Dados pelo AIMS Camarões, com bacharelado em Matemática e Física. Interesses de pesquisa: previsão de séries temporais, aprendizado de máquina em finanças, análise de dados e deep learning.'
+  bio_en: 'Data Scientist at Bokamoso Tech. MSc in Data Science from AIMS Cameroon, with a BSc background in Mathematics and Physics. Research interests: time series forecasting, machine learning in finance, data analysis and deep learning.'
+  links: {email: ayanda.khumalo@aims-cameroon.org, linkedin: 'https://www.linkedin.com/in/ayanda-khumalo-7757b627a/'}
+  check: Position and origin (Eswatini) from Paulo, Dec 2026. Company location not known, so country is left empty.
+
+- id: moustapha-mahamat-abdelhakim
+  name: Moustapha Mahamat Abdelhakim
+  group: collaborator
+  role_pt: Colaborador
+  role_en: Collaborator
+  institution: AIMS Rwanda
+  country: RW
+  origin: TD
+  photo: moustapha-mahamat-abdelhakim.jpg
+  themes: [forecasting, deeplearning]
+  bio_pt: 'Mestre em Ciência de Dados pelo AIMS Ruanda e mestre em Ciências Atuariais, Estatística e Ciência de Dados pela Sorbonne Université (Instituto de Estatística da Universidade de Paris). Interesses de pesquisa: previsão de séries temporais, deep learning, risco cibernético, risco climático, riscos emergentes e seguro paramétrico.'
+  bio_en: 'MSc in Data Science from AIMS Rwanda and MSc in Actuarial Science, Statistics and Data Science from Sorbonne University (Institute of Statistics of the University of Paris). Research interests: time series forecasting, deep learning, cyber risk, climate risk, emerging risks and parametric insurance.'
+  links: {email: abdelhakimoustapha@gmail.com, linkedin: 'https://www.linkedin.com/in/badaouihakimou/'}
+
+- id: daniel-conegundes
+  name: Daniel Conegundes
+  group: undergrad
+  role_pt: Estudante de graduação
+  role_en: Undergraduate student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: daniel-conegundes.jpg
+  themes: [forecasting]
+  bio_pt: 'Graduando em Estatística na UFBA. Interesses de pesquisa: análise de dados, modelagem estatística, séries temporais e aplicações em R, com foco em ciência de dados e estatística aplicada.'
+  bio_en: 'Undergraduate student in Statistics at the Federal University of Bahia (UFBA), Brazil. Research interests: data analysis, statistical modelling, time series and applications in R, with a focus on data science and applied statistics.'
+  links: {email: danielconegundes1878@gmail.com, lattes: 'https://lattes.cnpq.br/5586015387467353', linkedin: 'https://www.linkedin.com/in/daniel-conegundes-68a5bb305/'}
+  check: Origin BR from studies at UFBA.
+
+- id: ismael-sena-santana
+  name: Ismael Sena Santana
+  group: undergrad
+  role_pt: Estudante de graduação
+  role_en: Undergraduate student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: ismael-sena-santana.jpg
+  themes: [ml, forecasting]
+  bio_pt: 'Estudante de graduação em Estatística na UFBA. Interesses de pesquisa: análise e visualização de dados, inferência estatística, aprendizado de máquina e séries temporais.'
+  bio_en: 'Undergraduate student in Statistics at the Federal University of Bahia (UFBA), Brazil. Research interests: data analysis and visualisation, statistical inference, machine learning and time series.'
+  links: {email: santanaismael2003@gmail.com, lattes: 'https://lattes.cnpq.br/4328399651650995', linkedin: 'https://www.linkedin.com/in/ismael-sena-santana-479019216/'}
+  check: Origin BR from studies at UFBA.
+
+- id: gabriel-wolfovitch
+  name: Gabriel Wolfovitch
+  group: undergrad
+  role_pt: Estudante de graduação
+  role_en: Undergraduate student
+  institution: UFBA
+  country: BR
+  origin: BR
+  photo: gabriel-wolfovitch.jpg
+  themes: [ml, deeplearning]
+  bio_pt: 'Estudante de Engenharia da Computação na UFBA. Interesses de pesquisa: aprendizado supervisionado e redes neurais convolucionais.'
+  bio_en: 'Undergraduate student in Computer Engineering at the Federal University of Bahia (UFBA), Brazil. Research interests: supervised learning and convolutional neural networks.'
+  links: {email: gabrielwolfovitch@gmail.com, lattes: 'https://lattes.cnpq.br/6281010062119843', linkedin: 'https://www.linkedin.com/in/gabriel-wolfovitch/'}
+  check: Origin BR from studies at UFBA.

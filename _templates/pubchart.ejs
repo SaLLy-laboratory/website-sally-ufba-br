@@ -1,0 +1,32 @@
+```{=html}
+<%
+// Papers per year, one colour. With eight research areas a stacked chart would need too many colours;
+// the areas are shown on the Publications page filters and on each research page instead.
+const P = (typeof templateParams !== 'undefined' && templateParams) ? templateParams : {};
+const lang = P.lang || 'pt';
+const pubs = items.filter(i => i.show !== false);   // only papers in journals indexed in JCR or SCImago
+const ys = pubs.map(i => i.year);
+const last = Math.max(...ys), first = Math.max(Math.min(...ys), last - 6);
+const years = []; for (let y = first; y <= last; y++) years.push(y);
+const data = years.map(y => ({y, tot: pubs.filter(i => i.year === y).length}));
+const max = Math.max(...data.map(d => d.tot), 1);
+const total = data.reduce((s, d) => s + d.tot, 0);
+const cap = lang === 'en'
+  ? `Papers in indexed journals (JCR or SCImago) per year, ${first}–${last}: ${total} papers in total. Source: SaLLy's Google Scholar profile.`
+  : `Artigos em periódicos indexados (JCR ou SCImago) por ano, ${first}–${last}: ${total} artigos no total. Fonte: perfil do SaLLy no Google Scholar.`;
+const unit = lang === 'en' ? 'papers' : 'artigos';
+const aria = data.map(d => `${d.y}: ${d.tot}`).join('; ');
+%>
+<figure class="pubchart" role="img" aria-label="<%= cap %> <%= aria %>">
+  <div class="bars">
+  <% for (const d of data) { %>
+    <div class="bar" title="<%= d.y %>: <%= d.tot %> <%= unit %>">
+      <div class="seg" style="height: <%= (100 * d.tot / max).toFixed(1) %>%"></div>
+      <div class="total"><%= d.tot %></div>
+    </div>
+  <% } %>
+  </div>
+  <div class="years"><% for (const d of data) { %><span><%= d.y %></span><% } %></div>
+  <figcaption><%= cap %></figcaption>
+</figure>
+```

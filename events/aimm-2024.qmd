@@ -1,0 +1,36 @@
+---
+title: "AIMM 2024: inteligência artificial para modelagem da malária"
+date: 2024-08-28
+place: "IMECC, Universidade Estadual de Campinas (UNICAMP)"
+description: "Treinamento de três dias sobre IA, aprendizado de máquina e deep learning para modelar a malária e outras doenças infecciosas no Brasil e na América Latina."
+image: ../assets/img/brand/banner-amm.jpg
+---
+
+O **Artificial Intelligence for Malaria (and Infectious Diseases) Modelling in Brazil and Latin America (AIMM 2024)** foi um treinamento intensivo de três dias organizado pelo SaLLy e pela Universidade Estadual de Campinas (UNICAMP), com apoio da Applied Malaria Modelling Network ([AMMnet](https://ammnet.org/)). O objetivo foi preparar os participantes para usar inteligência artificial, aprendizado de máquina e deep learning na modelagem da transmissão da malária e de estratégias de intervenção. O evento, em inglês, também marcou a criação do capítulo brasileiro da AMMnet.
+
+**Datas:** 28 a 30 de agosto de 2024\
+**Local:** Auditório Hebe de Azevedo Biagioni, Instituto de Matemática, Estatística e Computação Científica (IMECC), UNICAMP, Campinas, SP
+
+[Relatório do workshop (PDF, em inglês)](../assets/docs/workshop-report-aimm-2024.pdf){.btn-sally}
+[Material do tutorial no GitHub](https://github.com/samarafk/AIMM2024){.btn-sally-outline}
+
+![Foto oficial do AIMM 2024](../assets/img/events/foto-do-evento-aimm.jpg){fig-alt="Participantes do AIMM 2024 no IMECC, UNICAMP"}
+
+## Programa
+
+**28 de agosto.** Abertura (Veronica González-López e Olawale Awe). Palestra de Luciana Correia Alves: *Como modelos de aprendizado de máquina podem ajudar a vigilância epidemiológica da malária no Brasil?* Visão geral de IA e aprendizado de máquina em saúde (Paulo Canas Rodrigues e Olawale Awe). Preparação de dados de saúde e estudos de caso (Olawale Awe). Introdução à epidemiologia e à dinâmica de transmissão de doenças infecciosas (Deborah Awe).
+
+**29 de agosto.** Modelos compartimentais (SI, SIR, SEIR) (Deborah Awe). *tidymodels* em R com dados de malária (Samara e Tatiana). Modelos de aprendizado de máquina para predição e diagnóstico da malária (Olawale Awe). IA no desenvolvimento de testes diagnósticos para malária (Michael).
+
+**30 de agosto.** Representações estocásticas do DNA mitocondrial do *Plasmodium vivax* (Matheus e Veronica González-López). Sessão prática de aprendizado de máquina e deep learning com dados de malária. Apresentação dos projetos em grupo. Inauguração do capítulo brasileiro da AMMnet e encerramento.
+
+## Organização
+
+**Comissão organizadora local:** Veronica González-López e Olawale Awe (copresidentes), Paulo Canas Rodrigues, João Vítor Rocha da Silva e Deborah Awe.
+
+**Facilitadores e organizadores científicos:** Olawale Awe (coordenador de pesquisa do SaLLy e coordenador nacional da AMMnet no Brasil) e Paulo Canas Rodrigues (diretor do SaLLy).
+
+::: {.logos}
+![](../assets/img/brand/logo-sally.svg){alt="SaLLy"}
+![](../assets/img/brand/logo-imecc-unicamp1.png){alt="IMECC, UNICAMP"}
+:::

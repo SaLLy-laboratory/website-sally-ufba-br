@@ -1,0 +1,10 @@
+---
+title: "Hasnain Iftikhar and Paulo Canas Rodrigues edit a special issue of Stats"
+date: 2026-12-01
+description: "Time series forecasting with statistical, machine learning, deep learning and foundation models."
+categories: [Research, Publications]
+---
+
+SaLLy members Hasnain Iftikhar and Paulo Canas Rodrigues are Guest Editors of the special issue *Advances in Time Series Analysis and Forecasting: Statistical, Machine Learning, Deep Learning, and Foundation Models* of the journal *Stats* (MDPI).
+
+The special issue accepts papers on time series analysis and forecasting until 25 May 2027. See the [special issue page](https://www.mdpi.com/journal/stats/special_issues/58CTG29K93) and the [time series forecasting](../../../research/forecasting.qmd) area.

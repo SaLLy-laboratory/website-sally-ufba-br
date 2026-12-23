@@ -1,0 +1,60 @@
+---
+title: "Generative AI"
+description: "Large language models (LLMs) and other generative models, seen through statistics."
+listing:
+  - id: team
+    contents: ../../data/people.yml
+    template: ../../_templates/people.ejs
+    template-params:
+      lang: en
+      root: "../../"
+      theme: genai
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs
+    template-params:
+      lang: en
+      theme: genai
+      max: 8
+---
+
+::: {.theme-row .t-genai}
+We study large language models (LLMs) and other generative models from a statistical point of view: how they work, when they can be trusted and how to measure the uncertainty of their answers. We also use these models as tools in research and teaching.
+:::
+
+## What we study
+
+- Statistical foundations of LLMs and of the Transformer architecture.
+- Uncertainty, evaluation and trust in generative AI systems.
+- Use of LLMs in data analysis, with applications in biostatistics.
+- Foundation models for time series.
+
+## Where we apply it
+
+Biostatistics and health, data analysis in research, and teaching of statistics and data science.
+
+## Activities
+
+- 7-hour short course *Large Language Models: Statistical Foundations, Transformer Architectures, and Applications in Biostatistics* at IBC 2026 in Seoul, with 43 participants.
+- The [3rd SaLLy Day](../events/sally-day-2025.qmd), in 2025, was about generative AI.
+- Talk *Why AI Still Needs Statistics* at IntelligenceX 2026, National University of Singapore.
+
+## Team
+
+Team leader: Paulo Canas Rodrigues.
+
+::: {#team}
+:::
+
+## Recent publications
+
+::: {#pubs}
+:::
+
+[See all publications](../publications.qmd)
+
+Would you like to collaborate in this area? Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[All research areas](index.qmd)

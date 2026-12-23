@@ -1,0 +1,55 @@
+---
+title: "Modelagem espaço-temporal"
+description: "Modelos bayesianos para dados que variam no espaço e no tempo."
+listing:
+  - id: team
+    contents: ../data/people.yml
+    template: ../_templates/people.ejs
+    template-params:
+      lang: pt
+      root: "../"
+      theme: spatiotemporal
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../data/publications.yml
+    template: ../_templates/publications.ejs
+    template-params:
+      lang: pt
+      theme: spatiotemporal
+      max: 8
+---
+
+::: {.theme-row .t-spatiotemporal}
+Muitos dados mudam ao mesmo tempo no espaço e no tempo: queimadas por município, casos de doenças por região, poluição medida em estações. Construímos modelos, principalmente bayesianos, que levam em conta essas duas dependências e ajudam a entender e prever os padrões.
+:::
+
+## O que estudamos
+
+- Modelos bayesianos espaço-temporais e modelos com variáveis latentes.
+- Efeito de variáveis humanas e climáticas sobre focos de queimadas nos biomas brasileiros.
+- Dinâmica de doenças respiratórias e da COVID-19 no Brasil e no Peru.
+- Visualização espaço-temporal de dados ambientais, como PM10 e descargas atmosféricas.
+- Volume de água em reservatórios do Nordeste do Brasil.
+
+## Onde aplicamos
+
+Meio ambiente, epidemiologia e saúde pública, políticas públicas.
+
+## Equipe
+
+Coordenação: Rodrigo Bulhões.
+
+::: {#team}
+:::
+
+## Publicações recentes
+
+::: {#pubs}
+:::
+
+[Ver todas as publicações](../publications.qmd)
+
+Quer colaborar nesta área? Escreva para [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[Todas as áreas de pesquisa](index.qmd)

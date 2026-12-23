@@ -1,0 +1,10 @@
+---
+title: "Josue Nguinabe leads the start-up AfriMedlink"
+date: 2026-12-02
+description: "Health innovation in Africa, supported by the AIMS Research and Innovation Centre and the Mastercard Foundation."
+categories: [People]
+---
+
+SaLLy member Josue Nguinabe is the co-founder and lead of AfriMedlink, a start-up that wants to make access to medicines in Africa simpler, faster and more reliable, by connecting people to pharmacies that have the medicine in stock.
+
+AfriMedlink is supported by the AIMS Research and Innovation Centre and the Mastercard Foundation and took part in the Momentum Incubator in Kigali, Rwanda. Congratulations to Josue on turning expertise in AI and data science into solutions with social impact.

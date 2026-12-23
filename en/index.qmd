@@ -1,0 +1,137 @@
+---
+pagetitle: "Statistical Learning Laboratory, Federal University of Bahia"
+description: "A research group at the Federal University of Bahia in statistics, data science and artificial intelligence: research, training and consultancy."
+image: ../assets/img/brand/logo-sally-social.png
+listing:
+  - id: chart
+    contents: ../data/publications.yml
+    template: ../_templates/pubchart.ejs
+    template-params:
+      lang: en
+  - id: facts
+    contents: ../data/people.yml
+    template: ../_templates/facts.ejs
+    template-params:
+      lang: en
+  - id: latest
+    contents: ../data/news.yml
+    template: ../_templates/news-list.ejs
+    sort: "date desc"
+    date-format: "YYYY-MM-DD"
+    template-params:
+      lang: en
+      root: ""
+      max: 6
+---
+
+::: {.hero}
+::: {}
+```{=html}
+<h1 class="hero-h1">Transforming data into knowledge</h1>
+```
+
+[The Statistical Learning Laboratory (SaLLy) is a research group at the Federal University of Bahia, Brazil, led by Prof. Paulo Canas Rodrigues. We develop methods in statistics, data science and artificial intelligence, we train students, and we help institutions make better use of their data.]{.lead}
+
+::: {.actions}
+[See our research](research/index.qmd){.btn-sally}
+[Join us](join.qmd){.btn-sally-outline}
+:::
+:::
+
+::: {#chart}
+:::
+:::
+
+::: {.band}
+## An international network based in Salvador {style="margin-top:0"}
+
+Students, professors and researchers from Brazil and other countries work together at SaLLy.
+
+::: {#facts}
+:::
+
+[Meet the team](people.qmd)
+:::
+
+## Research areas
+
+::: {.theme-rows .theme-grid}
+::: {.theme-row .t-forecasting}
+### [Time series forecasting](research/forecasting.qmd)
+We forecast data observed over time, such as energy, air pollution, economics and fires, with classical, hybrid and deep learning models and care for uncertainty.
+:::
+
+::: {.theme-row .t-ml}
+### [Machine learning](research/machine-learning.qmd)
+Machine learning methods with a solid statistical basis for classification, prediction, clustering and decision support, mainly in health.
+:::
+
+::: {.theme-row .t-deeplearning}
+### [Deep learning and artificial intelligence](research/deep-learning.qmd)
+Deep neural networks for images, signals, text and time series, with a focus on the interpretation of seismic data.
+:::
+
+::: {.theme-row .t-genai}
+### [Generative AI](research/generative-ai.qmd)
+Large language models (LLMs) and other generative models seen through statistics: how they work, when they can be trusted and how to measure their uncertainty.
+:::
+
+::: {.theme-row .t-bigdata}
+### [Big data](research/big-data.qmd)
+Methods and applications for large volumes of data, with a focus on social media text and digital democracy.
+:::
+
+::: {.theme-row .t-spatiotemporal}
+### [Spatio-temporal modelling](research/spatio-temporal.qmd)
+Mainly Bayesian models for data that change in space and time, such as fires, respiratory diseases and air pollution.
+:::
+
+::: {.theme-row .t-genetics}
+### [Statistical genetics](research/genetics.qmd)
+Genotype × environment interaction, heritability, QTLs and association studies, with applications in plant breeding.
+:::
+
+::: {.theme-row .t-sports}
+### [Sports analytics](research/sports-analytics.qmd)
+Statistics and machine learning applied to data on players, teams and competitions, with studies on the NBA.
+:::
+
+:::
+
+::: {.band}
+## Consultancy for companies and public bodies {style="margin-top:0"}
+
+Forecasting, statistical modelling, machine learning and training for teams, by researchers from the Federal University of Bahia and partner universities.
+
+[See how we work](consultancy.qmd){.btn-sally}
+:::
+
+## Latest news
+
+::: {#latest}
+:::
+
+[All news](news/index.qmd). You can also follow SaLLy on [LinkedIn](https://www.linkedin.com/company/sally-ufba/) and [Instagram](https://www.instagram.com/sally.laboratory/).
+
+## SaLLy Day
+
+Every year SaLLy organises SaLLy Day, a day of talks, a panel discussion, short courses and posters, open to students, researchers and professionals. The third edition, on 20 September 2025, was about generative AI.
+
+[See all events](events/index.qmd)
+
+::: {.notice}
+**Would you like to work with us?** We welcome undergraduate, master's and PhD students, postdocs and visiting researchers. We also work with companies and public bodies. [Find out how to join](join.qmd).
+:::
+
+## Partner institutions
+
+Universities with a cooperation agreement with SaLLy, and a partner company.
+
+::: {.logos}
+![](../assets/img/brand/logo-uns.png){alt="Universitas Sebelas Maret (UNS), Indonesia"}
+![](../assets/img/brand/logo-uii.png){alt="Universitas Islam Indonesia (UII), Indonesia"}
+![](../assets/img/brand/logo-msu-iit.png){alt="Mindanao State University – Iligan Institute of Technology (MSU-IIT), Philippines"}
+![](../assets/img/brand/logo-carsu.png){alt="Caraga State University (CarSU), Philippines"}
+![](../assets/img/brand/logo-snsu.png){alt="Surigao del Norte State University (SNSU), Philippines"}
+![](../assets/img/brand/ppv-consultoria.png){alt="PPV Consultoria"}
+:::

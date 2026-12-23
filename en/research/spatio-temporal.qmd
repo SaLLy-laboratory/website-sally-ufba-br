@@ -1,0 +1,55 @@
+---
+title: "Spatio-temporal modelling"
+description: "Bayesian models for data that vary in space and time."
+listing:
+  - id: team
+    contents: ../../data/people.yml
+    template: ../../_templates/people.ejs
+    template-params:
+      lang: en
+      root: "../../"
+      theme: spatiotemporal
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs
+    template-params:
+      lang: en
+      theme: spatiotemporal
+      max: 8
+---
+
+::: {.theme-row .t-spatiotemporal}
+Many data change in space and time at once: fires by municipality, disease cases by region, pollution measured at monitoring stations. We build models, mostly Bayesian, that account for both kinds of dependence and help to understand and forecast the patterns.
+:::
+
+## What we study
+
+- Bayesian spatio-temporal models and latent variable models.
+- The effect of human and climate variables on fire spots in Brazilian biomes.
+- The dynamics of respiratory diseases and COVID-19 in Brazil and Peru.
+- Spatio-temporal visualisation of environmental data, such as PM10 and lightning strikes.
+- Water volume in reservoirs in Northeast Brazil.
+
+## Where we apply it
+
+Environment, epidemiology and public health, public policy.
+
+## Team
+
+Team leader: Rodrigo Bulhões.
+
+::: {#team}
+:::
+
+## Recent publications
+
+::: {#pubs}
+:::
+
+[See all publications](../publications.qmd)
+
+Would you like to collaborate in this area? Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[All research areas](index.qmd)

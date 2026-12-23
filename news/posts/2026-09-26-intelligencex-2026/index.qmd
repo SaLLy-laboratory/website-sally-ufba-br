@@ -1,0 +1,10 @@
+---
+title: "SaLLy na IntelligenceX 2026, em Singapura"
+date: 2026-09-26
+description: "Palestra sobre por que a inteligência artificial ainda precisa da estatística."
+categories: [Eventos]
+---
+
+Paulo Canas Rodrigues, diretor do SaLLy, foi palestrante convidado da IntelligenceX 2026 – The Global Quantum × AI Frontier, realizada na National University of Singapore de 24 a 26 de setembro de 2026.
+
+Na palestra *Why AI Still Needs Statistics: Inference, Uncertainty, and Trust in Modern Learning Systems*, Paulo mostrou o papel da estatística na inteligência artificial: inferência, quantificação da incerteza e construção de sistemas confiáveis.

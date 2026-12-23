@@ -1,0 +1,10 @@
+---
+title: "Matheus Meirelles apresenta pesquisa no II EPGECD"
+date: 2026-11-19
+description: "Incerteza em previsão de séries temporais com bootstrap e modelos Transformer."
+categories: [Pesquisa, Estudantes]
+---
+
+Matheus Meirelles, membro do SaLLy, apresentou a pesquisa do seu mestrado no Programa de Pós-Graduação em Estatística e Ciência de Dados (PGECD/UFBA) no II Encontro de Pós-Graduação em Estatística e Ciência de Dados (II EPGECD), de 17 a 19 de novembro de 2026.
+
+A pesquisa trata da quantificação da incerteza em previsão de séries temporais: combina métodos bootstrap com arquiteturas Transformer para construir intervalos de predição. O trabalho faz parte da linha do SaLLy que une estatística, previsão de séries temporais e deep learning.

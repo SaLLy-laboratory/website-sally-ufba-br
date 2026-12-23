@@ -1,0 +1,10 @@
+---
+title: "Artigo do SaLLy abre a primeira edição da revista vISIon, do ISI"
+date: 2025-12-01
+description: "Jonatha Pimentel, Rodrigo Bulhões e Paulo Canas Rodrigues escrevem sobre o que a estatística revela sobre as queimadas no Brasil."
+categories: [Pesquisa, Publicações]
+---
+
+Os membros do SaLLy Jonatha Pimentel, Rodrigo Bulhões e Paulo Canas Rodrigues são autores do primeiro artigo da primeira edição da *vISIon*, a nova revista do International Statistical Institute (ISI).
+
+O artigo, *Beyond the Smoke: What Statistics Reveal About Brazilian Wildfires*, apresenta para um público amplo os resultados do grupo sobre os focos de queimadas no Brasil, obtidos com modelos espaço-temporais bayesianos e com previsão de séries temporais hierárquicas. Veja a área de [modelagem espaço-temporal](../../../research/spatio-temporal.qmd).

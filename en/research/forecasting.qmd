@@ -1,0 +1,56 @@
+---
+title: "Time series forecasting"
+description: "Statistical, hybrid and deep learning models to forecast time series, with measures of uncertainty."
+listing:
+  - id: team
+    contents: ../../data/people.yml
+    template: ../../_templates/people.ejs
+    template-params:
+      lang: en
+      root: "../../"
+      theme: forecasting
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs
+    template-params:
+      lang: en
+      theme: forecasting
+      max: 8
+---
+
+::: {.theme-row .t-forecasting}
+We forecast data that are observed over time: electricity demand and prices, air pollution, economic and financial indicators, and fire spots. We compare classical, hybrid and deep learning models, and we pay special attention to forecast uncertainty.
+:::
+
+## What we study
+
+- Hybrid and decomposition-based models, such as singular spectrum analysis (SSA), STL and kernel regression, combined with statistical and machine learning models.
+- Hierarchical forecasting and forecast reconciliation, for example for regions and sectors whose forecasts must add up.
+- Models for count (integer-valued) time series, such as INAR and BINAR processes.
+- Bootstrap prediction intervals for recurrent neural networks (LSTM) and Transformer models.
+- Robust methods and missing data in time series.
+- Fair model evaluation: when does a complex model really improve the forecast?
+
+## Where we apply it
+
+Electricity, air quality (PM2.5 and PM10), economics and finance (inflation, exchange rates, oil, cryptocurrencies), climate and fires in Brazil, and count series such as disease cases and crimes.
+
+## Team
+
+Team leaders: Javier Linkolk López and Naushad Mamode Khan.
+
+::: {#team}
+:::
+
+## Recent publications
+
+::: {#pubs}
+:::
+
+[See all publications](../publications.qmd)
+
+Would you like to collaborate in this area? Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[All research areas](index.qmd)

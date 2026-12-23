@@ -1,0 +1,57 @@
+---
+title: "Machine learning"
+description: "Supervised and unsupervised learning, explainable AI and decision support."
+listing:
+  - id: team
+    contents: ../../data/people.yml
+    template: ../../_templates/people.ejs
+    template-params:
+      lang: en
+      root: "../../"
+      theme: ml
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs
+    template-params:
+      lang: en
+      theme: ml
+      max: 8
+---
+
+::: {.theme-row .t-ml}
+We use and develop machine learning methods with a solid statistical basis, for classification, prediction, clustering and decision support.
+:::
+
+## What we study
+
+- Supervised and unsupervised learning: trees, support vector machines, ensemble methods, clustering and dimension reduction.
+- Explainable AI and decision-support models in health.
+- Imbalanced data and the evaluation of classifiers.
+- Hyperparameter optimisation and model choice.
+- High-dimensional data: variable selection and robust methods.
+
+Deep learning, generative AI and big data have their own pages: [deep learning and AI](deep-learning.qmd), [generative AI](generative-ai.qmd) and [big data](big-data.qmd).
+
+## Where we apply it
+
+Health (chronic kidney disease, breast cancer, diabetes, malaria), e-commerce, education.
+
+## Team
+
+Team leaders: Jonatha Pimentel and Olawale Awe.
+
+::: {#team}
+:::
+
+## Recent publications
+
+::: {#pubs}
+:::
+
+[See all publications](../publications.qmd)
+
+Would you like to collaborate in this area? Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[All research areas](index.qmd)

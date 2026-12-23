@@ -1,0 +1,57 @@
+---
+title: "3rd SaLLy Day: a revolução da IA generativa"
+date: 2025-09-20
+place: "IME, Universidade Federal da Bahia, Salvador"
+description: "IA generativa e modelos de linguagem (LLMs): impactos na pesquisa, na educação, na linguagem e nas profissões."
+image: ../assets/img/brand/card3sallyday.jpg
+---
+
+A terceira edição do SaLLy Day tratou da IA generativa e dos modelos de linguagem de grande porte (LLMs), e das mudanças que eles trazem para a pesquisa, a educação, a linguagem e a sociedade.
+
+**Data:** 20 de setembro de 2025\
+**Local:** Instituto de Matemática e Estatística, UFBA (evento presencial)
+
+[Livro de resumos (PDF)](../assets/docs/livro-de-resumos-3rd-sally-day.pdf){.btn-sally}
+
+## Programa
+
+| Horário | Atividade |
+|---|---|
+| 09h15–09h30 | Abertura |
+| 09h30–10h30 | Palestra de abertura: *Da Estatística à IA Generativa: construindo pontes entre inferência e algoritmos*, Paulo Canas Rodrigues (SaLLy, UFBA) |
+| 10h30–11h00 | Intervalo |
+| 11h00–12h30 | Mesa-redonda: *IA Generativa e o futuro das profissões: reinvenção ou substituição?* Com Júnia Ortiz (FACOM, UFBA), Luciano Rebouças Oliveira (IC-UFBA; Fiocruz), Fábio Martins (TJBA) e Marcelo Nunes Dourado Rocha (SEI; IHAC/UFBA). Moderação: Vanessa Barros de Oliveira (SaLLy, UFBA) |
+| 12h30–14h00 | Almoço |
+| 14h00–17h30 | Minicurso 1: *Soluções inteligentes para pesquisa com APIs de LLMs*, Ricardo Rocha (UFBA). Minicurso 2: *Mineração de dados e aprendizado de máquina com Orange Data Mining*, Crysttian Paixão (UFBA) |
+| 17h30–18h30 | Sessão de pôsteres |
+| 18h30–18h45 | Encerramento e premiação |
+
+: {.programme}
+
+## Materiais
+
+- [Palestra de abertura, Paulo Canas Rodrigues](../assets/docs/rodriguespc-3rdsallyday.pdf)
+- [Mesa-redonda, Luciano Oliveira](../assets/docs/luciano-3rdsallyday.pdf)
+- [Mesa-redonda, Júnia Ortiz](../assets/docs/junia-3rdsallyday.pdf)
+- [Mesa-redonda, Marcelo Rocha](../assets/docs/marcelo-3rdsallyday.pdf)
+- [Minicurso, Ricardo Rocha](../assets/docs/ricardo-3rdsallyday.pdf)
+
+## Fotos
+
+::: {.photo-grid}
+![](../assets/img/events/sallyday31.jpg){alt="3rd SaLLy Day"}
+![](../assets/img/events/sallyday32.jpg){alt="3rd SaLLy Day"}
+![](../assets/img/events/sallyday33.jpg){alt="3rd SaLLy Day"}
+![](../assets/img/events/sallyday34.jpg){alt="3rd SaLLy Day"}
+![](../assets/img/events/sallyday35.jpg){alt="3rd SaLLy Day"}
+![](../assets/img/events/sallyday36.jpg){alt="3rd SaLLy Day"}
+![](../assets/img/events/sallyday37.jpg){alt="3rd SaLLy Day"}
+![](../assets/img/events/sallyday38.jpg){alt="3rd SaLLy Day"}
+![](../assets/img/events/sallyday39.jpg){alt="3rd SaLLy Day"}
+:::
+
+## Comissões
+
+**Comissão organizadora:** Vanessa Barros de Oliveira (coordenadora), Ana Caroline Pinheiro da Cruz, Beatriz Lopes, Gabriel Ferreira dos Santos, João Vítor Rocha da Silva, Jonatha Pimentel, Kim Leone Silva, Maria Andreina Moreira, Paulo Canas Rodrigues, Raphaela Meira e Vinícius Soares.
+
+**Comissão científica:** Paulo Canas Rodrigues (presidente), Crysttian Paixão, João Vítor Rocha da Silva, Olawale Awe, Rodrigo Bulhões, Valdério Anselmo Reisen, Vanda Lourenço e Vanessa Barros de Oliveira.

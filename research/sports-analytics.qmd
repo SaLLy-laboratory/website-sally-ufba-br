@@ -1,0 +1,55 @@
+---
+title: "Análise esportiva"
+description: "Aprendizado estatístico aplicado a dados de jogadores, equipes e competições."
+listing:
+  - id: team
+    contents: ../data/people.yml
+    template: ../_templates/people.ejs
+    template-params:
+      lang: pt
+      root: "../"
+      theme: sports
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../data/publications.yml
+    template: ../_templates/publications.ejs
+    template-params:
+      lang: pt
+      theme: sports
+      max: 8
+---
+
+::: {.theme-row .t-sports}
+Aplicamos estatística e aprendizado de máquina a dados esportivos para entender o desempenho de jogadores e equipes e apoiar decisões. Boa parte do trabalho até agora usa dados da NBA, a liga norte-americana de basquete.
+:::
+
+## O que estudamos
+
+- As fases históricas da temporada regular da NBA e os fatores de sucesso das equipes.
+- Seleção dos melhores jogadores da temporada com aprendizado não supervisionado.
+- Novas posições defensivas no basquete, identificadas a partir dos dados.
+
+Estamos abertos a parcerias com treinadores, atletas e organizações esportivas.
+
+## Onde aplicamos
+
+Basquete e outros esportes coletivos, avaliação de atletas, estratégia de jogo.
+
+## Equipe
+
+Coordenação: João Vítor Rocha da Silva.
+
+::: {#team}
+:::
+
+## Publicações recentes
+
+::: {#pubs}
+:::
+
+[Ver todas as publicações](../publications.qmd)
+
+Quer colaborar nesta área? Escreva para [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[Todas as áreas de pesquisa](index.qmd)

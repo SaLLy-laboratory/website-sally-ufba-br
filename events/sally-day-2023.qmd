@@ -1,0 +1,48 @@
+---
+title: "1st SaLLy Day: um dia de aprendizado estatístico"
+date: 2023-10-28
+place: "Universidade Federal da Bahia, Salvador"
+description: "A primeira edição: aprendizado estatístico, mercado de trabalho em ciência de dados e minicursos práticos."
+image: ../assets/img/brand/card1stsallyday.jpg
+---
+
+O primeiro SaLLy Day reuniu estudantes, pesquisadores e profissionais para um dia sobre aprendizado estatístico, mercado de trabalho e prática em ciência de dados.
+
+**Data:** 28 de outubro de 2023\
+**Local:** Auditório do Instituto de Biologia, UFBA
+
+[Livro de resumos (PDF)](../assets/docs/livro-de-resumos-1st-sally-day.pdf){.btn-sally}
+
+## Programa
+
+| Horário | Atividade |
+|---|---|
+| 09h00–09h30 | Abertura |
+| 09h30–10h30 | Conferência de abertura: *Aprendizado estatístico: transformando dados em conhecimento*, Paulo Canas Rodrigues |
+| 10h30–11h00 | Café |
+| 11h00–12h30 | Mesa-redonda sobre o mercado de trabalho. Com Carlos Senra (VX Case), Gabriela Borges (iFood), Júnia Ortiz (Senai Cimatec) e Suzana Lima (Zup Innovation). Coordenação: João Vítor Rocha (VX Case) |
+| 12h30–14h00 | Almoço |
+| 14h00–17h30 | Minicurso 1: *Introdução ao aprendizado de máquina não supervisionado: teoria e prática*, Arthur Rios de Azevedo e João Vítor Rocha da Silva. Minicurso 2: *Mineração de dados com Orange Data Mining*, Crysttian Paixão |
+| 17h30–18h30 | Sessão de pôsteres |
+
+: {.programme}
+
+## Fotos
+
+::: {.photo-grid}
+![](../assets/img/events/sallyday1.jpg){alt="1st SaLLy Day"}
+![](../assets/img/events/sallyday2.jpg){alt="1st SaLLy Day"}
+![](../assets/img/events/sallyday3.jpg){alt="1st SaLLy Day"}
+![](../assets/img/events/sallyday4.jpg){alt="1st SaLLy Day"}
+![](../assets/img/events/sallyday5.jpg){alt="1st SaLLy Day"}
+![](../assets/img/events/sallyday9.jpg){alt="1st SaLLy Day"}
+![](../assets/img/events/sallyday10.jpg){alt="1st SaLLy Day"}
+![](../assets/img/events/sallyday11.jpg){alt="1st SaLLy Day"}
+![](../assets/img/events/sallyday12.jpg){alt="1st SaLLy Day"}
+:::
+
+## Comissões
+
+**Comissão organizadora local:** João Vítor Rocha da Silva (presidente), Ana Caroline Pinheiro da Cruz, Arthur Rios de Azevedo, Beatriz Lopes, Jonatha Pimentel, Kim Leone Silva, Marcelo Fonseca, Maria Andreina Moreira e Paulo Canas Rodrigues.
+
+**Comissão científica:** Paulo Canas Rodrigues (presidente), Crysttian Paixão, João Vítor Rocha da Silva, Nayguel Costa, Rodrigo Bulhões e Valdério Anselmo Reisen.

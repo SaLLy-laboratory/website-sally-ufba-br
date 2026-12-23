@@ -1,0 +1,10 @@
+---
+title: "Visita à Universitas Sebelas Maret, na Indonésia"
+date: 2026-10-29
+description: "Paulo Canas Rodrigues participou de atividades acadêmicas e de pesquisa na UNS, parceira do SaLLy."
+categories: [Parcerias]
+---
+
+Em 29 de outubro de 2026, o diretor do SaLLy, Paulo Canas Rodrigues, visitou a Universitas Sebelas Maret (UNS), em Surakarta, Indonésia, onde participou de atividades acadêmicas e de pesquisa em estatística, aprendizado estatístico e séries temporais. A visita reforçou a colaboração entre o SaLLy/UFBA e a UNS, com pesquisa conjunta e formação de estudantes. Na mesma viagem, ele também visitou a Universitas Muhammadiyah Semarang (UNIMUS).
+
+A UNS é uma das [instituições parceiras](../../../about.qmd) do SaLLy.

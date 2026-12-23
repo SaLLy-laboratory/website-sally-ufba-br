@@ -1,0 +1,77 @@
+---
+title: "Research"
+description: "SaLLy's eight research areas, from time series forecasting to generative AI and statistical genetics."
+---
+
+Research at SaLLy combines **new methods** and **applications to real problems**. We work in eight areas, which often overlap. Each area has team leaders, students and collaborators from several institutions.
+
+::: {.theme-rows}
+::: {.theme-row .t-forecasting}
+### [Time series forecasting](forecasting.qmd)
+We forecast data observed over time, such as energy, air pollution, economics and fires, with classical, hybrid and deep learning models and care for uncertainty.
+
+*Team leaders: Javier Linkolk López and Naushad Mamode Khan.*
+:::
+
+::: {.theme-row .t-ml}
+### [Machine learning](machine-learning.qmd)
+Machine learning methods with a solid statistical basis for classification, prediction, clustering and decision support, mainly in health.
+
+*Team leaders: Jonatha Pimentel and Olawale Awe.*
+:::
+
+::: {.theme-row .t-deeplearning}
+### [Deep learning and artificial intelligence](deep-learning.qmd)
+Deep neural networks for images, signals, text and time series, with a focus on the interpretation of seismic data.
+
+*Team leader: Nayguel Costa.*
+:::
+
+::: {.theme-row .t-genai}
+### [Generative AI](generative-ai.qmd)
+Large language models (LLMs) and other generative models seen through statistics: how they work, when they can be trusted and how to measure their uncertainty.
+
+*Team leader: Paulo Canas Rodrigues.*
+:::
+
+::: {.theme-row .t-bigdata}
+### [Big data](big-data.qmd)
+Methods and applications for large volumes of data, with a focus on social media text and digital democracy.
+
+*Team leader: Crysttian Paixão.*
+:::
+
+::: {.theme-row .t-spatiotemporal}
+### [Spatio-temporal modelling](spatio-temporal.qmd)
+Mainly Bayesian models for data that change in space and time, such as fires, respiratory diseases and air pollution.
+
+*Team leader: Rodrigo Bulhões.*
+:::
+
+::: {.theme-row .t-genetics}
+### [Statistical genetics](genetics.qmd)
+Genotype × environment interaction, heritability, QTLs and association studies, with applications in plant breeding.
+
+*Team leader: Vanda Lourenço.*
+:::
+
+::: {.theme-row .t-sports}
+### [Sports analytics](sports-analytics.qmd)
+Statistics and machine learning applied to data on players, teams and competitions, with studies on the NBA.
+
+*Team leader: João Vítor Rocha da Silva.*
+:::
+
+:::
+
+## Application areas
+
+Environment and climate, energy, health and epidemiology, agriculture and plant breeding, economics and finance, public policy, sports, education, industry and business.
+
+## Work with us
+
+We welcome collaborations with other research groups in Brazil and abroad, including support with data analysis for master's and PhD theses and research projects in any field. Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+The full list of publications by SaLLy members is on the [publications](../publications.qmd) page and on our [Google Scholar profile](https://scholar.google.com/citations?user=lF9yHwcAAAAJ).
+
+The group's code is on [SaLLy's GitHub](https://github.com/SaLLy-laboratory), and course and talk materials are on the [training](../training.qmd#materials) page.

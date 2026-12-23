@@ -1,0 +1,55 @@
+---
+title: "Sports analytics"
+description: "Statistical learning applied to data on players, teams and competitions."
+listing:
+  - id: team
+    contents: ../../data/people.yml
+    template: ../../_templates/people.ejs
+    template-params:
+      lang: en
+      root: "../../"
+      theme: sports
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs
+    template-params:
+      lang: en
+      theme: sports
+      max: 8
+---
+
+::: {.theme-row .t-sports}
+We apply statistics and machine learning to sports data to understand the performance of players and teams and to support decisions. Most of the work so far uses data from the NBA, the North American basketball league.
+:::
+
+## What we study
+
+- The historical eras of the NBA regular season and the factors behind team success.
+- Selecting the best players of a season with unsupervised learning.
+- New defensive positions in basketball, found from the data.
+
+We are open to partnerships with coaches, athletes and sports organisations.
+
+## Where we apply it
+
+Basketball and other team sports, player evaluation, game strategy.
+
+## Team
+
+Team leader: João Vítor Rocha da Silva.
+
+::: {#team}
+:::
+
+## Recent publications
+
+::: {#pubs}
+:::
+
+[See all publications](../publications.qmd)
+
+Would you like to collaborate in this area? Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[All research areas](index.qmd)

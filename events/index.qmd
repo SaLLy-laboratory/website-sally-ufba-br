@@ -1,0 +1,36 @@
+---
+title: "Eventos"
+description: "SaLLy Day, treinamentos e seminários organizados pelo Statistical Learning Laboratory (SaLLy)."
+listing:
+  - id: events
+    contents: "*.qmd"
+    exclude:
+      filename: "index.qmd"
+    sort: "date desc"
+    date-format: "D MMM YYYY"
+    template: ../_templates/events.ejs
+    fields: [title, date, description, image, path, place]
+---
+
+## SaLLy Day
+
+O SaLLy Day é o encontro anual do laboratório: um dia com palestra, mesa-redonda, minicursos e sessão de pôsteres com prêmio, aberto a estudantes, pesquisadores e profissionais. Também organizamos treinamentos, como o AIMM 2024, e seminários com pesquisadores convidados.
+
+Para receber os anúncios dos próximos eventos, entre na [lista de e-mails do SaLLy](https://groups.google.com/g/sally-lab).
+
+::: {#events}
+:::
+
+## Seminários
+
+O SaLLy organiza seminários com pesquisadores convidados, abertos ao público.
+
+**Seminário sobre IA generativa e modelos de linguagem (LLMs)**, 2 de junho de 2025, Auditório do Instituto de Matemática e Estatística da UFBA. Organizado pelo SaLLy com a disciplina *Large Language Models: Foundations and Inference*, do PGECD/UFBA. [Gravação no YouTube](https://youtube.com/live/xNbl2n1ZbQI).
+
+- **David Banks** (Duke University, EUA): *Text Networks*
+- **Weijie Su** (University of Pennsylvania, EUA): *Do Large Language Models Need Statistical Foundations?*
+
+**Seminários de 24 de março de 2025**, Auditório do Instituto de Matemática e Estatística da UFBA.
+
+- **Paula Brito** (Universidade do Porto, Portugal), 15h00: *Modelos esparsos robustos e detecção de observações atípicas em dados distribucionais multivariados*
+- **Immanuel M. Bomze** (Universidade de Viena, Áustria), 16h00: *Feature selection in biclassifying SVM by means of strict sparsity control*

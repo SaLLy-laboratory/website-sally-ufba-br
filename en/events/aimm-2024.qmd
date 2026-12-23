@@ -1,0 +1,36 @@
+---
+title: "AIMM 2024: artificial intelligence for malaria modelling"
+date: 2024-08-28
+place: "IMECC, University of Campinas (UNICAMP)"
+description: "A three-day training on AI, machine learning and deep learning to model malaria and other infectious diseases in Brazil and Latin America."
+image: ../../assets/img/brand/banner-amm.jpg
+---
+
+**Artificial Intelligence for Malaria (and Infectious Diseases) Modelling in Brazil and Latin America (AIMM 2024)** was a three-day intensive training organised by SaLLy and the University of Campinas (UNICAMP), sponsored by the Applied Malaria Modelling Network ([AMMnet](https://ammnet.org/)). It prepared participants to use artificial intelligence, machine learning and deep learning to model malaria spread and intervention strategies. The training was in English and also launched the AMMnet Brazil chapter.
+
+**Dates:** 28–30 August 2024\
+**Venue:** Hebe de Azevedo Biagioni Auditorium, Institute of Mathematics, Statistics and Scientific Computing (IMECC), UNICAMP, Campinas, Brazil
+
+[Workshop report (PDF)](../../assets/docs/workshop-report-aimm-2024.pdf){.btn-sally}
+[Tutorial material on GitHub](https://github.com/samarafk/AIMM2024){.btn-sally-outline}
+
+![Official AIMM 2024 photo](../../assets/img/events/foto-do-evento-aimm.jpg){fig-alt="AIMM 2024 participants at IMECC, UNICAMP"}
+
+## Programme
+
+**28 August.** Welcome (Veronica González-López and Olawale Awe). Keynote by Luciana Correia Alves: *How can machine learning models help malaria epidemiological surveillance in Brazil?* Overview of AI and machine learning in healthcare modelling (Paulo Canas Rodrigues and Olawale Awe). Handling health data and case studies (Olawale Awe). Introduction to the epidemiology and transmission of infectious diseases (Deborah Awe).
+
+**29 August.** Compartmental models (SI, SIR, SEIR) (Deborah Awe). *tidymodels* in R with malaria data (Samara and Tatiana). Machine learning models for malaria prediction and diagnosis (Olawale Awe). AI in the development of malaria diagnostic tests (Michael).
+
+**30 August.** Stochastic representations of the mitochondrial DNA of *Plasmodium vivax* (Matheus and Veronica González-López). Hands-on session on machine learning and deep learning with malaria data. Group project presentations. Launch of the AMMnet Brazil chapter and closing.
+
+## Organisers
+
+**Local organising committee:** Veronica González-López and Olawale Awe (co-chairs), Paulo Canas Rodrigues, João Vítor Rocha da Silva and Deborah Awe.
+
+**Facilitators and scientific organisers:** Olawale Awe (SaLLy research team leader and national coordinator of AMMnet in Brazil) and Paulo Canas Rodrigues (SaLLy director).
+
+::: {.logos}
+![](../../assets/img/brand/logo-sally.svg){alt="SaLLy"}
+![](../../assets/img/brand/logo-imecc-unicamp1.png){alt="IMECC, UNICAMP"}
+:::

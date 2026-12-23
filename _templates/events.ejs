@@ -1,0 +1,14 @@
+```{=html}
+<ul class="event-list">
+<% for (const item of items) { %>
+  <li>
+    <a href="<%- item.path %>" tabindex="-1" aria-hidden="true"><% if (item.image) { %><img src="<%- item.image %>" alt="" loading="lazy"><% } %></a>
+    <div>
+      <time><%= item.date %></time><% if (item.place) { %>, <%= item.place %><% } %>
+      <h3><a href="<%- item.path %>"><%= item.title %></a></h3>
+      <% if (item.description) { %><p><%= item.description %></p><% } %>
+    </div>
+  </li>
+<% } %>
+</ul>
+```

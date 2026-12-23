@@ -1,0 +1,10 @@
+---
+title: "Matheus Meirelles presents his research at II EPGECD"
+date: 2026-11-19
+description: "Uncertainty in time series forecasting with the bootstrap and Transformer models."
+categories: [Research, Students]
+---
+
+Matheus Meirelles, a SaLLy member, presented his master's research in the Graduate Programme in Statistics and Data Science (PGECD/UFBA) at the 2nd Graduate Meeting in Statistics and Data Science (II EPGECD), held from 17 to 19 November 2026.
+
+His research is about measuring uncertainty in time series forecasting: it combines bootstrap methods with Transformer architectures to build prediction intervals. The work is part of SaLLy's research at the meeting point of statistics, time series forecasting and deep learning.

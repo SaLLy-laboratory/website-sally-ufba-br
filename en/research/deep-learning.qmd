@@ -1,0 +1,54 @@
+---
+title: "Deep learning and artificial intelligence"
+description: "Deep neural networks for images, signals, text and time series."
+listing:
+  - id: team
+    contents: ../../data/people.yml
+    template: ../../_templates/people.ejs
+    template-params:
+      lang: en
+      root: "../../"
+      theme: deeplearning
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs
+    template-params:
+      lang: en
+      theme: deeplearning
+      max: 8
+---
+
+::: {.theme-row .t-deeplearning}
+We use deep neural networks to learn patterns in large and complex data: images, signals, text and time series. A strong line of the group is the interpretation of seismic data with deep learning.
+:::
+
+## What we study
+
+- Deep neural networks: fully connected, convolutional and recurrent networks (LSTM and GRU), autoencoders and Transformers.
+- Classification and segmentation of images and signals, such as seismic facies classification with active learning.
+- Deep learning for time series forecasting, and prediction intervals for these forecasts.
+- Fair comparison between neural networks and simpler statistical models.
+
+## Where we apply it
+
+Geosciences and oil, energy, finance, environment and health.
+
+## Team
+
+Team leader: Nayguel Costa.
+
+::: {#team}
+:::
+
+## Recent publications
+
+::: {#pubs}
+:::
+
+[See all publications](../publications.qmd)
+
+Would you like to collaborate in this area? Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[All research areas](index.qmd)
