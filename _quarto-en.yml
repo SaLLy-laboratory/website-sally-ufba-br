@@ -33,7 +33,7 @@ website:
         href: en/consultancy.qmd
       - text: Join us
         href: en/join.qmd
-      - text: About and contact
+      - text: Contact
         href: en/about.qmd
     tools:
       - icon: envelope

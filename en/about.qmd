@@ -1,21 +1,11 @@
 ---
-title: "About SaLLy and contact"
+title: "Contact"
 aliases:
   - contact.html
-description: "Who we are: the Statistical Learning Laboratory (SaLLy) at the Federal University of Bahia."
-listing:
-  - id: institutions
-    contents: ../data/people.yml
-    template: ../_templates/institutions.ejs
+description: "How to reach the Statistical Learning Laboratory (SaLLy) at the Federal University of Bahia, and who we are."
 ---
 
-The **Statistical Learning Laboratory (SaLLy)** is a hub for research, training and consultancy in statistics, data science and artificial intelligence. It was created in 2020 at the Federal University of Bahia (UFBA) in Salvador, Brazil, and brings together the research group of Prof. Paulo Canas Rodrigues, with collaborators and students from Brazil and other countries.
-
-Our motto is **transforming data into knowledge**.
-
-## Contact {#contact}
-
-::: {.contact-box}
+::: {.contact-box #contact}
 **Statistical Learning Laboratory (SaLLy)**\
 Institute of Mathematics and Statistics, Federal University of Bahia, Salvador, Brazil
 
@@ -23,6 +13,12 @@ SaLLy works as a network and has no room of its own. The best way to reach us is
 
 For news, events and opportunities, join the [SaLLy mailing list](https://groups.google.com/g/sally-lab). SaLLy is also on [LinkedIn](https://www.linkedin.com/company/sally-ufba/), [Instagram](https://www.instagram.com/sally.laboratory/), [Google Scholar](https://scholar.google.com/citations?user=lF9yHwcAAAAJ) and [GitHub](https://github.com/SaLLy-laboratory).
 :::
+
+## About SaLLy
+
+The **Statistical Learning Laboratory (SaLLy)** is a hub for research, training and consultancy in statistics, data science and artificial intelligence. It was created in 2020 at the Federal University of Bahia (UFBA) in Salvador, Brazil, and brings together the research group of Prof. Paulo Canas Rodrigues, with collaborators and students from Brazil and other countries.
+
+Our motto is **transforming data into knowledge**.
 
 ## What we do
 
@@ -42,19 +38,12 @@ See also the [awards](awards.qmd) received by group members.
 We have cooperation agreements (memoranda of understanding) with Universitas Sebelas Maret (UNS, Indonesia), Universitas Islam Indonesia (UII, Indonesia), Mindanao State University – Iligan Institute of Technology (MSU-IIT, Philippines), Caraga State University (CarSU, Philippines) and Surigao del Norte State University (SNSU, Philippines), for joint research, co-supervision of students, exchanges and courses. We also work with PPV Consultoria.
 
 ::: {.logos}
-![](../assets/img/brand/logo-uns.png){alt="Universitas Sebelas Maret (UNS), Indonesia"}
-![](../assets/img/brand/logo-uii.png){alt="Universitas Islam Indonesia (UII), Indonesia"}
-![](../assets/img/brand/logo-msu-iit.png){alt="Mindanao State University – Iligan Institute of Technology (MSU-IIT), Philippines"}
-![](../assets/img/brand/logo-carsu.png){alt="Caraga State University (CarSU), Philippines"}
-![](../assets/img/brand/logo-snsu.png){alt="Surigao del Norte State University (SNSU), Philippines"}
+[![](../assets/img/brand/logo-uns.png){alt="Universitas Sebelas Maret (UNS), Indonesia"}](https://uns.ac.id/)
+[![](../assets/img/brand/logo-uii.png){alt="Universitas Islam Indonesia (UII), Indonesia"}](https://www.uii.ac.id/en/)
+[![](../assets/img/brand/logo-msu-iit.png){alt="Mindanao State University – Iligan Institute of Technology (MSU-IIT), Philippines"}](https://www.msuiit.edu.ph/)
+[![](../assets/img/brand/logo-carsu.png){alt="Caraga State University (CarSU), Philippines"}](https://www.carsu.edu.ph/)
+[![](../assets/img/brand/logo-snsu.png){alt="Surigao del Norte State University (SNSU), Philippines"}](https://snsu.edu.ph/)
 ![](../assets/img/brand/ppv-consultoria.png){alt="PPV Consultoria"}
 :::
 
 Would you like to partner with SaLLy? Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
-
-## Where our members work
-
-This list is built from the people page (number of members in brackets).
-
-::: {#institutions}
-:::
