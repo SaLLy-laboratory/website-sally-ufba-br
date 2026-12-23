@@ -128,10 +128,10 @@ Every year SaLLy organises SaLLy Day, a day of talks, a panel discussion, short 
 Universities with a cooperation agreement with SaLLy, and a partner company.
 
 ::: {.logos}
-![](../assets/img/brand/logo-uns.png){alt="Universitas Sebelas Maret (UNS), Indonesia"}
-![](../assets/img/brand/logo-uii.png){alt="Universitas Islam Indonesia (UII), Indonesia"}
-![](../assets/img/brand/logo-msu-iit.png){alt="Mindanao State University – Iligan Institute of Technology (MSU-IIT), Philippines"}
-![](../assets/img/brand/logo-carsu.png){alt="Caraga State University (CarSU), Philippines"}
-![](../assets/img/brand/logo-snsu.png){alt="Surigao del Norte State University (SNSU), Philippines"}
+[![](../assets/img/brand/logo-uns.png){alt="Universitas Sebelas Maret (UNS), Indonesia"}](https://uns.ac.id/)
+[![](../assets/img/brand/logo-uii.png){alt="Universitas Islam Indonesia (UII), Indonesia"}](https://www.uii.ac.id/en/)
+[![](../assets/img/brand/logo-msu-iit.png){alt="Mindanao State University – Iligan Institute of Technology (MSU-IIT), Philippines"}](https://www.msuiit.edu.ph/)
+[![](../assets/img/brand/logo-carsu.png){alt="Caraga State University (CarSU), Philippines"}](https://www.carsu.edu.ph/)
+[![](../assets/img/brand/logo-snsu.png){alt="Surigao del Norte State University (SNSU), Philippines"}](https://snsu.edu.ph/)
 ![](../assets/img/brand/ppv-consultoria.png){alt="PPV Consultoria"}
 :::

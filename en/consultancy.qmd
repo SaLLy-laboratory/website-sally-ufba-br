@@ -7,6 +7,86 @@ We help companies, public bodies and researchers make decisions based on data. T
 
 [Ask for a first meeting](mailto:sally.laboratory@gmail.com?subject=SaLLy%20consultancy){.btn-sally}
 
+## Sectors we work with
+
+You do not need to know which method to use: tell us about your problem and we will help you find the way. We work with public bodies and companies in Bahia, across Brazil and abroad. Some sectors and typical questions:
+
+::: {.sectors}
+::: {.sector}
+**Energy and water**\
+*“How much energy or water will we need next month?”*\
+Forecasts of demand and generation, including wind and solar power.
+:::
+
+::: {.sector}
+**Environment and climate**\
+*“How do climate and land use affect our region?”*\
+Monitoring, risk maps and forecasts of extreme events.
+:::
+
+::: {.sector}
+**Public health**\
+*“Where and when will cases rise?”*\
+Disease surveillance, forecasts of cases and hospital admissions, and service planning.
+:::
+
+::: {.sector}
+**Agriculture and plant breeding**\
+*“Which variety yields most in each region?”*\
+Field trials, genotype × environment interaction and crop forecasts.
+:::
+
+::: {.sector}
+**Industry, oil and gas**\
+*“How can we reduce failures and losses in production?”*\
+Statistical quality control, predictive maintenance and analysis of sensor and geophysical data.
+:::
+
+::: {.sector}
+**Retail and services**\
+*“How much will we sell, and how much stock should we keep?”*\
+Demand forecasting and analysis of customers and prices.
+:::
+
+::: {.sector}
+**Economics and finance**\
+*“How will prices, inflation and credit risk behave?”*\
+Forecasts of economic series, risk models and market analysis.
+:::
+
+::: {.sector}
+**Public administration**\
+*“How can we use government data to plan and audit?”*\
+Indicator dashboards, sampling for audits and evaluation of public policies.
+:::
+
+::: {.sector}
+**Education**\
+*“Which students are most at risk of dropping out?”*\
+Analysis of performance and dropout, and evaluation of programmes.
+:::
+
+::: {.sector}
+**Public safety**\
+*“Where and when do most incidents happen?”*\
+Maps and time series of incidents to plan actions.
+:::
+
+::: {.sector}
+**Tourism and transport**\
+*“How many visitors and passengers should we expect in summer and at Carnival?”*\
+Demand forecasting and planning of services and timetables.
+:::
+
+::: {.sector}
+**Sport**\
+*“How can we measure the performance of athletes and teams?”*\
+Analysis of games and players, and forecasts of results.
+:::
+:::
+
+The group has published applied work in energy, agriculture and food, environment and climate, health, economics and finance, and sport. See our [research areas](research/index.qmd) and [publications](publications.qmd).
+
 ## What we do
 
 **Forecasting and planning.** Forecasts of demand, sales, prices, energy load and other time series, with the uncertainty of each forecast, to plan purchases, stock and budgets.
@@ -22,10 +102,6 @@ We help companies, public bodies and researchers make decisions based on data. T
 **Training for teams.** Courses made to measure in R, Python, forecasting, machine learning and generative AI, like the short courses we give at SaLLy Day and at conferences.
 
 **Support for theses and projects.** Advice on the data analysis of theses and research projects.
-
-## Fields where the group has experience
-
-SaLLy members have published applied work in energy, agriculture and food, environment and climate, health, economics and finance, and sport. See our [research areas](research/index.qmd) and [publications](publications.qmd).
 
 ## Ways of working
 

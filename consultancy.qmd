@@ -7,6 +7,86 @@ Ajudamos empresas, órgãos públicos e pesquisadores a tomar decisões com base
 
 [Peça uma conversa inicial](mailto:sally.laboratory@gmail.com?subject=Consultoria%20SaLLy){.btn-sally}
 
+## Setores atendidos
+
+Você não precisa saber qual método usar: conte o seu problema e nós ajudamos a encontrar o caminho. Atendemos órgãos públicos e empresas da Bahia, do Nordeste e de todo o Brasil. Alguns setores e perguntas típicas:
+
+::: {.sectors}
+::: {.sector}
+**Energia e saneamento**\
+*“Quanta energia ou água vamos precisar no próximo mês?”*\
+Previsão de consumo e de geração, inclusive eólica e solar.
+:::
+
+::: {.sector}
+**Meio ambiente e clima**\
+*“Como o clima e o uso da terra afetam a nossa região?”*\
+Monitoramento, mapas de risco e previsão de eventos extremos.
+:::
+
+::: {.sector}
+**Saúde pública**\
+*“Onde e quando os casos vão aumentar?”*\
+Vigilância de doenças, previsão de casos e de internações e planejamento de serviços.
+:::
+
+::: {.sector}
+**Agricultura e melhoramento de plantas**\
+*“Qual variedade rende mais em cada região?”*\
+Ensaios de campo, interação genótipo × ambiente e previsão de safra.
+:::
+
+::: {.sector}
+**Indústria, petróleo e gás**\
+*“Como reduzir falhas e perdas na produção?”*\
+Controle estatístico de qualidade, manutenção preditiva e análise de dados de sensores e geofísicos.
+:::
+
+::: {.sector}
+**Comércio e serviços**\
+*“Quanto vamos vender e quanto devemos ter em estoque?”*\
+Previsão de demanda e análise de clientes e de preços.
+:::
+
+::: {.sector}
+**Economia e finanças**\
+*“Como vão se comportar os preços, a inflação e o risco de crédito?”*\
+Previsão de séries econômicas, modelos de risco e análise de mercado.
+:::
+
+::: {.sector}
+**Gestão pública**\
+*“Como usar os dados do governo para planejar e fiscalizar?”*\
+Painéis de indicadores, amostragem para auditoria e avaliação de políticas públicas.
+:::
+
+::: {.sector}
+**Educação**\
+*“Quais alunos correm mais risco de abandonar os estudos?”*\
+Análise de desempenho e de evasão e avaliação de programas.
+:::
+
+::: {.sector}
+**Segurança pública**\
+*“Onde e quando acontecem mais ocorrências?”*\
+Mapas e séries de ocorrências para planejar as ações.
+:::
+
+::: {.sector}
+**Turismo e transporte**\
+*“Quantos visitantes e passageiros esperar no verão e no Carnaval?”*\
+Previsão de demanda e planejamento de serviços e de horários.
+:::
+
+::: {.sector}
+**Esporte**\
+*“Como medir o desempenho de atletas e de equipes?”*\
+Análise de jogos e de jogadores e previsão de resultados.
+:::
+:::
+
+O grupo já publicou trabalhos aplicados em energia, agricultura e alimentos, meio ambiente e clima, saúde, economia e finanças, e esporte. Veja as [áreas de pesquisa](research/index.qmd) e as [publicações](publications.qmd).
+
 ## O que fazemos
 
 **Previsão e planejamento.** Previsão de demanda, vendas, preços, carga de energia e outras séries no tempo, com a incerteza de cada previsão, para planejar compras, estoques e orçamento.
@@ -22,10 +102,6 @@ Ajudamos empresas, órgãos públicos e pesquisadores a tomar decisões com base
 **Cursos para equipes.** Treinamentos sob medida em R, Python, previsão, aprendizado de máquina e IA generativa, como os minicursos que oferecemos no SaLLy Day e em congressos.
 
 **Apoio a teses e projetos.** Orientação na análise de dados de dissertações, teses e projetos de pesquisa.
-
-## Áreas com experiência do grupo
-
-Os membros do SaLLy já publicaram trabalhos aplicados em energia, agricultura e alimentos, meio ambiente e clima, saúde, economia e finanças, e esporte. Veja as [áreas de pesquisa](research/index.qmd) e as [publicações](publications.qmd).
 
 ## Formas de trabalho
 

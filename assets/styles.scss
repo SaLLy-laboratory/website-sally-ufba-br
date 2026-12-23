@@ -196,6 +196,15 @@ h1.hero-h1 { font-size: 2.7rem; font-weight: 700; margin: .4rem 0 .6rem; line-he
 .logos { display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; margin: 1rem 0; }
 .logos > p { display: flex; flex-wrap: wrap; gap: 1.6rem 2.4rem; align-items: center; margin: 0; }
 .logos img { max-height: 56px; width: auto; filter: grayscale(.15); }
+.logos a { display: inline-flex; border-radius: 4px; }
+.logos a:hover img { filter: none; }
+
+// consultancy: sectors and typical client questions
+.sectors { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.1rem 1.8rem; margin: 1rem 0 1.4rem; }
+.sector { border-left: 4px solid #21918c; padding: .2rem 0 .2rem .9rem; }
+.sector p { margin: 0; font-size: .93rem; color: #3c4256; line-height: 1.5; }
+.sector strong { color: $sally-ink; font-size: 1rem; }
+.sector em { color: #2f3548; }
 
 // ---------- people ----------
 .people-grid {

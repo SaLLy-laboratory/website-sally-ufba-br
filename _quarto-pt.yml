@@ -34,7 +34,7 @@ website:
         href: consultancy.qmd
       - text: Junte-se a nós
         href: join.qmd
-      - text: Sobre e contato
+      - text: Contato
         href: about.qmd
     tools:
       - icon: envelope

@@ -128,10 +128,10 @@ Todo ano o SaLLy organiza o SaLLy Day, um dia de palestras, mesa-redonda, minicu
 Universidades com acordo de cooperação com o SaLLy e empresa parceira.
 
 ::: {.logos}
-![](assets/img/brand/logo-uns.png){alt="Universitas Sebelas Maret (UNS), Indonésia"}
-![](assets/img/brand/logo-uii.png){alt="Universitas Islam Indonesia (UII), Indonésia"}
-![](assets/img/brand/logo-msu-iit.png){alt="Mindanao State University – Iligan Institute of Technology (MSU-IIT), Filipinas"}
-![](assets/img/brand/logo-carsu.png){alt="Caraga State University (CarSU), Filipinas"}
-![](assets/img/brand/logo-snsu.png){alt="Surigao del Norte State University (SNSU), Filipinas"}
+[![](assets/img/brand/logo-uns.png){alt="Universitas Sebelas Maret (UNS), Indonésia"}](https://uns.ac.id/)
+[![](assets/img/brand/logo-uii.png){alt="Universitas Islam Indonesia (UII), Indonésia"}](https://www.uii.ac.id/en/)
+[![](assets/img/brand/logo-msu-iit.png){alt="Mindanao State University – Iligan Institute of Technology (MSU-IIT), Filipinas"}](https://www.msuiit.edu.ph/)
+[![](assets/img/brand/logo-carsu.png){alt="Caraga State University (CarSU), Filipinas"}](https://www.carsu.edu.ph/)
+[![](assets/img/brand/logo-snsu.png){alt="Surigao del Norte State University (SNSU), Filipinas"}](https://snsu.edu.ph/)
 ![](assets/img/brand/ppv-consultoria.png){alt="PPV Consultoria"}
 :::
