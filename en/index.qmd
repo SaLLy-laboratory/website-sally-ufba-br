@@ -30,7 +30,7 @@ listing:
 <h1 class="hero-h1">Transforming data into knowledge</h1>
 ```
 
-[The Statistical Learning Laboratory (SaLLy), led by Prof. Paulo Canas Rodrigues, is a hub for research, training and consultancy in statistics, data science and artificial intelligence. We develop new methods, train students and help institutions make better use of their data.]{.lead}
+[The Statistical Learning Laboratory (SaLLy) is a hub for research, training and consultancy in statistics, data science and artificial intelligence. It brings together the research group led by Prof. Paulo Canas Rodrigues and its main collaborators and students.]{.lead}
 
 ::: {.actions}
 [See our research](research/index.qmd){.btn-sally}
