@@ -1,0 +1,1703 @@
+# SaLLy news / Notícias do SaLLy
+# One item per line of news, newest first. The News page and the latest news on the home page are built from this file.
+# Um item por notícia, das mais recentes para as mais antigas. A página de notícias e as notícias da página inicial
+# são geradas a partir deste arquivo.
+#
+# Fields / campos:
+#   date: "YYYY-MM-DD"   (when: optional text shown instead of the month, e.g. "2025")
+#   type: pub | award | talk | course | visit | team | event | project | role
+#         (artigo | prêmio | palestra | curso | visita | equipe | evento | projeto | cargo)
+#   pt:   text in Portuguese (Markdown: *italic*, [link](https://...))
+#   en:   text in English
+#   link: optional page of this site that the item opens, e.g. news/posts/2026-12-02-josue-afrimedlink/index.html
+#
+# Papers appear here only if they are on SaLLy's Google Scholar profile and in data/publications.yml.
+# Artigos só aparecem aqui se estiverem no Google Scholar do SaLLy e em data/publications.yml.
+
+- date: "2026-12-18"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) online na International Conference on Digital Economy and Information Technology (ICDEIT 2026), Wuhan, China: “From Data to Intelligence: The Evolving Role of Statistics in the AI Era”."
+  en: "Paulo Canas Rodrigues gave an online keynote talk at the International Conference on Digital Economy and Information Technology (ICDEIT 2026), Wuhan, China: “From Data to Intelligence: The Evolving Role of Statistics in the AI Era”."
+
+- date: "2026-12-16"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) online na 5th International Conference on Data Science and Emerging Technologies (DaSET 2026), Kuala Lumpur, Malásia: “From Inference to Intelligence: Statistics, Data Science, and the Next Generation of AI”."
+  en: "Paulo Canas Rodrigues gave an online keynote talk at the 5th International Conference on Data Science and Emerging Technologies (DaSET 2026), Kuala Lumpur, Malaysia: “From Inference to Intelligence: Statistics, Data Science, and the Next Generation of AI”."
+
+- date: "2026-12-14"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada na Statistics Week Taiwan 2026, Taipei, Taiwan: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+  en: "Paulo Canas Rodrigues gave an invited talk at Statistics Week Taiwan 2026, Taipei, Taiwan: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+
+- date: "2026-12-07"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada no encontro conjunto StatFin–ISBIS 2026, Chennai, Índia: “Time Series Forecasting: From Classical Models to RNNs and Transformers”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the joint StatFin–ISBIS 2026 meeting, Chennai, India: “Time Series Forecasting: From Classical Models to RNNs and Transformers”."
+
+- date: "2026-12-02"
+  type: team
+  pt: "Josue Nguinabe lidera a startup AfriMedlink."
+  en: "Josue Nguinabe leads the start-up AfriMedlink."
+  link: "news/posts/2026-12-02-josue-afrimedlink/index.html"
+
+- date: "2026-12-01"
+  type: role
+  pt: "Hasnain Iftikhar e Paulo Canas Rodrigues editam número especial da revista *Stats*."
+  en: "Hasnain Iftikhar and Paulo Canas Rodrigues edit a special issue of *Stats*."
+  link: "news/posts/2026-12-01-stats-special-issue/index.html"
+
+- date: "2026-11-25"
+  type: award
+  pt: "F. O. Silva ganhou o 1º lugar na categoria Multidisciplinar do Prêmio de Iniciação Científica da UFBA 2026 (PIBIC/PIBITI) com o projeto “Data Science and Spatio-Temporal Modeling and Forecasting for Disasters”, sob orientação de Paulo Canas Rodrigues."
+  en: "F. O. Silva won 1st place in the Multidisciplinary category of UFBA’s 2026 Undergraduate Research Award (PIBIC/PIBITI) with the project “Data Science and Spatio-Temporal Modeling and Forecasting for Disasters”, supervised by Paulo Canas Rodrigues."
+  link: "awards.html"
+
+- date: "2026-11-20"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na University of Chiang Mai, Chiang Mai, Tailândia: “Statistics in the Age of Artificial Intelligence: New Tools and Shared Foundations”."
+  en: "Paulo Canas Rodrigues gave a seminar at the University of Chiang Mai, Chiang Mai, Thailand: “Statistics in the Age of Artificial Intelligence: New Tools and Shared Foundations”."
+
+- date: "2026-11-19"
+  type: talk
+  pt: "Matheus Meirelles apresenta pesquisa no II EPGECD."
+  en: "Matheus Meirelles presents his research at II EPGECD."
+  link: "news/posts/2026-11-19-epgecd/index.html"
+
+- date: "2026-11-15"
+  type: team
+  pt: "Matheus Meirelles defendeu a dissertação de mestrado na UFBA, sobre intervalos de predição bootstrap para modelos baseados em transformers."
+  en: "Matheus Meirelles defended an MSc thesis at UFBA, on bootstrap prediction intervals for transformer-based models."
+
+- date: "2026-11-09"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário online na Universidade Estadual Paulista (UNESP), Botucatu, São Paulo, Brasil: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”."
+  en: "Paulo Canas Rodrigues gave an online seminar at the State University of São Paulo, Botucatu, São Paulo, Brazil: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”."
+
+- date: "2026-11-03"
+  type: pub
+  pt: "Novo artigo em *Stats*: [“An Adaptive Generalized M-Ridge Estimator with Bounded Influence for Contaminated Multicollinear Data”](https://doi.org/10.3390/stats9060124)."
+  en: "New paper in *Stats*: [“An Adaptive Generalized M-Ridge Estimator with Bounded Influence for Contaminated Multicollinear Data”](https://doi.org/10.3390/stats9060124)."
+
+- date: "2026-11-03"
+  type: pub
+  pt: "Novo artigo em *IEEE Access*: [“Robust Statistical Feature Selection for Binary Classification of High-Dimensional Gene Expression Data”](https://doi.org/10.1109/ACCESS.2026.3749445)."
+  en: "New paper in *IEEE Access*: [“Robust Statistical Feature Selection for Binary Classification of High-Dimensional Gene Expression Data”](https://doi.org/10.1109/ACCESS.2026.3749445)."
+
+- date: "2026-11-01"
+  type: project
+  pt: "SaLLy é laboratório associado do INCT em Democracia Digital."
+  en: "SaLLy is an associated laboratory of the National Institute in Digital Democracy."
+  link: "news/posts/2026-11-01-inct-dd/index.html"
+
+- date: "2026-10-29"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária online na Jornada Científica UPG Ingeniería y Arquitectura, Universidad Peruana Unión, Lima, Peru: “La estadística en la era de la inteligencia artificial: nuevas herramientas y fundamentos compartidos”."
+  en: "Paulo Canas Rodrigues gave an online plenary lecture at the Jornada Científica UPG Ingeniería y Arquitectura, Universidad Peruana Unión, Lima, Peru: “La estadística en la era de la inteligencia artificial: nuevas herramientas y fundamentos compartidos”."
+
+- date: "2026-10-29"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu aula convidada (programa de ensino em equipe) na Universitas Negeri Padang, Padang, Indonésia: “K-Means Clustering”."
+  en: "Paulo Canas Rodrigues gave a guest lecture (team teaching programme) at Universitas Negeri Padang, Padang, Indonesia: “K-Means Clustering”."
+
+- date: "2026-10-29"
+  type: visit
+  pt: "Visita à Universitas Sebelas Maret, na Indonésia."
+  en: "Visit to Universitas Sebelas Maret, Indonesia."
+  link: "news/posts/2026-10-29-uns/index.html"
+
+- date: "2026-10-28"
+  type: pub
+  pt: "Novo artigo em *AIMS Mathematics*: [“VarFedFuse: An Optimization-Driven Bayesian Federated Variational Fusion Framework for Uncertainty-Aware Multi-Sensor Drought Monitoring”](https://doi.org/10.3934/math.20261366)."
+  en: "New paper in *AIMS Mathematics*: [“VarFedFuse: An Optimization-Driven Bayesian Federated Variational Fusion Framework for Uncertainty-Aware Multi-Sensor Drought Monitoring”](https://doi.org/10.3934/math.20261366)."
+
+- date: "2026-10-27"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Universitas Muhammadiyah Semarang (UNIMUS), Semarang, Indonésia: “From Data to decisions: Statistics, AI, and real-world applications”."
+  en: "Paulo Canas Rodrigues gave a seminar at Universitas Muhammadiyah Semarang (UNIMUS), Semarang, Indonesia: “From Data to decisions: Statistics, AI, and real-world applications”."
+
+- date: "2026-10-26"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Universitas Negeri Semarang, Semarang, Indonésia: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+  en: "Paulo Canas Rodrigues gave a seminar at Universitas Negeri Semarang, Semarang, Indonesia: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+
+- date: "2026-10-19"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária no SPSTAt 2026, Iligan City, Filipinas: “Statistics, Data Science, and Artificial Intelligence: New Tools for a Changing Data World”."
+  en: "Paulo Canas Rodrigues gave a plenary talk at SPSTAt 2026, Iligan City, Philippines: “Statistics, Data Science, and Artificial Intelligence: New Tools for a Changing Data World”."
+
+- date: "2026-09-26"
+  type: talk
+  pt: "SaLLy na IntelligenceX 2026, em Singapura."
+  en: "SaLLy at IntelligenceX 2026 in Singapore."
+  link: "news/posts/2026-09-26-intelligencex-2026/index.html"
+
+- date: "2026-09-11"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) online na ICoMS 2026, Paris, França: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+  en: "Paulo Canas Rodrigues gave an online keynote talk at ICoMS 2026, Paris, France: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+
+- date: "2026-09-04"
+  type: pub
+  pt: "Novo artigo em *Entropy*: [“A Robust Masked Painter Framework for Gene Selection in Binary Classification of High-Dimensional Functional Genomic Data”](https://doi.org/10.3390/e28090992)."
+  en: "New paper in *Entropy*: [“A Robust Masked Painter Framework for Gene Selection in Binary Classification of High-Dimensional Functional Genomic Data”](https://doi.org/10.3390/e28090992)."
+
+- date: "2026-09-02"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário online na Universitas Airlangga, Surabaya, Indonésia: “Development of Time Series Analysis: Singular Spectrum Analysis, Spatio-Temporal Modelling and Hierarchical Time Series Forecasting”."
+  en: "Paulo Canas Rodrigues gave an online seminar at Universitas Airlangga, Surabaya, Indonesia: “Development of Time Series Analysis: Singular Spectrum Analysis, Spatio-Temporal Modelling and Hierarchical Time Series Forecasting”."
+
+- date: "2026-09-01"
+  type: visit
+  pt: "Paulo Canas Rodrigues começou uma visita de três meses como professor visitante no Institute for Mathematical Sciences da National University of Singapore."
+  en: "Paulo Canas Rodrigues started a three-month visit as Visiting Professor at the Institute for Mathematical Sciences, National University of Singapore."
+
+- date: "2026-09-01"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada online na ICoMCoS 2026, Surabaya, Indonésia: “From Data to Intelligence: The Evolving Role of Mathematics, Computer Science, and Statistics in the Age of AI”."
+  en: "Paulo Canas Rodrigues gave an online invited talk at ICoMCoS 2026, Surabaya, Indonesia: “From Data to Intelligence: The Evolving Role of Mathematics, Computer Science, and Statistics in the Age of AI”."
+
+- date: "2026-09-01"
+  type: visit
+  pt: "Luana Azevêdo faz estágio de doutorado na Universidade do Porto."
+  en: "Luana Azevêdo starts a research stay at the University of Porto."
+  link: "news/posts/2026-09-01-luana-porto/index.html"
+
+- date: "2026-08-29"
+  type: pub
+  pt: "Novo artigo em *IEEE Access*: [“A Novel Kernel Regression-Based Decomposition Hybrid Framework for Forecasting Cryptocurrency Markets”](https://doi.org/10.1109/ACCESS.2026.3727697)."
+  en: "New paper in *IEEE Access*: [“A Novel Kernel Regression-Based Decomposition Hybrid Framework for Forecasting Cryptocurrency Markets”](https://doi.org/10.1109/ACCESS.2026.3727697)."
+
+- date: "2026-08-28"
+  type: talk
+  pt: "SaLLy no LinStat 2026 e no COMPSTAT 2026."
+  en: "SaLLy at LinStat 2026 and COMPSTAT 2026."
+  link: "news/posts/2026-08-28-linstat-compstat/index.html"
+
+- date: "2026-08-20"
+  type: pub
+  pt: "Novo artigo em *AIMS Mathematics*: [“A deep learning framework for causal estimation using the cascade additive noise model: An optimization perspective”](https://doi.org/10.3934/math.20261031)."
+  en: "New paper in *AIMS Mathematics*: [“A deep learning framework for causal estimation using the cascade additive noise model: An optimization perspective”](https://doi.org/10.3934/math.20261031)."
+
+- date: "2026-08-15"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) na ICBAIT 2026, Changsha, China: “From Data to Decisions: Statistics, AI, and Real-World Applications”."
+  en: "Paulo Canas Rodrigues gave a keynote talk at ICBAIT 2026, Changsha, China: “From Data to Decisions: Statistics, AI, and Real-World Applications”."
+
+- date: "2026-08-14"
+  type: pub
+  pt: "Novo artigo em *AIMS Mathematics*: [“A kernel regression-based hybrid forecasting framework for highly volatile energy commodity markets”](https://doi.org/10.3934/math.20261000)."
+  en: "New paper in *AIMS Mathematics*: [“A kernel regression-based hybrid forecasting framework for highly volatile energy commodity markets”](https://doi.org/10.3934/math.20261000)."
+
+- date: "2026-08-14"
+  type: pub
+  pt: "Novo artigo em *Symmetry*: [“A Flexible Kernel Regression Decomposition-Based Hybrid Framework for Forecasting Foreign Exchange Rates: Uncovering Symmetric and Asymmetric Market Dynamics”](https://doi.org/10.3390/sym18081372)."
+  en: "New paper in *Symmetry*: [“A Flexible Kernel Regression Decomposition-Based Hybrid Framework for Forecasting Foreign Exchange Rates: Uncovering Symmetric and Asymmetric Market Dynamics”](https://doi.org/10.3390/sym18081372)."
+
+- date: "2026-08-06"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) na ICoSDIA 2026, Surakarta, Indonésia: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+  en: "Paulo Canas Rodrigues gave a keynote talk at ICoSDIA 2026, Surakarta, Indonesia: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+
+- date: "2026-08-01"
+  type: project
+  pt: "Paulo Canas Rodrigues recebeu a bolsa de Produtividade em Pesquisa do CNPq, nível PQ-B (2026–2030)."
+  en: "Paulo Canas Rodrigues was awarded a CNPq Research Productivity Fellowship, level PQ-B (2026–2030)."
+
+- date: "2026-08-01"
+  type: pub
+  pt: "Novo artigo em *Scientific Reports*: [“Framework for Spatiotemporal Soil Moisture Assessment: An Application to the Integration of Model-Based Clustering with Non-Parametric Change Points Detection”](https://doi.org/10.1038/s41598-026-61805-y)."
+  en: "New paper in *Scientific Reports*: [“Framework for Spatiotemporal Soil Moisture Assessment: An Application to the Integration of Model-Based Clustering with Non-Parametric Change Points Detection”](https://doi.org/10.1038/s41598-026-61805-y)."
+
+- date: "2026-07-20"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Renmin University of China, Pequim, China: “The role of singular spectrum analysis in hybrid time series forecasting methods”."
+  en: "Paulo Canas Rodrigues gave a seminar at Renmin University of China, Beijing, China: “The role of singular spectrum analysis in hybrid time series forecasting methods”."
+
+- date: "2026-07-16"
+  type: course
+  pt: "SaLLy oferece minicurso sobre LLMs na IBC 2026."
+  en: "SaLLy teaches a short course on LLMs at IBC 2026."
+  link: "news/posts/2026-07-16-ibc-2026/index.html"
+
+- date: "2026-07-01"
+  when: "2026"
+  type: talk
+  pt: "Raphaela Meira apresentou a palestra “Entre Possibilidades e Propósitos: Descobrindo a Universidade” a três turmas do ensino médio de escolas públicas, num projeto de extensão do SaLLy, sobre bacharelados interdisciplinares, SISU, bolsas e assistência estudantil."
+  en: "Raphaela Meira gave the talk “Entre Possibilidades e Propósitos: Descobrindo a Universidade” (Between possibilities and purposes: discovering the university) to three final-year classes in public high schools, as part of a SaLLy outreach project on interdisciplinary bachelor’s programmes, the SISU admission system, scholarships and student support."
+
+- date: "2026-06-27"
+  type: pub
+  pt: "Novo artigo em *Biomedicines*: [“Toward Explainable Precision Nephrology: Machine Learning-Based Chronic Kidney Disease Prediction”](https://doi.org/10.3390/biomedicines14071459)."
+  en: "New paper in *Biomedicines*: [“Toward Explainable Precision Nephrology: Machine Learning-Based Chronic Kidney Disease Prediction”](https://doi.org/10.3390/biomedicines14071459)."
+
+- date: "2026-06-26"
+  type: pub
+  pt: "Novo artigo em *AIMS Mathematics*: [“An Improved Randomized Response Model: Theory, Efficiency Analysis, and Applications”](https://doi.org/10.3934/math.2026760)."
+  en: "New paper in *AIMS Mathematics*: [“An Improved Randomized Response Model: Theory, Efficiency Analysis, and Applications”](https://doi.org/10.3934/math.2026760)."
+
+- date: "2026-06-12"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) online na International Conference on Communication Technology and Enterprise Management, Changsha, China: “From Data to Decisions: Statistics, AI, and Real-World Business Applications”."
+  en: "Paulo Canas Rodrigues gave an online keynote talk at the International Conference on Communication Technology and Enterprise Management, Changsha, China: “From Data to Decisions: Statistics, AI, and Real-World Business Applications”."
+
+- date: "2026-06-10"
+  type: team
+  pt: "Abdelhakim Moustapha Mahamat (AIMS Ruanda) e Ayanda Khumalo (AIMS Camarões) defenderam as dissertações de mestrado, ambos com distinção, sob orientação de Paulo Canas Rodrigues."
+  en: "Abdelhakim Moustapha Mahamat (AIMS Rwanda) and Ayanda Khumalo (AIMS Cameroon) defended their MSc theses, both with distinction, supervised by Paulo Canas Rodrigues."
+
+- date: "2026-06-09"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Universidade Federal do Maranhão, São Luis, MA, Brasil: “Aprendizagem Estatística e Inteligência Artificial: Transformando dados em conhecimento”."
+  en: "Paulo Canas Rodrigues gave a seminar at the Federal University of Maranhão, São Luis, MA, Brazil: “Aprendizagem Estatística e Inteligência Artificial: Transformando dados em conhecimento”."
+
+- date: "2026-05-28"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário online na Universidade Federal de Viçosa, Viçosa, MG, Brasil: “Dos dados à decisão: Estatística, Ciência de Dados e Inteligência Artificial na prática”."
+  en: "Paulo Canas Rodrigues gave an online seminar at the Federal University of Viçosa, Viçosa, MG, Brazil: “Dos dados à decisão: Estatística, Ciência de Dados e Inteligência Artificial na prática”."
+
+- date: "2026-05-21"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na National Cheng Kung University, Tainan, Taiwan: “Statistical Learning: Transforming data into knowledge”."
+  en: "Paulo Canas Rodrigues gave a seminar at the National Cheng Kung University, Tainan, Taiwan: “Statistical Learning: Transforming data into knowledge”."
+
+- date: "2026-05-09"
+  type: pub
+  pt: "Novo artigo em *Symmetry*: [“Functional Time Series Modeling of Traffic Flow: A Probabilistic Approach to Temporal Symmetry”](https://doi.org/10.3390/sym18050819)."
+  en: "New paper in *Symmetry*: [“Functional Time Series Modeling of Traffic Flow: A Probabilistic Approach to Temporal Symmetry”](https://doi.org/10.3390/sym18050819)."
+
+- date: "2026-05-08"
+  type: talk
+  pt: "Paulo Canas Rodrigues faz palestra principal na ICSMSA 2026, nas Filipinas."
+  en: "Paulo Canas Rodrigues gives a keynote at ICSMSA 2026 in the Philippines."
+  link: "news/posts/2026-05-08-icsmsa-2026/index.html"
+
+- date: "2026-05-06"
+  type: pub
+  pt: "Novo artigo em *Computational Statistics*: [“Advanced Data Analysis with gretl”](https://doi.org/10.1007/s00180-026-01753-3)."
+  en: "New paper in *Computational Statistics*: [“Advanced Data Analysis with gretl”](https://doi.org/10.1007/s00180-026-01753-3)."
+
+- date: "2026-05-04"
+  type: pub
+  pt: "Novo artigo em *IEEE Access*: [“A Novel Hybrid Decomposition-Based Wind Speed Prediction Model: Application to Lahore, Pakistan”](https://doi.org/10.1109/ACCESS.2026.3688253)."
+  en: "New paper in *IEEE Access*: [“A Novel Hybrid Decomposition-Based Wind Speed Prediction Model: Application to Lahore, Pakistan”](https://doi.org/10.1109/ACCESS.2026.3688253)."
+
+- date: "2026-04-30"
+  type: pub
+  pt: "Novo artigo em *Data*: [“Machine Learning Models for Predicting Professional Disqualification in Peruvian Association Members”](https://doi.org/10.3390/data11050098)."
+  en: "New paper in *Data*: [“Machine Learning Models for Predicting Professional Disqualification in Peruvian Association Members”](https://doi.org/10.3390/data11050098)."
+
+- date: "2026-04-15"
+  type: team
+  pt: "Carlos André Silva defendeu a dissertação de mestrado na UFBA, sobre detecção de outliers e estimação robusta em regressão circular."
+  en: "Carlos André Silva defended an MSc thesis at UFBA, on outlier detection and robust estimation in circular regression."
+
+- date: "2026-04-09"
+  type: pub
+  pt: "Novo artigo em *Axioms*: [“A Multi-Stage Decomposition and Hybrid Statistical Framework for Time Series Forecasting”](https://doi.org/10.3390/axioms15040273)."
+  en: "New paper in *Axioms*: [“A Multi-Stage Decomposition and Hybrid Statistical Framework for Time Series Forecasting”](https://doi.org/10.3390/axioms15040273)."
+
+- date: "2026-04-09"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário no Fraunhofer Center for Assistive Information and Communication Solutions, Portugal: “Statistics in the Age of AI: Hybrid Time Series Models and Real-World Applications”."
+  en: "Paulo Canas Rodrigues gave a seminar at the Fraunhofer Center for Assistive Information and Communication Solutions, Portugal: “Statistics in the Age of AI: Hybrid Time Series Models and Real-World Applications”."
+
+- date: "2026-03-19"
+  type: pub
+  pt: "Novo artigo em *Computational Statistics*: [“A New Class of Median Estimators Using Auxiliary Information Under PPS Sampling: Theoretical Properties and Empirical Evaluation”](https://doi.org/10.1007/s00180-026-01724-8)."
+  en: "New paper in *Computational Statistics*: [“A New Class of Median Estimators Using Auxiliary Information Under PPS Sampling: Theoretical Properties and Empirical Evaluation”](https://doi.org/10.1007/s00180-026-01724-8)."
+
+- date: "2026-03-09"
+  type: pub
+  pt: "Novo artigo em *Symmetry*: [“A Decomposition-Driven Hybrid Approach to Forecasting Oil Market Dynamics”](https://doi.org/10.3390/sym18030465)."
+  en: "New paper in *Symmetry*: [“A Decomposition-Driven Hybrid Approach to Forecasting Oil Market Dynamics”](https://doi.org/10.3390/sym18030465)."
+
+- date: "2026-03-03"
+  type: course
+  pt: "SaLLy oferece treinamento em amostragem para auditoria à Controladoria de Salvador."
+  en: "SaLLy trains Salvador’s Comptroller office in sampling for auditing."
+  link: "news/posts/2026-11-02-cgm-training/index.html"
+
+- date: "2026-03-01"
+  type: team
+  pt: "Miriam Sitienei é a nova integrante do SaLLy."
+  en: "Miriam Sitienei joins SaLLy."
+  link: "news/posts/2026-03-01-miriam-sitienei/index.html"
+
+- date: "2026-02-15"
+  type: team
+  pt: "Yezbalem Molla Bazezew defendeu com distinção a dissertação de mestrado no AIMS Camarões, sobre previsão com IA da temperatura da superfície terrestre na região da Grande Barragem do Renascimento Etíope, sob orientação de Paulo Canas Rodrigues."
+  en: "Yezbalem Molla Bazezew defended an MSc thesis with distinction at AIMS Cameroon, on AI-driven forecasting of land-surface temperature around the Grand Ethiopian Renaissance Dam, supervised by Paulo Canas Rodrigues."
+
+- date: "2026-01-23"
+  type: pub
+  pt: "Novo artigo em *Diagnostics*: [“An Intelligent Hybrid Ensemble Model for Early Detection of Breast Cancer in Multidisciplinary Healthcare Systems”](https://doi.org/10.3390/diagnostics16030377)."
+  en: "New paper in *Diagnostics*: [“An Intelligent Hybrid Ensemble Model for Early Detection of Breast Cancer in Multidisciplinary Healthcare Systems”](https://doi.org/10.3390/diagnostics16030377)."
+
+- date: "2026-01-05"
+  type: team
+  pt: "Josue Nguinabe passou a cientista de dados na CentricAI."
+  en: "Josue Nguinabe became a data scientist at CentricAI."
+
+- date: "2026-01-02"
+  type: role
+  pt: "Paulo Canas Rodrigues passou a integrar o Faculty Development Advisory Committee da Faculty of Liberal Arts and Social Sciences da Education University of Hong Kong (2026–2027)."
+  en: "Paulo Canas Rodrigues joined the Faculty Development Advisory Committee of the Faculty of Liberal Arts and Social Sciences, The Education University of Hong Kong (2026–2027)."
+
+- date: "2026-01-01"
+  when: "2026"
+  type: role
+  pt: "Mohammad Kazemi passou a integrar o Early Career Editorial Board da revista *Stats* (MDPI) para 2026."
+  en: "Mohammad Kazemi joined the 2026 Early Career Editorial Board of the journal *Stats* (MDPI)."
+
+- date: "2026-01-01"
+  type: role
+  pt: "Paulo Canas Rodrigues começou um mandato de um ano como professor adjunto na Universitas Airlangga, Indonésia."
+  en: "Paulo Canas Rodrigues started a one-year appointment as Adjunct Professor at Universitas Airlangga, Indonesia."
+
+- date: "2026-01-01"
+  when: "2026"
+  type: project
+  pt: "Paulo Canas Rodrigues passou a integrar, como pesquisador, um projeto do CNPq sobre biomarcadores de disbiose intestinal e imunossenescência para estratificação de risco em sobreviventes de câncer de mama (2026–2030)."
+  en: "Paulo Canas Rodrigues joined, as a researcher, a CNPq project on biomarkers of gut dysbiosis and immunosenescence for risk stratification in breast cancer survivors (2026–2030)."
+
+- date: "2025-12-20"
+  type: pub
+  pt: "Novo artigo em *Journal of Electromyography and Kinesiology*: [“Measurement of maximal voluntary isometric lower limb muscle strength using a hand-held dynamometer in a non-injured healthy population: a systematic review of reference values, protocols, and sex differences”](https://doi.org/10.1016/j.jelekin.2025.103102)."
+  en: "New paper in *Journal of Electromyography and Kinesiology*: [“Measurement of maximal voluntary isometric lower limb muscle strength using a hand-held dynamometer in a non-injured healthy population: a systematic review of reference values, protocols, and sex differences”](https://doi.org/10.1016/j.jelekin.2025.103102)."
+
+- date: "2025-12-12"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na National Chengchi University (NCCU), Taipei, Taiwan: “Statistical Learning: Transforming data into knowledge”."
+  en: "Paulo Canas Rodrigues gave a seminar at the National Chengchi University (NCCU), Taipei, Taiwan: “Statistical Learning: Transforming data into knowledge”."
+
+- date: "2025-12-10"
+  type: award
+  pt: "Dois artigos do grupo na revista *Mathematics*, sobre previsão da inflação e do preço do Bitcoin, entraram na lista de artigos altamente citados (Highly Cited Papers) da Web of Science."
+  en: "Two of the group’s papers in *Mathematics*, on forecasting inflation and on forecasting Bitcoin prices, were named Web of Science Highly Cited Papers."
+  link: "awards.html"
+
+- date: "2025-12-10"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário no Institute of Digital Technology, Cambodia Academy of Digital Technology, Phnom Penh, Camboja: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+  en: "Paulo Canas Rodrigues gave a seminar at the Institute of Digital Technology, Cambodia Academy of Digital Technology, Phnom Penh, Cambodia: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+
+- date: "2025-12-04"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada na 13th Conference of the IASC-ARS, Cidade de Ho Chi Minh, Vietnã: “The role of singular spectrum analysis in hybrid time series forecasting methods”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the 13th Conference of the IASC-ARS, Ho Chi Minh City, Vietnam: “The role of singular spectrum analysis in hybrid time series forecasting methods”."
+
+- date: "2025-12-01"
+  type: role
+  pt: "Paulo Canas Rodrigues foi nomeado Extraordinary Professor da University of Pretoria, África do Sul (2025–2028)."
+  en: "Paulo Canas Rodrigues was appointed Extraordinary Professor at the University of Pretoria, South Africa (2025–2028)."
+
+- date: "2025-12-01"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Hanoi National University of Education, Hanói, Vietnã: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”."
+  en: "Paulo Canas Rodrigues gave a seminar at the Hanoi National University of Education, Hanoi, Vietnam: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”."
+
+- date: "2025-12-01"
+  type: pub
+  pt: "Artigo do SaLLy abre a primeira edição da revista vISIon, do ISI."
+  en: "SaLLy article opens the first issue of ISI’s vISIon magazine."
+  link: "news/posts/2025-12-01-vision-isi/index.html"
+
+- date: "2025-11-30"
+  type: pub
+  pt: "Novo artigo em *Mathematical Modelling of Engineering Problems*: [“Enhancing LSTM-based Models for Electricity Consumption Forecasting with Bayesian Hyperparameter Tuning”](https://doi.org/10.18280/mmep.121101)."
+  en: "New paper in *Mathematical Modelling of Engineering Problems*: [“Enhancing LSTM-based Models for Electricity Consumption Forecasting with Bayesian Hyperparameter Tuning”](https://doi.org/10.18280/mmep.121101)."
+
+- date: "2025-11-28"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na National Chengchi University (NCCU), Taipei, Taiwan: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+  en: "Paulo Canas Rodrigues gave a seminar at the National Chengchi University (NCCU), Taipei, Taiwan: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+
+- date: "2025-11-27"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Academia Sinica, Taipei, Taiwan: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”."
+  en: "Paulo Canas Rodrigues gave a seminar at Academia Sinica, Taipei, Taiwan: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”."
+
+- date: "2025-11-26"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na National Taipei University (NTPU), Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+  en: "Paulo Canas Rodrigues gave a seminar at the National Taipei University (NTPU), Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+
+- date: "2025-11-24"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na National Chengchi University (NCCU), Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+  en: "Paulo Canas Rodrigues gave a seminar at the National Chengchi University (NCCU), Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+
+- date: "2025-11-18"
+  type: talk
+  pt: "Paulo Canas Rodrigues proferiu uma IBS Distinguished Lecture para a International Biometric Society: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+  en: "Paulo Canas Rodrigues gave an IBS Distinguished Lecture for the International Biometric Society: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”."
+
+- date: "2025-11-15"
+  type: role
+  pt: "Paulo Canas Rodrigues passou a ser o representante do Brasil (Chair of Brazil) na Society of Algorithmic Intelligence (SoAI)."
+  en: "Paulo Canas Rodrigues became country representative (Chair of Brazil) of the Society of Algorithmic Intelligence (SoAI)."
+
+- date: "2025-11-13"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu um webinar online para o Committee on International Relations in Statistics da American Statistical Association: “An Introduction to Generative AI and Large Language Models”."
+  en: "Paulo Canas Rodrigues gave an online webinar for the Committee on International Relations in Statistics of the American Statistical Association: “An Introduction to Generative AI and Large Language Models”."
+
+- date: "2025-11-11"
+  type: pub
+  pt: "Novo artigo em *IEEE Access*: [“Advancing Economic Forecasting with Hybrid Time Series and Functional Models: Evidence from Electricity Demand Data”](https://doi.org/10.1109/ACCESS.2025.3631725)."
+  en: "New paper in *IEEE Access*: [“Advancing Economic Forecasting with Hybrid Time Series and Functional Models: Evidence from Electricity Demand Data”](https://doi.org/10.1109/ACCESS.2025.3631725)."
+
+- date: "2025-11-05"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada na LACSC 2025, Valparaíso, Chile: “Multivariate reconciliation for hierarchical time series”."
+  en: "Paulo Canas Rodrigues gave an invited talk at LACSC 2025, Valparaíso, Chile: “Multivariate reconciliation for hierarchical time series”."
+
+- date: "2025-10-31"
+  type: pub
+  pt: "Novo artigo em *Symmetry*: [“A Hybrid STL-Based Ensemble Model for PM2.5 Forecasting in Pakistani Cities”](https://doi.org/10.3390/sym17111827)."
+  en: "New paper in *Symmetry*: [“A Hybrid STL-Based Ensemble Model for PM2.5 Forecasting in Pakistani Cities”](https://doi.org/10.3390/sym17111827)."
+
+- date: "2025-10-29"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada na XIX School of Regression Models (EMR 2025), João Pessoa, Brasil: “Bayesian Spatio-Temporal Modeling of Severe Acute Respiratory Syndrome in Brazil: A Comparative Analysis Across Pre-, During, and Post-COVID-19 Eras”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the XIX School of Regression Models (EMR 2025), João Pessoa, Brazil: “Bayesian Spatio-Temporal Modeling of Severe Acute Respiratory Syndrome in Brazil: A Comparative Analysis Across Pre-, During, and Post-COVID-19 Eras”."
+
+- date: "2025-10-29"
+  type: pub
+  pt: "Novo artigo em *Axioms*: [“A Novel Family of CDF Estimators under PPS Sampling: Computational, Theoretical, and Applied Perspectives”](https://doi.org/10.3390/axioms14110796)."
+  en: "New paper in *Axioms*: [“A Novel Family of CDF Estimators under PPS Sampling: Computational, Theoretical, and Applied Perspectives”](https://doi.org/10.3390/axioms14110796)."
+
+- date: "2025-10-22"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada no XVII Encontro Mineiro de Estatística (MGEST 2025), Lavras, Brasil: “Beyond the smoke: What statistics reveal about Brazilian wildfires”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the XVII Encontro Mineiro de Estatística (MGEST 2025), Lavras, Brazil: “Beyond the smoke: What statistics reveal about Brazilian wildfires”."
+
+- date: "2025-10-21"
+  type: award
+  pt: "A dissertação de mestrado de Kim Leone Silva recebeu menção honrosa no prêmio de melhor dissertação da UFBA na área de Ciências Exatas e Naturais."
+  en: "Kim Leone Silva’s MSc thesis received an honourable mention in UFBA’s Best MSc Thesis Award in Exact and Natural Sciences."
+  link: "awards.html"
+
+- date: "2025-10-18"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra no webinar “Publish like a pro”: “From Ideas to Impact: A Practical Guide to Academic Writing & Research Publishing”."
+  en: "Paulo Canas Rodrigues gave a talk at the webinar “Publish like a pro”: “From Ideas to Impact: A Practical Guide to Academic Writing & Research Publishing”."
+
+- date: "2025-10-16"
+  type: award
+  pt: "Paulo Canas Rodrigues recebeu o ISI Service Award 2025 por presidir o grupo de interesse especial do ISI em ciência de dados."
+  en: "Paulo Canas Rodrigues received the 2025 ISI Service Award for leading the ISI Special Interest Group on Data Science."
+  link: "awards.html"
+
+- date: "2025-10-16"
+  type: pub
+  pt: "Novo artigo em *Diagnostics*: [“Clinical Application of Machine Learning Models for Early-Stage Chronic Kidney Disease Detection”](https://doi.org/10.3390/diagnostics15202610)."
+  en: "New paper in *Diagnostics*: [“Clinical Application of Machine Learning Models for Early-Stage Chronic Kidney Disease Detection”](https://doi.org/10.3390/diagnostics15202610)."
+
+- date: "2025-10-16"
+  type: talk
+  pt: "Paulo Canas Rodrigues foi debatedor convidado no XX Encontro de Economia Baiana (XX EEB), Salvador, Brasil: “Estatística, Ciência de Dados e IA: Novos Caminhos para as Políticas Públicas”."
+  en: "Paulo Canas Rodrigues was an invited panelist at the XX Encontro de Economia Baiana (XX EEB), Salvador, Brazil: “Estatística, Ciência de Dados e IA: Novos Caminhos para as Políticas Públicas”."
+
+- date: "2025-10-15"
+  type: role
+  pt: "Paulo Canas Rodrigues assumiu a presidência da International Association for Statistical Computing (IASC, 2025–2027) e começou um novo mandato no Conselho do ISI."
+  en: "Paulo Canas Rodrigues started his term as President of the International Association for Statistical Computing (2025–2027) and a new term as ISI Council Member."
+
+- date: "2025-10-11"
+  type: pub
+  pt: "Novo artigo em *IEEE Access*: [“Performance of Classification Algorithms Under Class Imbalance: Simulation and Real-World Evidence”](https://doi.org/10.1109/ACCESS.2025.3620264)."
+  en: "New paper in *IEEE Access*: [“Performance of Classification Algorithms Under Class Imbalance: Simulation and Real-World Evidence”](https://doi.org/10.1109/ACCESS.2025.3620264)."
+
+- date: "2025-10-10"
+  type: pub
+  pt: "Novo artigo em *AIMS Mathematics*: [“A Novel Hybrid LMD-SPF Forecasting Framework for Financial Time Series: Evidence from Gold Returns”](https://doi.org/10.3934/math.2025974)."
+  en: "New paper in *AIMS Mathematics*: [“A Novel Hybrid LMD-SPF Forecasting Framework for Financial Time Series: Evidence from Gold Returns”](https://doi.org/10.3934/math.2025974)."
+
+- date: "2025-10-05"
+  type: talk
+  pt: "Paulo Canas Rodrigues foi debatedor convidado no ISI World Statistics Congress 2025, Haia, Países Baixos: “Artificial Intelligence and Data Science: The Role of the ISI”."
+  en: "Paulo Canas Rodrigues was an invited panelist at the ISI World Statistics Congress 2025, The Hague, The Netherlands: “Artificial Intelligence and Data Science: The Role of the ISI”."
+
+- date: "2025-10-02"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada no ISBIS 2025, Amsterdã, Países Baixos: “Multivariate reconciliation for hierarchical time series”."
+  en: "Paulo Canas Rodrigues gave an invited talk at ISBIS 2025, Amsterdam, The Netherlands: “Multivariate reconciliation for hierarchical time series”."
+
+- date: "2025-10-01"
+  type: team
+  pt: "Luana Azevêdo começou o doutorado na UFBA, sob orientação de Paulo Canas Rodrigues."
+  en: "Luana Azevêdo started a PhD at UFBA, supervised by Paulo Canas Rodrigues."
+
+- date: "2025-09-28"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária na 8th Brazilian Conference on Statistical Modeling in Insurance and Finances, Maresias, São Sebastião, SP, Brasil: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at the 8th Brazilian Conference on Statistical Modeling in Insurance and Finances, Maresias, São Sebastião, SP, Brazil: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+
+- date: "2025-09-26"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária no Workshop on Dependence Analysis, State University of São Paulo, Campinas, SP, Brasil: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at the Workshop on Dependence Analysis, State University of São Paulo, Campinas, SP, Brazil: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”."
+
+- date: "2025-09-25"
+  type: pub
+  pt: "Novo artigo em *Ecological Indicators*: [“Revisiting the Ellenberg Indicator: A Reformulated Approach to Preserve its Ordinal Nature”](https://doi.org/10.1016/j.ecolind.2025.114241)."
+  en: "New paper in *Ecological Indicators*: [“Revisiting the Ellenberg Indicator: A Reformulated Approach to Preserve its Ordinal Nature”](https://doi.org/10.1016/j.ecolind.2025.114241)."
+
+- date: "2025-09-23"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) online no Colloquium on Theoretical and Applied Sciences, Mindanao State University Iligan Institute of Technology, Iligan City, Filipinas: “The usefulness of singular spectrum analysis in hybrid methodologies for time series forecasting”."
+  en: "Paulo Canas Rodrigues gave an online keynote talk at the Colloquium on Theoretical and Applied Sciences, Mindanao State University Iligan Institute of Technology, Iligan City, Philippines: “The usefulness of singular spectrum analysis in hybrid methodologies for time series forecasting”."
+
+- date: "2025-09-20"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) no 3rd SaLLy Day, “A Revolução da IA Generativa”, Salvador, Brasil: “Da Estatística à IA Generativa: Construindo pontes entre inferência e algoritmos”."
+  en: "Paulo Canas Rodrigues gave a keynote talk at the 3rd SaLLy Day, “A Revolução da IA Generativa”, Salvador, Brazil: “Da Estatística à IA Generativa: Construindo pontes entre inferência e algoritmos”."
+
+- date: "2025-09-20"
+  type: event
+  pt: "3rd SaLLy Day: a revolução da IA generativa."
+  en: "3rd SaLLy Day: the generative AI revolution."
+  link: "news/posts/2025-09-20-3rd-sally-day/index.html"
+
+- date: "2025-09-19"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) online na International Conference of Intelligent Data and Information Processing (IDIP 2025), Pequim, China: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+  en: "Paulo Canas Rodrigues gave an online keynote talk at the International Conference of Intelligent Data and Information Processing (IDIP 2025), Beijing, China: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+
+- date: "2025-09-18"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Fiocruz Bahia, Salvador, Brasil: “Modelagem preditiva, estatística e ciência de dados: Aplicações em séries temporais, IA e dados complexos”."
+  en: "Paulo Canas Rodrigues gave a seminar at Fiocruz Bahia, Salvador, Brazil: “Modelagem preditiva, estatística e ciência de dados: Aplicações em séries temporais, IA e dados complexos”."
+
+- date: "2025-09-15"
+  type: team
+  pt: "Diego Souza defendeu a dissertação de mestrado na UFBA, sobre adaptação de domínio em aprendizado de máquina com mudança na distribuição das covariáveis."
+  en: "Diego Souza defended an MSc thesis at UFBA, on domain adaptation for machine learning under covariate shift."
+
+- date: "2025-09-06"
+  type: pub
+  pt: "Novo artigo em *Fluctuation and Noise Letters*: [“A new approach to SSA trajectory matrix construction based on subseries partitioning”](https://doi.org/10.1142/S0219477526500021)."
+  en: "New paper in *Fluctuation and Noise Letters*: [“A new approach to SSA trajectory matrix construction based on subseries partitioning”](https://doi.org/10.1142/S0219477526500021)."
+
+- date: "2025-08-28"
+  type: pub
+  pt: "Novo artigo em *Physica A*: [“Recurrent Neural Networks for Hierarchical Time Series Forecasting: An Application to the S&P 500 Market Value”](https://doi.org/10.1016/j.physa.2025.130869)."
+  en: "New paper in *Physica A*: [“Recurrent Neural Networks for Hierarchical Time Series Forecasting: An Application to the S&P 500 Market Value”](https://doi.org/10.1016/j.physa.2025.130869)."
+
+- date: "2025-08-19"
+  type: pub
+  pt: "Novo artigo em *Economies*: [“Global Shocks and Local Fragilities: A Financial Stress Index Approach to Pakistan’s Monetary and Asset Market Dynamics”](https://doi.org/10.3390/economies13080243)."
+  en: "New paper in *Economies*: [“Global Shocks and Local Fragilities: A Financial Stress Index Approach to Pakistan’s Monetary and Asset Market Dynamics”](https://doi.org/10.3390/economies13080243)."
+
+- date: "2025-08-18"
+  type: course
+  pt: "Paulo Canas Rodrigues deu um curso de 20 horas sobre previsão de séries temporais na Surigao del Norte State University, Filipinas."
+  en: "Paulo Canas Rodrigues taught a 20-hour course on time series forecasting at Surigao del Norte State University, the Philippines."
+  link: "training.html"
+
+- date: "2025-08-11"
+  type: course
+  pt: "Paulo Canas Rodrigues deu um curso de 20 horas sobre aprendizado de máquina e IA na Caraga State University, Butuan, Filipinas."
+  en: "Paulo Canas Rodrigues taught a 20-hour course on machine learning and AI at Caraga State University, Butuan, the Philippines."
+  link: "training.html"
+
+- date: "2025-07-25"
+  type: pub
+  pt: "Novo artigo em *Mathematics*: [“A Hybrid LMD–ARIMA–Machine Learning Framework for Enhanced Forecasting of Financial Time Series: Evidence from the NASDAQ Composite Index”](https://doi.org/10.3390/math13152389)."
+  en: "New paper in *Mathematics*: [“A Hybrid LMD–ARIMA–Machine Learning Framework for Enhanced Forecasting of Financial Time Series: Evidence from the NASDAQ Composite Index”](https://doi.org/10.3390/math13152389)."
+
+- date: "2025-07-14"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na North-West University, Potchefstroom, África do Sul: “Data to dialogue and forecast: Statistics, neural networks, and language models in action”."
+  en: "Paulo Canas Rodrigues gave a seminar at North-West University, Potchefstroom, South Africa: “Data to dialogue and forecast: Statistics, neural networks, and language models in action”."
+
+- date: "2025-07-07"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada em uma sessão organizada na conferência Data Science, Statistics & Visualisation 2025 (DSSV 2025), Kruger National Park, África do Sul: “Multivariate reconciliation for hierarchical time series”."
+  en: "Paulo Canas Rodrigues gave an invited talk in an organised session at Data Science, Statistics & Visualisation 2025 (DSSV 2025), Kruger National Park, South Africa: “Multivariate reconciliation for hierarchical time series”."
+
+- date: "2025-07-04"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na University of Pretoria, Pretoria, África do Sul: “From Data to Decision: The Power of Statistics and Data Science in the Age of IoT and AI”."
+  en: "Paulo Canas Rodrigues gave a seminar at the University of Pretoria, Pretoria, South Africa: “From Data to Decision: The Power of Statistics and Data Science in the Age of IoT and AI”."
+
+- date: "2025-07-01"
+  when: "2025"
+  type: role
+  pt: "Rahim Mahmoudvand é membro do Comitê Iraniano de Diretrizes Éticas para a Prática Estatística, que publicou em 2025 a primeira edição das diretrizes éticas iranianas para a prática estatística."
+  en: "Rahim Mahmoudvand is a member of the Iranian Committee for Ethical Guidelines for Statistical Practice, which published the first edition of the Iranian Ethical Guidelines for Statistical Practice in 2025."
+
+- date: "2025-07-01"
+  type: role
+  pt: "Paulo Canas Rodrigues começou um segundo mandato no Representative Council da International Biometric Society (2025–2029) e passou a integrar o Conselho da RBras."
+  en: "Paulo Canas Rodrigues started a second term on the Representative Council of the International Biometric Society (2025–2029) and joined the RBras Council."
+
+- date: "2025-06-15"
+  type: award
+  pt: "O artigo do grupo sobre previsão do preço do petróleo Brent com modelos híbridos entrou na lista de artigos altamente citados (Highly Cited Papers) da Web of Science."
+  en: "The group’s paper on forecasting Brent crude oil prices with hybrid models was named a Web of Science Highly Cited Paper."
+  link: "awards.html"
+
+- date: "2025-06-10"
+  type: team
+  pt: "Grace Kevine Tadaha Goufo (com distinção) e Charles Loick Bahoken defenderam as dissertações de mestrado no AIMS Camarões, sob orientação de Paulo Canas Rodrigues."
+  en: "Grace Kevine Tadaha Goufo (with distinction) and Charles Loick Bahoken defended their MSc theses at AIMS Cameroon, supervised by Paulo Canas Rodrigues."
+
+- date: "2025-06-02"
+  type: event
+  pt: "O SaLLy organizou na UFBA um seminário sobre IA generativa e modelos de linguagem (LLMs), com David Banks (Duke University) e Weijie Su (University of Pennsylvania)."
+  en: "SaLLy organised a seminar on generative AI and large language models at UFBA, with David Banks (Duke University) and Weijie Su (University of Pennsylvania)."
+  link: "events/index.html"
+
+- date: "2025-05-29"
+  type: pub
+  pt: "Novo artigo em *IEEE Access*: [“Daily Crude Oil Prices Forecasting Using A Novel Hybrid Time Series Technique”](https://doi.org/10.1109/ACCESS.2025.3574788)."
+  en: "New paper in *IEEE Access*: [“Daily Crude Oil Prices Forecasting Using A Novel Hybrid Time Series Technique”](https://doi.org/10.1109/ACCESS.2025.3574788)."
+
+- date: "2025-05-22"
+  type: pub
+  pt: "Novo artigo em *Mathematics*: [“A Hybrid Vector Autoregressive Model for Accurate Macroeconomic Forecasting: An Application to the U.S. Economy”](https://doi.org/10.3390/math13111706)."
+  en: "New paper in *Mathematics*: [“A Hybrid Vector Autoregressive Model for Accurate Macroeconomic Forecasting: An Application to the U.S. Economy”](https://doi.org/10.3390/math13111706)."
+
+- date: "2025-05-14"
+  type: pub
+  pt: "Novo artigo em *Fluctuation and Noise Letters*: [“Hybrid time series forecasting models: An in-depth evaluation across financial and climatic indicators”](https://doi.org/10.1142/S0219477525500245)."
+  en: "New paper in *Fluctuation and Noise Letters*: [“Hybrid time series forecasting models: An in-depth evaluation across financial and climatic indicators”](https://doi.org/10.1142/S0219477525500245)."
+
+- date: "2025-04-29"
+  type: pub
+  pt: "Novo artigo em *Expert Systems With Applications*: [“Bootstrap prediction intervals for the long short term memory (LSTM) recurrent neural network”](https://doi.org/10.1016/j.eswa.2025.127728)."
+  en: "New paper in *Expert Systems With Applications*: [“Bootstrap prediction intervals for the long short term memory (LSTM) recurrent neural network”](https://doi.org/10.1016/j.eswa.2025.127728)."
+
+- date: "2025-04-29"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário online na SEI Bahia, Salvador, Brasil: “Ensinar ou ser substituído? Possibilidades e perigos da Inteligência Artificial na Educação”."
+  en: "Paulo Canas Rodrigues gave an online seminar at SEI Bahia, Salvador, Brazil: “Ensinar ou ser substituído? Possibilidades e perigos da Inteligência Artificial na Educação”."
+
+- date: "2025-03-31"
+  type: pub
+  pt: "Novo artigo em *Mathematical Modelling of Engineering Problems*: [“Comparative Analysis of Activation Functions in Recurrent Neural Network: An Application to Indonesian Inflation Forecasting”](https://doi.org/10.18280/mmep.120302)."
+  en: "New paper in *Mathematical Modelling of Engineering Problems*: [“Comparative Analysis of Activation Functions in Recurrent Neural Network: An Application to Indonesian Inflation Forecasting”](https://doi.org/10.18280/mmep.120302)."
+
+- date: "2025-03-28"
+  type: pub
+  pt: "Novo artigo em *Mathematics*: [“Forecasting of Inflation Based on Univariate and Multivariate Time Series Models: An Empirical Application”](https://doi.org/10.3390/math13071121)."
+  en: "New paper in *Mathematics*: [“Forecasting of Inflation Based on Univariate and Multivariate Time Series Models: An Empirical Application”](https://doi.org/10.3390/math13071121)."
+
+- date: "2025-03-24"
+  type: event
+  pt: "O SaLLy organizou dois seminários na UFBA, com Paula Brito (Universidade do Porto) e Immanuel M. Bomze (Universidade de Viena)."
+  en: "SaLLy organised two seminars at UFBA, by Paula Brito (University of Porto) and Immanuel M. Bomze (University of Vienna)."
+  link: "events/index.html"
+
+- date: "2025-03-11"
+  type: pub
+  pt: "Novo artigo em *Computational Statistics*: [“A novel hybrid framework for forecasting stock indices based on the nonlinear time series models”](https://doi.org/10.1007/s00180-025-01614-5)."
+  en: "New paper in *Computational Statistics*: [“A novel hybrid framework for forecasting stock indices based on the nonlinear time series models”](https://doi.org/10.1007/s00180-025-01614-5)."
+
+- date: "2025-02-20"
+  type: team
+  pt: "Rommel Tchinda defendeu com distinção uma dissertação de mestrado empresarial no AIMS Camarões, sobre a satisfação de clientes de bancos, sob orientação de Paulo Canas Rodrigues."
+  en: "Rommel Tchinda defended an MSc enterprise thesis with distinction at AIMS Cameroon, on customer satisfaction in banking, supervised by Paulo Canas Rodrigues."
+
+- date: "2025-02-05"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário no AIMS Cameroon, Limbe, Camarões: “How to communicate information? Effective talks and proper reports”."
+  en: "Paulo Canas Rodrigues gave a seminar at AIMS Cameroon, Limbe, Cameroon: “How to communicate information? Effective talks and proper reports”."
+
+- date: "2025-01-29"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário no AIMS Cameroon, Limbe, Camarões: “From Data to Decision: The Power of Statistics and Data Science in the Age of IoT and AI”."
+  en: "Paulo Canas Rodrigues gave a seminar at AIMS Cameroon, Limbe, Cameroon: “From Data to Decision: The Power of Statistics and Data Science in the Age of IoT and AI”."
+
+- date: "2025-01-28"
+  type: course
+  pt: "Paulo Canas Rodrigues deu a disciplina High-dimensional Data Analysis (30 horas) no AIMS Camarões."
+  en: "Paulo Canas Rodrigues taught High-dimensional Data Analysis (30 hours) at AIMS Cameroon."
+  link: "training.html"
+
+- date: "2025-01-18"
+  type: pub
+  pt: "Novo artigo em *AIMS Mathematics*: [“An Improved Family of Unbiased Ratio Estimators for a Population Distribution Function”](https://doi.org/10.3934/math.2025051)."
+  en: "New paper in *AIMS Mathematics*: [“An Improved Family of Unbiased Ratio Estimators for a Population Distribution Function”](https://doi.org/10.3934/math.2025051)."
+
+- date: "2025-01-13"
+  type: pub
+  pt: "Novo artigo em *Computational Statistics*: [“Time series forecasting via integrating a filtering method: An application to electricity consumption”](https://doi.org/10.1007/s00180-024-01595-x)."
+  en: "New paper in *Computational Statistics*: [“Time series forecasting via integrating a filtering method: An application to electricity consumption”](https://doi.org/10.1007/s00180-024-01595-x)."
+
+- date: "2025-01-08"
+  type: pub
+  pt: "Novo artigo em *IEEE Access*: [“Hybrid Prophet-NAR Model for Short-Term Electricity Load Forecasting”](https://doi.org/10.1109/ACCESS.2025.3526735)."
+  en: "New paper in *IEEE Access*: [“Hybrid Prophet-NAR Model for Short-Term Electricity Load Forecasting”](https://doi.org/10.1109/ACCESS.2025.3526735)."
+
+- date: "2025-01-06"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Universidade da Beira Interior, Covilhã, Portugal: “A utilidade da análise espetral singular em metodologias híbridas para previsão de séries temporais”."
+  en: "Paulo Canas Rodrigues gave a seminar at the University of Beira Interior, Covilhã, Portugal: “A utilidade da análise espetral singular em metodologias híbridas para previsão de séries temporais”."
+
+- date: "2025-01-01"
+  when: "2025"
+  type: project
+  pt: "Paulo Canas Rodrigues passou a integrar, como pesquisador associado, o Instituto Nacional de Ciência e Tecnologia em Democracia Digital (INCT.DD), financiado pelo CNPq (2025–2030)."
+  en: "Paulo Canas Rodrigues joined the National Institute of Science and Technology in Digital Democracy (INCT.DD), funded by CNPq, as an associate researcher (2025–2030)."
+
+- date: "2024-12-20"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) online no 3rd International Workshop-Conference on Statistical Modelling & Software Application, Caraga State University-Cabadbaran, Cabadbaran City, Filipinas: “From Data to Decision: The Power of Statistics and Data Science in the Age of IoT and AI”."
+  en: "Paulo Canas Rodrigues gave an online keynote talk at the 3rd International Workshop-Conference on Statistical Modelling & Software Application, Caraga State University-Cabadbaran, Cabadbaran City, Philippines: “From Data to Decision: The Power of Statistics and Data Science in the Age of IoT and AI”."
+
+- date: "2024-12-19"
+  type: pub
+  pt: "Novo artigo em *Infectious Disease Modelling*: [“Bayesian Spatio-temporal Modeling of Severe Acute Respiratory Syndrome in Brazil: A Comparative Analysis across Pre-, During, and Post-COVID-19 Eras”](https://doi.org/10.1016/j.idm.2024.12.010)."
+  en: "New paper in *Infectious Disease Modelling*: [“Bayesian Spatio-temporal Modeling of Severe Acute Respiratory Syndrome in Brazil: A Comparative Analysis across Pre-, During, and Post-COVID-19 Eras”](https://doi.org/10.1016/j.idm.2024.12.010)."
+
+- date: "2024-12-16"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na National Chengchi University, Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+  en: "Paulo Canas Rodrigues gave a seminar at the National Chengchi University, Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+
+- date: "2024-12-13"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada no encontro conjunto da IASC-ERS interim conference 2024 e do CSAT 2024, National Taiwan University, Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the joint meeting of the IASC-ERS interim conference 2024 and CSAT 2024, National Taiwan University, Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+
+- date: "2024-12-09"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada na Statistics Week Taiwan 2024, Academia Sinica, Taipei, Taiwan: “Spatio-temporal modeling and hierarchical time series forecasting of the Brazilian wildfires”."
+  en: "Paulo Canas Rodrigues gave an invited talk at Statistics Week Taiwan 2024, Academia Sinica, Taipei, Taiwan: “Spatio-temporal modeling and hierarchical time series forecasting of the Brazilian wildfires”."
+
+- date: "2024-12-09"
+  type: course
+  pt: "Vanessa Barros de Oliveira deu o minicurso “LaTeX: o que é, para que serve e como usar?” no XVIII Encontro de Matemática da UFBA."
+  en: "Vanessa Barros de Oliveira gave the short course “LaTeX: o que é, para que serve e como usar?” at the XVIII Encontro de Matemática, UFBA."
+  link: "training.html"
+
+- date: "2024-12-06"
+  type: team
+  pt: "Kim Leone Silva defendeu a dissertação de mestrado na UFBA, sobre previsão de material particulado em Minas Gerais."
+  en: "Kim Leone Silva defended an MSc thesis at UFBA, on forecasting particulate matter in Minas Gerais."
+
+- date: "2024-12-06"
+  type: pub
+  pt: "Novo artigo em *Entropy*: [“Air quality prediction based on singular spectrum analysis and artificial neural networks”](https://doi.org/10.3390/e26121062)."
+  en: "New paper in *Entropy*: [“Air quality prediction based on singular spectrum analysis and artificial neural networks”](https://doi.org/10.3390/e26121062)."
+
+- date: "2024-11-30"
+  type: event
+  pt: "O 2nd SaLLy Day aconteceu em Salvador e online."
+  en: "The 2nd SaLLy Day took place in Salvador and online."
+  link: "events/sally-day-2024.html"
+
+- date: "2024-11-23"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária online na conferência internacional “Harnessing the Potential of Data Science and Artificial Intelligence for Sustainable Development”, AIMS Cameroon, Limbe, Camarões: “Hybrid methods for time series forecasting”."
+  en: "Paulo Canas Rodrigues gave an online plenary lecture at the international conference “Harnessing the Potential of Data Science and Artificial Intelligence for Sustainable Development”, AIMS Cameroon, Limbe, Cameroon: “Hybrid methods for time series forecasting”."
+
+- date: "2024-11-22"
+  type: pub
+  pt: "Novo artigo em *Mathematics*: [“Statistical Modeling to Improve Time Series Forecasting Using Machine Learning, Time Series, and Hybrid Models: A Case Study of Bitcoin Price Forecasting”](https://doi.org/10.3390/math12233666)."
+  en: "New paper in *Mathematics*: [“Statistical Modeling to Improve Time Series Forecasting Using Machine Learning, Time Series, and Hybrid Models: A Case Study of Bitcoin Price Forecasting”](https://doi.org/10.3390/math12233666)."
+
+- date: "2024-10-28"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária na 18th Annual Convention Mathematical Society of the Philippines (Regions 10, 12, and BARMM), Bukidnon State University, Malaybalay City, Bukidnon, Filipinas: “Hybrid methods for time series forecasting”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at the 18th Annual Convention Mathematical Society of the Philippines (Regions 10, 12, and BARMM), Bukidnon State University, Malaybalay City, Bukidnon, Philippines: “Hybrid methods for time series forecasting”."
+
+- date: "2024-10-25"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Caraga State University, Butuan, Filipinas: “SaLLy - Statistical Learning Laboratory”."
+  en: "Paulo Canas Rodrigues gave a seminar at Caraga State University, Butuan, the Philippines: “SaLLy - Statistical Learning Laboratory”."
+
+- date: "2024-10-21"
+  type: award
+  pt: "A dissertação de mestrado de Nayguel Costa, sobre deep active learning para fácies sísmicas, ganhou o 1º lugar no prêmio de melhor dissertação da UFBA na área de Ciências Exatas e Naturais."
+  en: "Nayguel Costa’s MSc thesis on deep active learning for seismic facies won 1st place in UFBA’s Best MSc Thesis Award in Exact and Natural Sciences."
+  link: "awards.html"
+
+- date: "2024-10-18"
+  type: award
+  pt: "Ana Caroline Pinheiro da Cruz ganhou o 1º lugar no prêmio de melhor pôster do EBEST 2024 com um trabalho sobre previsão hierárquica de queimadas no Brasil."
+  en: "Ana Caroline Pinheiro da Cruz won 1st place in the Best Poster Award at EBEST 2024 with work on hierarchical forecasting of wildfires in Brazil."
+  link: "awards.html"
+
+- date: "2024-10-17"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu aula convidada na IPB University, Bogor, Indonésia: “Time series forecasting with nonparametric methods and recurrent neural networks”."
+  en: "Paulo Canas Rodrigues gave a guest lecture at IPB University, Bogor, Indonesia: “Time series forecasting with nonparametric methods and recurrent neural networks”."
+
+- date: "2024-10-11"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Shanghai University of Finance and Economics, Xangai, China: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+  en: "Paulo Canas Rodrigues gave a seminar at the Shanghai University of Finance and Economics, Xangai, China: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+
+- date: "2024-10-02"
+  type: course
+  pt: "Paulo Canas Rodrigues deu uma aula convidada de seis horas na Universitas Negeri Yogyakarta (UNY), Yogyakarta, Indonésia: “Introduction to time series forecasting and ARIMA models”."
+  en: "Paulo Canas Rodrigues gave a six-hour guest lecture at Universitas Negeri Yogyakarta (UNY), Yogyakarta, Indonesia: “Introduction to time series forecasting and ARIMA models”."
+  link: "training.html"
+
+- date: "2024-09-16"
+  type: pub
+  pt: "Novo artigo em *Scientific Reports*: [“Bayesian spatio-temporal modeling of the Brazilian fire spots between 2011 and 2022”](https://doi.org/10.1038/s41598-024-70082-6)."
+  en: "New paper in *Scientific Reports*: [“Bayesian spatio-temporal modeling of the Brazilian fire spots between 2011 and 2022”](https://doi.org/10.1038/s41598-024-70082-6)."
+
+- date: "2024-09-13"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu aula convidada na Universitas Sebelas Maret, Surakarta, Indonésia: “The role of Statistics in time series forecasting and decision making”."
+  en: "Paulo Canas Rodrigues gave a guest lecture at Universitas Sebelas Maret, Surakarta, Indonesia: “The role of Statistics in time series forecasting and decision making”."
+
+- date: "2024-09-01"
+  type: team
+  pt: "Paulo Canas Rodrigues começou a coorientar os doutorandos Meiyu Dong (University of Pretoria) e Bongani Nzuza (North-West University), na África do Sul."
+  en: "Paulo Canas Rodrigues started co-supervising PhD students Meiyu Dong (University of Pretoria) and Bongani Nzuza (North-West University), South Africa."
+
+- date: "2024-08-22"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu aula convidada na Universitas Airlangga, Surabaya, Indonésia: “Introduction to Singular Spectrum Analysis and hybrid methods for time series forecasting”."
+  en: "Paulo Canas Rodrigues gave a guest lecture at Universitas Airlangga, Surabaya, Indonesia: “Introduction to Singular Spectrum Analysis and hybrid methods for time series forecasting”."
+
+- date: "2024-08-20"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu aula convidada na Universitas Airlangga, Surabaya, Indonésia: “Introduction to Data Science and Machine Learning”."
+  en: "Paulo Canas Rodrigues gave a guest lecture at Universitas Airlangga, Surabaya, Indonesia: “Introduction to Data Science and Machine Learning”."
+
+- date: "2024-07-29"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário no Bandung Institute of Technology, Bandung, Indonésia: “Statistical learning: Transforming data into information”."
+  en: "Paulo Canas Rodrigues gave a seminar at the Bandung Institute of Technology, Bandung, Indonesia: “Statistical learning: Transforming data into information”."
+
+- date: "2024-07-25"
+  type: pub
+  pt: "Novo artigo em *Measurement: Interdisciplinary Research and Perspectives*: [“Application of machine learning techniques for fake news classification”](https://doi.org/10.1080/15366367.2024.2375474)."
+  en: "New paper in *Measurement: Interdisciplinary Research and Perspectives*: [“Application of machine learning techniques for fake news classification”](https://doi.org/10.1080/15366367.2024.2375474)."
+
+- date: "2024-07-13"
+  type: pub
+  pt: "Novo artigo em *Computational Statistics*: [“Computational Econometrics with gretl”](https://doi.org/10.1007/s00180-024-01523-z)."
+  en: "New paper in *Computational Statistics*: [“Computational Econometrics with gretl”](https://doi.org/10.1007/s00180-024-01523-z)."
+
+- date: "2024-07-11"
+  type: role
+  pt: "O ISBIS 2024, International Symposium on Business and Industrial Statistics, aconteceu em Yogyakarta, Indonésia, durante o mandato de Paulo Canas Rodrigues como presidente da ISBIS."
+  en: "ISBIS 2024, the International Symposium on Business and Industrial Statistics, took place in Yogyakarta, Indonesia, during Paulo Canas Rodrigues’s term as ISBIS President."
+
+- date: "2024-07-11"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada no International Symposium for Business and Industrial Statistics (ISBIS 2024), Yogyakarta, Indonésia: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the International Symposium for Business and Industrial Statistics (ISBIS 2024), Yogyakarta, Indonesia: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+
+- date: "2024-07-10"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra no y-BIS Workshop, Yogyakarta, Indonésia: “How to communicate information? Effective talks and proper reports”."
+  en: "Paulo Canas Rodrigues gave a talk at the y-BIS Workshop, Yogyakarta, Indonesia: “How to communicate information? Effective talks and proper reports”."
+
+- date: "2024-06-29"
+  type: pub
+  pt: "Novo artigo em *Energies*: [“A hybrid approach for hierarchical forecasting of industrial electricity consumption in Brazil”](https://doi.org/10.3390/en17133200)."
+  en: "New paper in *Energies*: [“A hybrid approach for hierarchical forecasting of industrial electricity consumption in Brazil”](https://doi.org/10.3390/en17133200)."
+
+- date: "2024-06-27"
+  type: pub
+  pt: "Novo artigo em *Stats*: [“Hierarchical time series forecasting of fire spots in Brazil: A comprehensive approach”](https://doi.org/10.3390/stats7030039)."
+  en: "New paper in *Stats*: [“Hierarchical time series forecasting of fire spots in Brazil: A comprehensive approach”](https://doi.org/10.3390/stats7030039)."
+
+- date: "2024-06-26"
+  type: course
+  pt: "Paulo Canas Rodrigues e Winita Sulandari deram o curso de 4 horas “Advanced Time Series Forecasting: Methodology and Applications” na Universitas Sebelas Maret, Surakarta, Indonésia."
+  en: "Paulo Canas Rodrigues and Winita Sulandari taught the 4-hour course “Advanced Time Series Forecasting: Methodology and Applications” at Universitas Sebelas Maret, Surakarta, Indonesia."
+  link: "training.html"
+
+- date: "2024-06-17"
+  type: course
+  pt: "Paulo Canas Rodrigues deu as disciplinas Statistical Methods II e Trending Topics in Statistics e um curso sobre redação de artigos científicos e projetos de pesquisa na Universitas Islam Indonesia, Yogyakarta (17 de junho a 5 de julho de 2024)."
+  en: "Paulo Canas Rodrigues taught Statistical Methods II, Trending Topics in Statistics and a short course on writing scientific papers and research projects at Universitas Islam Indonesia, Yogyakarta (17 June – 5 July 2024)."
+  link: "training.html"
+
+- date: "2024-06-12"
+  type: visit
+  pt: "Paulo Canas Rodrigues começou uma visita de seis meses como professor visitante na Universitas Islam Indonesia, Yogyakarta."
+  en: "Paulo Canas Rodrigues started a six-month visit as Visiting Professor at Universitas Islam Indonesia, Yogyakarta."
+
+- date: "2024-06-10"
+  type: team
+  pt: "Quatro estudantes de mestrado sob orientação de Paulo Canas Rodrigues defenderam as dissertações no AIMS Camarões: Rommel Tchinda, Armand Diffo Dsonwa e Tecla Kyalo (todos com distinção) e Jackson Munyao."
+  en: "Four MSc students supervised by Paulo Canas Rodrigues defended their theses at AIMS Cameroon: Rommel Tchinda, Armand Diffo Dsonwa and Tecla Kyalo (all with distinction) and Jackson Munyao."
+
+- date: "2024-06-02"
+  type: pub
+  pt: "Novo artigo em *AIMS Environmental Science*: [“Multi-step ahead ozone level forecasting using a component-based technique: A case study in Lima, Peru”](https://doi.org/10.3934/environsci.2024020)."
+  en: "New paper in *AIMS Environmental Science*: [“Multi-step ahead ozone level forecasting using a component-based technique: A case study in Lima, Peru”](https://doi.org/10.3934/environsci.2024020)."
+
+- date: "2024-05-30"
+  type: pub
+  pt: "Novo artigo em *Entropy*: [“Bayesian spatio-temporal modeling of the dynamics of COVID-19 deaths in Peru”](https://doi.org/10.3390/e26060474)."
+  en: "New paper in *Entropy*: [“Bayesian spatio-temporal modeling of the dynamics of COVID-19 deaths in Peru”](https://doi.org/10.3390/e26060474)."
+
+- date: "2024-05-14"
+  type: pub
+  pt: "Novo artigo em *IEEE Access*: [“A flat-hierarchical approach based on machine learning model for e-commerce product classification”](https://doi.org/10.1109/ACCESS.2024.3400693)."
+  en: "New paper in *IEEE Access*: [“A flat-hierarchical approach based on machine learning model for e-commerce product classification”](https://doi.org/10.1109/ACCESS.2024.3400693)."
+
+- date: "2024-04-29"
+  type: talk
+  pt: "Paulo Canas Rodrigues foi palestrante convidado de destaque no CDS Distinguished Visitor Workshop on Time Series Modelling, Centre for Data Science, Queensland University of Technology, Brisbane, Austrália: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+  en: "Paulo Canas Rodrigues was a distinguished speaker at the CDS Distinguished Visitor Workshop on Time Series Modelling, Centre for Data Science, Queensland University of Technology, Brisbane, Australia: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+
+- date: "2024-04-24"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra nos seminários NUMBAT, Monash University, Melbourne, Austrália: “Spatial and temporal modelling of the Brazilian wildfires: Spatio-temporal modelling and hierarchical time series forecasting”."
+  en: "Paulo Canas Rodrigues gave a talk at the NUMBAT seminars, Monash University, Melbourne, Australia: “Spatial and temporal modelling of the Brazilian wildfires: Spatio-temporal modelling and hierarchical time series forecasting”."
+
+- date: "2024-04-23"
+  type: pub
+  pt: "Novo artigo em *Scientific Reports*: [“An exploratory analysis of PM2.5 /PM10 ratio during spring 2016-2018 in Metropolitan Lima”](https://doi.org/10.1038/s41598-024-59831-9)."
+  en: "New paper in *Scientific Reports*: [“An exploratory analysis of PM2.5 /PM10 ratio during spring 2016-2018 in Metropolitan Lima”](https://doi.org/10.1038/s41598-024-59831-9)."
+
+- date: "2024-03-08"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Monash University, Melbourne, Austrália: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+  en: "Paulo Canas Rodrigues gave a seminar at Monash University, Melbourne, Australia: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”."
+
+- date: "2024-02-23"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário no AIMS Cameroon, Limbe, Camarões: “How to communicate information? Effective talks and proper reports”."
+  en: "Paulo Canas Rodrigues gave a seminar at AIMS Cameroon, Limbe, Cameroon: “How to communicate information? Effective talks and proper reports”."
+
+- date: "2024-02-19"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na University of Yaounde 1, Yaounde, Camarões: “Hybrid methods for time series forecasting”."
+  en: "Paulo Canas Rodrigues gave a seminar at the University of Yaounde 1, Yaounde, Cameroon: “Hybrid methods for time series forecasting”."
+
+- date: "2024-02-15"
+  type: team
+  pt: "Michael Kevin Ntako Koungn defendeu uma dissertação de mestrado empresarial no AIMS Camarões, sobre análise e previsão da taxa de criminalidade em Douala, sob orientação de Paulo Canas Rodrigues."
+  en: "Michael Kevin Ntako Koungn defended an MSc enterprise thesis at AIMS Cameroon, on crime-rate analysis and forecasting in Douala, supervised by Paulo Canas Rodrigues."
+
+- date: "2024-01-31"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário no AIMS Cameroon, Limbe, Camarões: “Statistical Learning: Transforming data into knowledge”."
+  en: "Paulo Canas Rodrigues gave a seminar at AIMS Cameroon, Limbe, Cameroon: “Statistical Learning: Transforming data into knowledge”."
+
+- date: "2024-01-29"
+  type: course
+  pt: "Paulo Canas Rodrigues deu a disciplina High-dimensional Data Analysis (30 horas) no AIMS Camarões."
+  en: "Paulo Canas Rodrigues taught High-dimensional Data Analysis (30 hours) at AIMS Cameroon."
+  link: "training.html"
+
+- date: "2024-01-04"
+  type: pub
+  pt: "Novo artigo em *AIMS Mathematics*: [“Forecasting stock prices using a novel filtering–combination technique: Application to the Pakistan stock exchange”](https://doi.org/10.3934/math.2024159)."
+  en: "New paper in *AIMS Mathematics*: [“Forecasting stock prices using a novel filtering–combination technique: Application to the Pakistan stock exchange”](https://doi.org/10.3934/math.2024159)."
+
+- date: "2024-01-01"
+  when: "2024"
+  type: project
+  pt: "Paulo Canas Rodrigues e Olawale Awe coordenaram um projeto da AMMnet de formação em inteligência artificial para modelagem da malária no Brasil e na América Latina, que criou o capítulo brasileiro da AMMnet."
+  en: "Paulo Canas Rodrigues and Olawale Awe led, as co-PIs, an AMMnet project on training in artificial intelligence for malaria modelling in Brazil and Latin America, which launched the AMMnet chapter in Brazil."
+  link: "events/aimm-2024.html"
+
+- date: "2024-01-01"
+  type: role
+  pt: "Paulo Canas Rodrigues começou um segundo mandato como coeditor da revista *Computational Statistics* (2024–2026)."
+  en: "Paulo Canas Rodrigues started a second term as Co-Editor of *Computational Statistics* (2024–2026)."
+
+- date: "2023-12-11"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada no workshop Statistical Computing and Robust Inference for High Dimensional Data (SCRI 2023), Taipei, Taiwan: “Robust singular spectrum analysis: Methodology and application”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the workshop Statistical Computing and Robust Inference for High Dimensional Data (SCRI 2023), Taipei, Taiwan: “Robust singular spectrum analysis: Methodology and application”."
+
+- date: "2023-12-06"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada na 12th conference of the Asian Regional Section of the International Association for Statistical Computing (IASC-ARS), Sydney, Austrália: “Visualization and spatio-temporal modeling of the Brazilian wildfires: The influence of human and meteorological variables”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the 12th conference of the Asian Regional Section of the International Association for Statistical Computing (IASC-ARS), Sydney, Australia: “Visualization and spatio-temporal modeling of the Brazilian wildfires: The influence of human and meteorological variables”."
+
+- date: "2023-11-29"
+  type: talk
+  pt: "Jonatha Pimentel apresentou um pôster no I WASSP, na Universidade Federal de Pernambuco (UFPE)."
+  en: "Jonatha Pimentel presented a poster at the I WASSP, at the Federal University of Pernambuco (UFPE)."
+
+- date: "2023-11-22"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra no DaSSWeb, o webinar de ciência de dados e estatística da Universidade do Porto, Portugal: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”."
+  en: "Paulo Canas Rodrigues gave a talk at DaSSWeb, the Data Science and Statistics Webinar of the University of Porto, Portugal: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”."
+
+- date: "2023-11-20"
+  type: visit
+  pt: "Paulo Canas Rodrigues começou uma visita de seis meses como professor visitante na Monash University, em Melbourne, para trabalhar em previsão de séries temporais com Rob Hyndman."
+  en: "Paulo Canas Rodrigues started a six-month visit as Visiting Professor at Monash University, Melbourne, working on time series forecasting with Rob Hyndman."
+
+- date: "2023-11-15"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Universidad de Valparaíso, Valparaíso, Chile: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”."
+  en: "Paulo Canas Rodrigues gave a seminar at Universidad de Valparaíso, Valparaíso, Chile: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”."
+
+- date: "2023-11-14"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Universidad de Valparaíso, Valparaíso, Chile: “Statistical Learning: Transforming data into Knowledge, applications to Health and Environment”."
+  en: "Paulo Canas Rodrigues gave a seminar at Universidad de Valparaíso, Valparaíso, Chile: “Statistical Learning: Transforming data into Knowledge, applications to Health and Environment”."
+
+- date: "2023-11-11"
+  type: pub
+  pt: "Novo artigo em *Stats*: [“Self-Organizing Topological Multilayer Perceptron: A hybrid method to improve the forecasting of extreme pollution values”](https://doi.org/10.3390/stats6040077)."
+  en: "New paper in *Stats*: [“Self-Organizing Topological Multilayer Perceptron: A hybrid method to improve the forecasting of extreme pollution values”](https://doi.org/10.3390/stats6040077)."
+
+- date: "2023-11-08"
+  type: pub
+  pt: "Novo artigo em *Energies*: [“Comparing the simple to complex automatic methods with the ensemble approach in forecasting electrical time series data”](https://doi.org/10.3390/en16227495)."
+  en: "New paper in *Energies*: [“Comparing the simple to complex automatic methods with the ensemble approach in forecasting electrical time series data”](https://doi.org/10.3390/en16227495)."
+
+- date: "2023-11-08"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada na International Conference on Data Science (ICDS2023), Santiago, Chile: “The usefulness of singular spectrum analysis in hybrid methodologies for time series forecasting”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the International Conference on Data Science (ICDS2023), Santiago, Chile: “The usefulness of singular spectrum analysis in hybrid methodologies for time series forecasting”."
+
+- date: "2023-11-07"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada no Workshop on Data Science and Climate Change, Santiago, Chile: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the Workshop on Data Science and Climate Change, Santiago, Chile: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”."
+
+- date: "2023-11-02"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) em 7th International Researchers, Statisticians, and Young Statisticians Congress, Istanbul, Turquia: “Statistical Learning: Transforming Data Into Knowledge”."
+  en: "Paulo Canas Rodrigues gave a keynote talk at the 7th International Researchers, Statisticians, and Young Statisticians Congress, Istanbul, Turkey: “Statistical Learning: Transforming Data Into Knowledge”."
+
+- date: "2023-11-01"
+  type: team
+  pt: "Zeinab Jannoo entrou no SaLLy como pesquisadora de pós-doutorado."
+  en: "Zeinab Jannoo joined SaLLy as a postdoctoral researcher."
+
+- date: "2023-10-28"
+  type: event
+  pt: "O 1st SaLLy Day aconteceu na UFBA."
+  en: "The 1st SaLLy Day took place at UFBA."
+  link: "events/sally-day-2023.html"
+
+- date: "2023-10-28"
+  type: award
+  pt: "Arthur Rios de Azevedo e João Vítor Rocha da Silva empataram em 3º lugar no prêmio de melhor pôster do 1st SaLLy Day."
+  en: "Arthur Rios de Azevedo and João Vítor Rocha da Silva shared 3rd place in the Best Poster Award at the 1st SaLLy Day."
+  link: "awards.html"
+
+- date: "2023-10-28"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) no 1st SaLLy Day, Universidade Federal da Bahia, Salvador, Brasil: “Aprendizado Estatístico: Transformando Dados em Conhecimento”."
+  en: "Paulo Canas Rodrigues gave a keynote talk at the 1st SaLLy Day, Federal University of Bahia, Salvador, Brazil: “Aprendizado Estatístico: Transformando Dados em Conhecimento”."
+
+- date: "2023-10-19"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra na Semana de Ciência, Arte e Tecnologia, Universidade Federal da Bahia, Brasil: “SaLLy - Statistical Learning Laboratory: Transformando dados em Conhecimento”."
+  en: "Paulo Canas Rodrigues gave a talk at the Semana de Ciência, Arte e Tecnologia, Federal University of Bahia, Brazil: “SaLLy - Statistical Learning Laboratory: Transformando dados em Conhecimento”."
+
+- date: "2023-10-06"
+  type: role
+  pt: "Paulo Canas Rodrigues começou um mandato de dois anos como presidente eleito da International Association for Statistical Computing (IASC)."
+  en: "Paulo Canas Rodrigues started a two-year term as President-Elect of the International Association for Statistical Computing (IASC)."
+
+- date: "2023-10-06"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada online no Third Event on Play with Real Data, Bu-Ali Sina University, Hamedan, Irã: “Statistical Learning: Transforming Data Into Knowledge”."
+  en: "Paulo Canas Rodrigues gave an online invited talk at the Third Event on Play with Real Data, Bu-Ali Sina University, Hamedan, Iran: “Statistical Learning: Transforming Data Into Knowledge”."
+
+- date: "2023-10-01"
+  type: team
+  pt: "Yuvraj Sunecher entrou no SaLLy como pesquisador de pós-doutorado."
+  en: "Yuvraj Sunecher joined SaLLy as a postdoctoral researcher."
+
+- date: "2023-09-18"
+  type: pub
+  pt: "Novo artigo em *Energies*: [“Forecasting day-ahead electricity prices for the Italian electricity market using a new decomposition-combination technique”](https://doi.org/10.3390/en16186669)."
+  en: "New paper in *Energies*: [“Forecasting day-ahead electricity prices for the Italian electricity market using a new decomposition-combination technique”](https://doi.org/10.3390/en16186669)."
+
+- date: "2023-09-18"
+  type: pub
+  pt: "Novo artigo em *Energies*: [“Day-Ahead Electricity Demand Forecasting Using a Novel Decomposition Combination Method”](https://doi.org/10.3390/en16186675)."
+  en: "New paper in *Energies*: [“Day-Ahead Electricity Demand Forecasting Using a Novel Decomposition Combination Method”](https://doi.org/10.3390/en16186675)."
+
+- date: "2023-08-22"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada em uma sessão organizada na 25th International Conference on Computational Statistics (COMPSTAT 2023), Londres, Reino Unido: “Bayesian spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”."
+  en: "Paulo Canas Rodrigues gave an invited talk in an organised session at the 25th International Conference on Computational Statistics (COMPSTAT 2023), London, UK: “Bayesian spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”."
+
+- date: "2023-08-16"
+  type: pub
+  pt: "Novo artigo em *Mathematics*: [“Forecasting day-ahead brent crude oil prices using hybrid combinations of time series models”](https://doi.org/10.3390/math11163548)."
+  en: "New paper in *Mathematics*: [“Forecasting day-ahead brent crude oil prices using hybrid combinations of time series models”](https://doi.org/10.3390/math11163548)."
+
+- date: "2023-08-01"
+  type: team
+  pt: "Paulo Canas Rodrigues começou a coorientar o pós-doutorado de Maurício Santana Lordêlo na Universidade Nova de Lisboa, sobre modelagem robusta de águas subterrâneas em Portugal continental (com V. Lourenço)."
+  en: "Paulo Canas Rodrigues started co-supervising postdoctoral researcher Maurício Santana Lordêlo at the Nova University of Lisbon, on robust modelling of groundwater in mainland Portugal (with V. Lourenço)."
+
+- date: "2023-07-24"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada na 67ª RBras e o 20º SEAGRO (RBras 2023), Londrina, Brasil: “Modelagem espaço-temporal dos incêndios florestais brasileiros: a influência de variáveis humanas e meteorológicas”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the 67th RBras and 20th SEAGRO (RBras 2023), Londrina, Brazil: “Modelagem espaço-temporal dos incêndios florestais brasileiros: a influência de variáveis humanas e meteorológicas”."
+
+- date: "2023-07-20"
+  type: role
+  pt: "Paulo Canas Rodrigues começou um mandato de dois anos como presidente da International Society for Business and Industrial Statistics (ISBIS)."
+  en: "Paulo Canas Rodrigues started a two-year term as President of the International Society for Business and Industrial Statistics (ISBIS)."
+
+- date: "2023-07-15"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada no World Statistics Congress of the International Statistical Institute (ISI WSC 2023), Ottawa, Canadá: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the World Statistics Congress of the International Statistical Institute (ISI WSC 2023), Ottawa, Canada: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”."
+
+- date: "2023-07-15"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada no ISI Young Statisticians Event, Ottawa, Canadá: “Statistical Learning: Transforming Data Into Knowledge”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the ISI Young Statisticians Event, Ottawa, Canada: “Statistical Learning: Transforming Data Into Knowledge”."
+
+- date: "2023-07-14"
+  type: team
+  pt: "Nayguel Costa defendeu a dissertação de mestrado na UFBA, sobre deep active learning para classificação de fácies sísmicas."
+  en: "Nayguel Costa defended an MSc thesis at UFBA, on deep active learning for seismic facies classification."
+
+- date: "2023-07-13"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada na conferência de 2023 da International Society for Business and Industrial Statistics (ISBIS 2023), Brock University, St. Catharines, Canadá: “Robust singular spectrum analysis: Comparison between classic and robust approaches for model fit and forecasting”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the 2023 conference of the International Society for Business and Industrial Statistics (ISBIS 2023), Brock University, St. Catharines, Canada: “Robust singular spectrum analysis: Comparison between classic and robust approaches for model fit and forecasting”."
+
+- date: "2023-07-01"
+  type: role
+  pt: "Paulo Canas Rodrigues começou um mandato no Conselho do International Statistical Institute (2023–2025)."
+  en: "Paulo Canas Rodrigues started a term on the Council of the International Statistical Institute (2023–2025)."
+
+- date: "2023-06-19"
+  type: pub
+  pt: "Novo artigo em *Scientific Reports*: [“Identification of novel putative alleles related to important agronomic traits of wheat using robust strategies in GWAS”](https://doi.org/10.1038/s41598-023-36134-z)."
+  en: "New paper in *Scientific Reports*: [“Identification of novel putative alleles related to important agronomic traits of wheat using robust strategies in GWAS”](https://doi.org/10.1038/s41598-023-36134-z)."
+
+- date: "2023-06-08"
+  type: team
+  pt: "Steve Takouan Tchounga defendeu com distinção a dissertação de mestrado no AIMS Camarões, sobre previsão híbrida de séries temporais multivariadas, sob orientação de Paulo Canas Rodrigues."
+  en: "Steve Takouan Tchounga defended an MSc thesis with distinction at AIMS Cameroon, on hybrid multivariate time series forecasting, supervised by Paulo Canas Rodrigues."
+
+- date: "2023-06-06"
+  type: team
+  pt: "Loic Kouokam defendeu a dissertação de mestrado no AIMS Camarões, sobre previsão híbrida de séries temporais, sob orientação de Paulo Canas Rodrigues."
+  en: "Loic Kouokam defended an MSc thesis at AIMS Cameroon, on hybrid time series forecasting, supervised by Paulo Canas Rodrigues."
+
+- date: "2023-05-05"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Universitas Airlangga, Surabaya, Indonésia: “Introduction to singular spectrum analysis in hybrid models for time series forecasting”."
+  en: "Paulo Canas Rodrigues gave a seminar at Universitas Airlangga, Surabaya, Indonesia: “Introduction to singular spectrum analysis in hybrid models for time series forecasting”."
+
+- date: "2023-04-16"
+  type: pub
+  pt: "Novo artigo em *Statistics and its Interface*: [“Modeling water table depth using singular spectrum analysis”](https://doi.org/10.4310/22-SII734)."
+  en: "New paper in *Statistics and its Interface*: [“Modeling water table depth using singular spectrum analysis”](https://doi.org/10.4310/22-SII734)."
+
+- date: "2023-04-14"
+  type: pub
+  pt: "Artigo aceito para publicação em *Stochastic Environmental Research and Risk Assessment*: [“Robust local bootstrap for weakly stationary time series in the presence of additive outliers”](https://doi.org/10.1007/s00477-023-02430-3)."
+  en: "Paper accepted for publication in *Stochastic Environmental Research and Risk Assessment*: [“Robust local bootstrap for weakly stationary time series in the presence of additive outliers”](https://doi.org/10.1007/s00477-023-02430-3)."
+
+- date: "2023-04-03"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra principal (keynote) na 7th Latin American Conference on Statistical Computing (LACSC 2023), Lima, Peru: “The usefulness of singular spectrum analysis in hybrid methodologies for time series forecasting”."
+  en: "Paulo Canas Rodrigues gave a keynote talk at the 7th Latin American Conference on Statistical Computing (LACSC 2023), Lima, Peru: “The usefulness of singular spectrum analysis in hybrid methodologies for time series forecasting”."
+
+- date: "2023-03-30"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Escuela de Posgrado, Universidad Peruana Unión, Lima, Peru: “La Estadística en la publicación científica”."
+  en: "Paulo Canas Rodrigues gave a seminar at Escuela de Posgrado, Universidad Peruana Unión, Lima, Peru: “La Estadística en la publicación científica”."
+
+- date: "2023-03-28"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra em Ômega Talks, Universidade Federal do Paraná, Curitiba, Brasil: “A versatilidade da Estatística”."
+  en: "Paulo Canas Rodrigues gave a talk at Ômega Talks, Federal University of Paraná, Curitiba, Brazil: “A versatilidade da Estatística”."
+
+- date: "2023-03-15"
+  type: pub
+  pt: "Artigo aceito para publicação em *Scientific Reports*: [“Spatio-temporal visualization and forecasting of PM10 in the Brazilian state of Minas Gerais”](https://doi.org/10.1038/s41598-023-30365-w)."
+  en: "Paper accepted for publication in *Scientific Reports*: [“Spatio-temporal visualization and forecasting of PM10 in the Brazilian state of Minas Gerais”](https://doi.org/10.1038/s41598-023-30365-w)."
+
+- date: "2023-03-13"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Universidad Peruana Unión, Peru: “La Estadística como ciencia versátil”."
+  en: "Paulo Canas Rodrigues gave a seminar at Universidad Peruana Unión, Peru: “La Estadística como ciencia versátil”."
+
+- date: "2023-03-09"
+  type: pub
+  pt: "Novo artigo em *Energies*: [“Multiple novel decomposition techniques for time series forecasting: Application to monthly forecasting of electricity consumption in Pakistan”](https://doi.org/10.3390/en16062579)."
+  en: "New paper in *Energies*: [“Multiple novel decomposition techniques for time series forecasting: Application to monthly forecasting of electricity consumption in Pakistan”](https://doi.org/10.3390/en16062579)."
+
+- date: "2023-03-01"
+  type: project
+  pt: "Paulo Canas Rodrigues renovou a bolsa de Produtividade em Pesquisa do CNPq (PQ-2, 2023–2026), com o projeto “Desenvolvimento e adaptação de métodos de aprendizado de máquina e aprendizado profundo para predição genômica”."
+  en: "Paulo Canas Rodrigues renewed his CNPq Research Productivity Fellowship (PQ-2, 2023–2026), with the project “Desenvolvimento e adaptação de métodos de aprendizado de máquina e aprendizado profundo para predição genômica”."
+
+- date: "2023-01-20"
+  type: pub
+  pt: "Artigo aceito para publicação em *Computational Statistics*: [“Robust singular spectrum analysis: Comparison between classic and robust approaches for model fit and forecasting”](https://doi.org/10.1007/s00180-022-01322-4)."
+  en: "Paper accepted for publication in *Computational Statistics*: [“Robust singular spectrum analysis: Comparison between classic and robust approaches for model fit and forecasting”](https://doi.org/10.1007/s00180-022-01322-4)."
+
+- date: "2022-12-31"
+  type: pub
+  pt: "Novo artigo em *Brazilian Journal of Biometrics*: [“Diabetes diagnosis based on hard and soft voting classifiers combining statistical learning models”](https://doi.org/10.28951/bjb.v40i4.605)."
+  en: "New paper in *Brazilian Journal of Biometrics*: [“Diabetes diagnosis based on hard and soft voting classifiers combining statistical learning models”](https://doi.org/10.28951/bjb.v40i4.605)."
+
+- date: "2022-12-17"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária online na 6th International Conference on Data Science and Business Analytics (ICDSBA 2022), Changsha, China: “Statistics and Data Science: Transforming data into information”."
+  en: "Paulo Canas Rodrigues gave an online plenary lecture at the 6th International Conference on Data Science and Business Analytics (ICDSBA 2022), Changsha, China: “Statistics and Data Science: Transforming data into information”."
+
+- date: "2022-12-16"
+  type: award
+  pt: "O artigo do grupo publicado em 2021 na *Crop Science* recebeu o prêmio de artigo de destaque de 2022 em melhoramento e genética de plantas da Crop Science Society of America."
+  en: "The group’s 2021 paper in *Crop Science* received the 2022 Outstanding Paper in Crop Breeding and Genetics Award of the Crop Science Society of America."
+  link: "awards.html"
+
+- date: "2022-12-05"
+  type: pub
+  pt: "Artigo aceito para publicação em *Environmetrics*: [“Data Science Applied to Environmental Sciences”](https://doi.org/10.1002/env.2783)."
+  en: "Paper accepted for publication in *Environmetrics*: [“Data Science Applied to Environmental Sciences”](https://doi.org/10.1002/env.2783)."
+
+- date: "2022-12-03"
+  type: award
+  pt: "João Vítor Rocha da Silva ganhou o prêmio de 2º melhor pôster na 4th Conference on Statistics and Data Science, com um trabalho sobre as posições defensivas na NBA."
+  en: "João Vítor Rocha da Silva won the 2nd Best Poster Award at the 4th Conference on Statistics and Data Science, with work on NBA defensive positions."
+  link: "awards.html"
+
+- date: "2022-12-03"
+  type: award
+  pt: "Carlo Corrêa Solci ganhou o prêmio de 3º melhor pôster na 4th Conference on Statistics and Data Science, com um trabalho sobre bootstrap local robusto para séries temporais com dados faltantes."
+  en: "Carlo Corrêa Solci won the 3rd Best Poster Award at the 4th Conference on Statistics and Data Science, with work on robust local bootstrap for time series with missing data."
+  link: "awards.html"
+
+- date: "2022-12-01"
+  type: project
+  pt: "Paulo Canas Rodrigues recebeu uma bolsa CAPES PrInt UFBA para passar seis meses como professor visitante sênior na Monash University, Austrália (dezembro de 2023 a maio de 2024)."
+  en: "Paulo Canas Rodrigues was awarded a CAPES PrInt UFBA grant to spend six months as Senior Visiting Professor at Monash University, Australia (December 2023 – May 2024)."
+
+- date: "2022-10-10"
+  type: role
+  pt: "Paulo Canas Rodrigues começou um mandato como chefe do Departamento de Estatística da UFBA."
+  en: "Paulo Canas Rodrigues started a term as Head of the Department of Statistics at UFBA."
+
+- date: "2022-10-03"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária na ICoMCoS 2022, Surabaya, Indonésia: “Recent advances in singular spectrum analysis and its applications”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at ICoMCoS 2022, Surabaya, Indonesia: “Recent advances in singular spectrum analysis and its applications”."
+
+- date: "2022-09-23"
+  type: team
+  pt: "Carlo Corrêa Solci defendeu a tese de doutorado na Universidade Federal do Espírito Santo, sobre bootstrap local para séries temporais incompletas de qualidade do ar."
+  en: "Carlo Corrêa Solci defended a PhD thesis at the Federal University of Espírito Santo, on local bootstrap for incomplete air-quality time series."
+
+- date: "2022-09-09"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Universidad de Valparaíso, Chile: “Singular spectrum analysis: Methodology and applications”."
+  en: "Paulo Canas Rodrigues gave a seminar at the University of Valparaíso, Chile: “Singular spectrum analysis: Methodology and applications”."
+
+- date: "2022-09-03"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária na ICM2E 2022, Universitas Negeri Padang, Indonésia: “Statistical learning: Transforming data into information”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at ICM2E 2022, Universitas Negeri Padang, Indonesia: “Statistical learning: Transforming data into information”."
+
+- date: "2022-09-01"
+  type: visit
+  pt: "Valdério Anselmo Reisen começou uma visita de um ano à UFBA (setembro de 2022 a setembro de 2023)."
+  en: "Valdério Anselmo Reisen started a one-year visit to UFBA (September 2022 – September 2023)."
+
+- date: "2022-08-18"
+  type: pub
+  pt: "Artigo aceito para publicação em *Expert Systems With Applications*: [“Kernel robust singular value decomposition”](https://doi.org/10.1016/j.eswa.2022.118555)."
+  en: "Paper accepted for publication in *Expert Systems With Applications*: [“Kernel robust singular value decomposition”](https://doi.org/10.1016/j.eswa.2022.118555)."
+
+- date: "2022-08-11"
+  type: pub
+  pt: "Novo artigo em *Energies*: [“The use of singular spectrum analysis and k-means clustering-based bootstrap to improve multistep-ahead load forecasting”](https://doi.org/10.3390/en15165838)."
+  en: "New paper in *Energies*: [“The use of singular spectrum analysis and k-means clustering-based bootstrap to improve multistep-ahead load forecasting”](https://doi.org/10.3390/en15165838)."
+
+- date: "2022-08-06"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária no programa de formação da ADA Global Academy para estudantes africanos: “Statistics and Data Science in the 21st Century”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at the ADA Global Academy capacity-building programme for African students: “Statistics and Data Science in the 21st Century”."
+
+- date: "2022-07-07"
+  type: team
+  pt: "Javier Linkolk López defendeu a tese de doutorado na Universidad de Valparaíso, Chile, sobre previsão da qualidade do ar com modelos híbridos de SSA e redes neurais."
+  en: "Javier Linkolk López defended a PhD thesis at the Universidad de Valparaíso, Chile, on hybrid SSA and neural-network forecasting of air quality."
+
+- date: "2022-06-30"
+  type: role
+  pt: "Paulo Canas Rodrigues foi editor convidado do número especial “Statistical Learning for High-dimensional Data” da revista *Stats*."
+  en: "Paulo Canas Rodrigues was guest editor of the *Stats* special issue “Statistical Learning for High-dimensional Data”."
+
+- date: "2022-06-20"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada no ISBIS 2022, Nápoles, Itália: “Time series forecasting using ensemble and hybrid methodologies”."
+  en: "Paulo Canas Rodrigues gave an invited talk at ISBIS 2022, Naples, Italy: “Time series forecasting using ensemble and hybrid methodologies”."
+
+- date: "2022-06-13"
+  type: team
+  pt: "Josue Nguinabe defendeu a dissertação de mestrado no AIMS Camarões, sobre intervalos de predição para redes LSTM, sob orientação de Paulo Canas Rodrigues."
+  en: "Josue Nguinabe defended an MSc thesis at AIMS Cameroon, on LSTM prediction intervals, supervised by Paulo Canas Rodrigues."
+
+- date: "2022-06-08"
+  type: team
+  pt: "Ariane Meli Chrisko defendeu com distinção a dissertação de mestrado no AIMS Camarões, sobre previsão hierárquica de queimadas no Brasil, sob orientação de Paulo Canas Rodrigues."
+  en: "Ariane Meli Chrisko defended an MSc thesis with distinction at AIMS Cameroon, on hierarchical forecasting of Brazilian wildfires, supervised by Paulo Canas Rodrigues."
+
+- date: "2022-05-10"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra na série de webinars da ENBIS: “Time series forecasting using ensemble and hybrid methodologies”."
+  en: "Paulo Canas Rodrigues gave a talk at the ENBIS webinar series: “Time series forecasting using ensemble and hybrid methodologies”."
+
+- date: "2022-05-07"
+  type: pub
+  pt: "Novo artigo em *Entropy*: [“Neural Networks for Financial Time Series Forecasting”](https://doi.org/10.3390/e24050657)."
+  en: "New paper in *Entropy*: [“Neural Networks for Financial Time Series Forecasting”](https://doi.org/10.3390/e24050657)."
+
+- date: "2022-05-04"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Universidade Estadual de Feira de Santana, Feira de Santana, BA, Brasil: “Previsão de séries temporais usando análise espetral singular, sistemas fuzzy e redes neurais”."
+  en: "Paulo Canas Rodrigues gave a seminar at the State University of Feira de Santana, Feira de Santana, BA, Brazil: “Previsão de séries temporais usando análise espetral singular, sistemas fuzzy e redes neurais”."
+
+- date: "2022-03-16"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada online no 16th Brazilian Meeting of Bayesian Statistics and 6th Latin American Conference on Statistical Computing, Brasil: “Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”."
+  en: "Paulo Canas Rodrigues gave an online invited talk at the 16th Brazilian Meeting of Bayesian Statistics and 6th Latin American Conference on Statistical Computing, Brazil: “Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”."
+
+- date: "2022-02-24"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária online no Workshop on Common Errors in Statistical Studies, Bu-Ali Sina University, Hamedan, Irã: “Communicating Statistics: Statisticians React to the News, the ISI Blog”."
+  en: "Paulo Canas Rodrigues gave an online plenary lecture at the Workshop on Common Errors in Statistical Studies, Bu-Ali Sina University, Hamedan, Iran: “Communicating Statistics: Statisticians React to the News, the ISI Blog”."
+
+- date: "2022-02-09"
+  type: pub
+  pt: "Novo artigo em *Stats*: [“All-NBA Teams’ selection based on unsupervised learning”](https://doi.org/10.3390/stats5010011)."
+  en: "New paper in *Stats*: [“All-NBA Teams’ selection based on unsupervised learning”](https://doi.org/10.3390/stats5010011)."
+
+- date: "2022-01-19"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária no programa de formação da ADA Global Academy para estudantes africanos: “Statistical learning: Transforming data into information”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at the ADA Global Academy capacity-building programme for African students: “Statistical learning: Transforming data into information”."
+
+- date: "2022-01-19"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária nas IV Jornadas de Ingeniería Estadística UBB, Chile: “Statistics and Data Science: Transforming data into information”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at the IV Jornadas de Ingeniería Estadística UBB, Chile: “Statistics and Data Science: Transforming data into information”."
+
+- date: "2022-01-14"
+  type: pub
+  pt: "Novo artigo em *Energies*: [“Statistical and Artificial Neural Networks Models for electricity consumption forecasting in the Brazilian industrial sector”](https://doi.org/10.3390/en15020588)."
+  en: "New paper in *Energies*: [“Statistical and Artificial Neural Networks Models for electricity consumption forecasting in the Brazilian industrial sector”](https://doi.org/10.3390/en15020588)."
+
+- date: "2022-01-01"
+  when: "2022"
+  type: project
+  pt: "Paulo Canas Rodrigues passou a integrar o projeto FONDECYT 1221938, financiado pela ANID, Chile, sobre um sistema neuro-fuzzy profundo e explicável para segmentar tumores cerebrais em imagens de ressonância magnética (2022–2025)."
+  en: "Paulo Canas Rodrigues joined the FONDECYT project 1221938, funded by ANID, Chile, on an explainable deep neuro-fuzzy system for segmenting brain tumours in magnetic resonance images (2022–2025)."
+
+- date: "2021-11-25"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária no workshop “Advances in Statistical Methods” da Sociedade Colombiana de Estatística, Colômbia: “Statistical learning: Transforming data into information”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at the workshop “Advances in Statistical Methods” of the Colombian Statistical Society, Colombia: “Statistical learning: Transforming data into information”."
+
+- date: "2021-10-13"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada online no XXV Congress of the Portuguese Statistical Society, Évora, Portugal: “A complex trait with unstable QTLs can follow from component traits with stable QTLs: An illustration by a simulation study in pepper”."
+  en: "Paulo Canas Rodrigues gave an online invited talk at the XXV Congress of the Portuguese Statistical Society, Évora, Portugal: “A complex trait with unstable QTLs can follow from component traits with stable QTLs: An illustration by a simulation study in pepper”."
+
+- date: "2021-10-05"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada online na XXIX Semana do IME/UFG e o VI Seminário de Pesquisa e Pós-Graduação do IME/UFG, Goiás, Brasil: “Estatística e Ciência de Dados: Transformando dados em informação”."
+  en: "Paulo Canas Rodrigues gave an online invited talk at the XXIX Semana do IME/UFG e a VI Seminário de Pesquisa e Pós-Graduação do IME/UFG, Goiás, Brazil: “Estatística e Ciência de Dados: Transformando dados em informação”."
+
+- date: "2021-09-27"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra no 3º Encontro Paraibano de Estatística: “Previsão de séries temporais usando análise espectral singular, sistemas difusos e redes neurais”."
+  en: "Paulo Canas Rodrigues gave a talk at the 3rd Encontro Paraibano de Estatística (online): “Previsão de séries temporais usando análise espectral singular, sistemas difusos e redes neurais”."
+
+- date: "2021-08-25"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra em Ômega Talks, Universidade Federal do Paraná, Curitiba, Brasil: “Statistics and Data Science: Transforming data into information”."
+  en: "Paulo Canas Rodrigues gave a talk at Ômega Talks, Federal University of Paraná, Curitiba, Brazil: “Statistics and Data Science: Transforming data into information”."
+
+- date: "2021-07-27"
+  type: pub
+  pt: "Novo artigo em *Journal of Sports Analytics*: [“The three Eras of the NBA regular seasons: Historical trend and success factors”](https://doi.org/10.3233/JSA-200525)."
+  en: "New paper in *Journal of Sports Analytics*: [“The three Eras of the NBA regular seasons: Historical trend and success factors”](https://doi.org/10.3233/JSA-200525)."
+
+- date: "2021-07-24"
+  type: pub
+  pt: "Novo artigo em *Fluctuation and Noise Letters*: [“Clustering the world currency exchange rates using hierarchical methods based on dynamic time warping”](https://doi.org/10.1142/S0219477522500018)."
+  en: "New paper in *Fluctuation and Noise Letters*: [“Clustering the world currency exchange rates using hierarchical methods based on dynamic time warping”](https://doi.org/10.1142/S0219477522500018)."
+
+- date: "2021-07-23"
+  type: role
+  pt: "Paulo Canas Rodrigues começou um mandato de dois anos como presidente eleito da ISBIS."
+  en: "Paulo Canas Rodrigues started a two-year term as President-Elect of ISBIS."
+
+- date: "2021-07-23"
+  type: role
+  pt: "Paulo Canas Rodrigues passou a ser o primeiro presidente do grupo de interesse especial do ISI em ciência de dados."
+  en: "Paulo Canas Rodrigues became the founding Chair of the ISI Special Interest Group on Data Science."
+
+- date: "2021-07-11"
+  type: talk
+  pt: "No ISI World Statistics Congress 2021 (online), Paulo Canas Rodrigues moderou uma sala de ciência de dados, organizou uma sessão de artigos convidados e deu a palestra “Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”."
+  en: "At the ISI World Statistics Congress 2021 (online), Paulo Canas Rodrigues moderated a data science room, organised an invited paper session and gave the talk “Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”."
+
+- date: "2021-07-06"
+  type: team
+  pt: "Kady Sako defendeu a dissertação de mestrado no AIMS Camarões, sobre redes neurais para previsão do mercado de ações, sob orientação de Paulo Canas Rodrigues."
+  en: "Kady Sako defended an MSc thesis at AIMS Cameroon, on neural networks for stock market forecasting, supervised by Paulo Canas Rodrigues."
+
+- date: "2021-07-01"
+  type: role
+  pt: "Paulo Canas Rodrigues começou um mandato de quatro anos no Representative Council da International Biometric Society."
+  en: "Paulo Canas Rodrigues started a four-year term on the Representative Council of the International Biometric Society."
+
+- date: "2021-06-04"
+  type: pub
+  pt: "Novo artigo em *Agriculture*: [“Winter wheat cultivar recommendation based on expected environment productivity”](https://doi.org/10.3390/agriculture11060522)."
+  en: "New paper in *Agriculture*: [“Winter wheat cultivar recommendation based on expected environment productivity”](https://doi.org/10.3390/agriculture11060522)."
+
+- date: "2021-06-04"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada no evento Big Data e Políticas Públicas, Salvador, Brasil: “Big data e políticas públicas em tempos de pandemia”."
+  en: "Paulo Canas Rodrigues gave an invited talk at the Big Data e Políticas Públicas event, Salvador, Brazil: “Big data e políticas públicas em tempos de pandemia”."
+
+- date: "2021-06-01"
+  type: role
+  pt: "Paulo Canas Rodrigues passou a ser editor associado do *Brazilian Journal of Probability and Statistics*."
+  en: "Paulo Canas Rodrigues became Associate Editor of the *Brazilian Journal of Probability and Statistics*."
+
+- date: "2021-05-26"
+  type: award
+  pt: "A equipe de J. Pimentel, R. Bulhões, V. Mesquita e P. C. Rodrigues ganhou o 1º lugar na IASC Data Analysis Competition 2021, com a modelagem das queimadas no Brasil."
+  en: "The team of J. Pimentel, R. Bulhões, V. Mesquita and P. C. Rodrigues won 1st place in the IASC Data Analysis Competition 2021, modelling Brazilian wildfires."
+  link: "awards.html"
+
+- date: "2021-05-11"
+  type: pub
+  pt: "Artigo aceito para publicação em *Data in Brief*: [“Simulated data from a genotype-to-phenotype crop growth model for pepper”](https://doi.org/10.1016/j.dib.2021.107119)."
+  en: "Paper accepted for publication in *Data in Brief*: [“Simulated data from a genotype-to-phenotype crop growth model for pepper”](https://doi.org/10.1016/j.dib.2021.107119)."
+
+- date: "2021-05-07"
+  type: pub
+  pt: "Novo artigo em *Atmosphere*: [“A Spatio-Temporal Visualization Approach of PM10 Concentration Data in Metropolitan Lima”](https://doi.org/10.3390/atmos12050609)."
+  en: "New paper in *Atmosphere*: [“A Spatio-Temporal Visualization Approach of PM10 Concentration Data in Metropolitan Lima”](https://doi.org/10.3390/atmos12050609)."
+
+- date: "2021-04-20"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra convidada na LACSC 2021, Cidade do México (online): “Robust singular spectrum analysis: An application to mutual investment funds”."
+  en: "Paulo Canas Rodrigues gave an invited talk at LACSC 2021, Mexico City (online): “Robust singular spectrum analysis: An application to mutual investment funds”."
+
+- date: "2021-04-14"
+  type: role
+  pt: "Paulo Canas Rodrigues foi editor convidado de um número especial da revista *Applied Stochastic Models in Business and Industry* sobre business analytics e ciência de dados."
+  en: "Paulo Canas Rodrigues was guest editor of a special issue of *Applied Stochastic Models in Business and Industry* on business analytics and data science."
+
+- date: "2021-03-31"
+  type: role
+  pt: "Paulo Canas Rodrigues foi editor convidado de um número especial do *Brazilian Journal of Biometrics* sobre bioestatística na era da ciência de dados."
+  en: "Paulo Canas Rodrigues was guest editor of a special issue of the *Brazilian Journal of Biometrics* on biostatistics in the data science era."
+
+- date: "2021-03-17"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário no CMA, Universidade Nova de Lisboa, Portugal: “Statistics and Data Science: Transforming data into information”."
+  en: "Paulo Canas Rodrigues gave a seminar at CMA, Nova University of Lisbon, Portugal: “Statistics and Data Science: Transforming data into information”."
+
+- date: "2021-03-01"
+  type: project
+  pt: "Paulo Canas Rodrigues começou, como coordenador, o projeto CAPES PrInt “Modelling in Data Science: Theory and practice” (2021–2022), com uma bolsa de pós-doutorado de um ano para R. Mahmoudvand."
+  en: "Paulo Canas Rodrigues started the CAPES PrInt project “Modelling in Data Science: Theory and practice” (2021–2022) as principal investigator, with a one-year postdoctoral fellowship for R. Mahmoudvand."
+
+- date: "2021-02-08"
+  type: pub
+  pt: "Artigo aceito para publicação em *Crop Science*: [“An analysis of simulated yield data for pepper shows how genotype × environment interaction in yield can be understood in terms of yield components and their QTLs”](https://doi.org/10.1002/csc2.20476)."
+  en: "Paper accepted for publication in *Crop Science*: [“An analysis of simulated yield data for pepper shows how genotype × environment interaction in yield can be understood in terms of yield components and their QTLs”](https://doi.org/10.1002/csc2.20476)."
+
+- date: "2021-01-27"
+  type: pub
+  pt: "Artigo aceito para publicação em *Brazilian Journal of Biometrics*: [“Naive statistical analyses for COVID-19: Application to data from Brazil and Italy”](https://doi.org/10.28951/rbb.v39i1.515)."
+  en: "Paper accepted for publication in *Brazilian Journal of Biometrics*: [“Naive statistical analyses for COVID-19: Application to data from Brazil and Italy”](https://doi.org/10.28951/rbb.v39i1.515)."
+
+- date: "2021-01-01"
+  type: role
+  pt: "Paulo Canas Rodrigues passou a ser coeditor do *Brazilian Journal of Biometrics*."
+  en: "Paulo Canas Rodrigues became Co-Editor of the *Brazilian Journal of Biometrics*."
+
+- date: "2021-01-01"
+  type: role
+  pt: "Paulo Canas Rodrigues passou a ser coeditor da revista *Computational Statistics*."
+  en: "Paulo Canas Rodrigues became Co-Editor of *Computational Statistics*."
+
+- date: "2021-01-01"
+  when: "2021"
+  type: project
+  pt: "Paulo Canas Rodrigues passou a integrar o Millennium Institute for Intelligent Healthcare Engineering (iHealth), financiado pela ANID, Chile (2021–2031)."
+  en: "Paulo Canas Rodrigues joined the Millennium Institute for Intelligent Healthcare Engineering (iHealth), funded by ANID, Chile (2021–2031)."
+
+- date: "2020-12-30"
+  type: pub
+  pt: "Artigo aceito para publicação em *Journal of Statistical Computation and Simulation*: [“Identification for partially linear regression model with autoregressive errors”](https://doi.org/10.1080/00949655.2020.1857763)."
+  en: "Paper accepted for publication in *Journal of Statistical Computation and Simulation*: [“Identification for partially linear regression model with autoregressive errors”](https://doi.org/10.1080/00949655.2020.1857763)."
+
+- date: "2020-12-15"
+  type: team
+  pt: "Kim Leone Silva entrou no SaLLy com bolsa PIBIC, para trabalhar com redes neurais e previsão."
+  en: "Kim Leone Silva joined SaLLy with a PIBIC scholarship, working on neural networks and forecasting."
+
+- date: "2020-12-07"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária na Semana da Estatística, Universidade Federal de Juiz de Fora, Brasil: “Statistics and Data Science: Challenges in the Era of Internet of Things and Artificial Intelligence”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at the Semana da Estatística, Federal University of Juiz de Fora, Brazil: “Statistics and Data Science: Challenges in the Era of Internet of Things and Artificial Intelligence”."
+
+- date: "2020-11-11"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária no Simposio de Ingeniería Económica y Financiera, Escuela Superior de Apan (UAEH), México: “Robust singular spectrum analysis: An application to mutual investment funds”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at the Simposio de Ingeniería Económica y Financiera, Escuela Superior de Apan (UAEH), Mexico: “Robust singular spectrum analysis: An application to mutual investment funds”."
+
+- date: "2020-11-02"
+  type: pub
+  pt: "Artigo aceito para publicação em *Bioinformatics*: [“Detection of crossover points in detrended fluctuation analysis: An application to EEG signals of patients with epilepsy”](https://doi.org/10.1093/bioinformatics/btaa955)."
+  en: "Paper accepted for publication in *Bioinformatics*: [“Detection of crossover points in detrended fluctuation analysis: An application to EEG signals of patients with epilepsy”](https://doi.org/10.1093/bioinformatics/btaa955)."
+
+- date: "2020-10-27"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra no 40th International Symposium on Forecasting: “Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”."
+  en: "Paulo Canas Rodrigues gave a talk at the 40th International Symposium on Forecasting (online): “Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”."
+
+- date: "2020-10-25"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu a palestra plenária de encerramento no VII Encontro Baiano de Estatística, UFBA: “Estatística e Ciência de Dados: transformando dados em informação”."
+  en: "Paulo Canas Rodrigues gave the closing plenary lecture at the VII Encontro Baiano de Estatística, UFBA: “Estatística e Ciência de Dados: transformando dados em informação”."
+
+- date: "2020-10-10"
+  type: talk
+  pt: "João Vítor Rocha da Silva apresentou um pôster no UConn Sports Analytics Symposium sobre as três eras das temporadas regulares da NBA."
+  en: "João Vítor Rocha da Silva presented a poster at the UConn Sports Analytics Symposium on the three eras of NBA regular seasons."
+
+- date: "2020-10-09"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu palestra plenária na 4th International Conference on Mathematical Modelling, Oaxaca, México (online): “Statistics and Data Science: Transforming data into information”."
+  en: "Paulo Canas Rodrigues gave a plenary lecture at the 4th International Conference on Mathematical Modelling, Oaxaca, Mexico (online): “Statistics and Data Science: Transforming data into information”."
+
+- date: "2020-10-09"
+  type: role
+  pt: "Paulo Canas Rodrigues foi eleito para um segundo mandato no colegiado do mestrado em Matemática da UFBA."
+  en: "Paulo Canas Rodrigues was elected to a second term on the scientific board of the MSc in Mathematics at UFBA."
+
+- date: "2020-10-07"
+  type: talk
+  pt: "Paulo Canas Rodrigues deu seminário na Universidade Federal do Rio de Janeiro, Brasil: “Statistical challenges in genotype by environment interactions and QTL by environment interactions”."
+  en: "Paulo Canas Rodrigues gave a seminar at the Federal University of Rio de Janeiro, Brazil: “Statistical challenges in genotype by environment interactions and QTL by environment interactions”."
+
+- date: "2020-09-25"
+  type: role
+  pt: "Paulo Canas Rodrigues foi eleito para o Conselho Diretor da Associação Brasileira de Estatística (ABE) para 2020–2024."
+  en: "Paulo Canas Rodrigues was elected to the Council of the Brazilian Statistical Association (ABE) for 2020–2024."
+
+- date: "2020-09-24"
+  type: team
+  pt: "Everton Costa foi nomeado para o Comitê Executivo da JP-RBras."
+  en: "Everton Costa was appointed to the JP-RBras Executive Committee."
+
+- date: "2020-09-19"
+  type: role
+  pt: "Paulo Canas Rodrigues foi reeleito presidente da RBras, a Região Brasileira da International Biometric Society."
+  en: "Paulo Canas Rodrigues was re-elected President of RBras, the Brazilian Region of the International Biometric Society."
+
+- date: "2020-09-17"
+  type: team
+  pt: "Camila Braz entrou no SaLLy com bolsa PIBIC, para trabalhar com séries temporais e redes neurais."
+  en: "Camila Braz joined SaLLy with a PIBIC scholarship, working on time series and neural networks."
+
+- date: "2020-09-11"
+  type: team
+  pt: "Everton Costa entrou no SaLLy como estudante de mestrado, para trabalhar com estatística multivariada em genética quantitativa."
+  en: "Everton Costa joined SaLLy as an MSc student, working on multivariate statistics for quantitative genetics."
+
+- date: "2020-09-03"
+  type: team
+  pt: "Victor Barreto apresentou a primeira parte do trabalho de conclusão de curso sobre pontos de cruzamento em sinais de EEG."
+  en: "Victor Barreto presented the first part of a final undergraduate project on crossover points in EEG signals."
+
+- date: "2020-08-01"
+  type: team
+  pt: "Marla Souza entrou no SaLLy com bolsa PIBITI, para trabalhar com grandes bases de dados e ciência de dados."
+  en: "Marla Souza joined SaLLy with a PIBITI scholarship, working on large databases and data science."
+
+- date: "2020-07-29"
+  type: pub
+  pt: "Novo artigo em *MethodsX*: [“Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”](https://doi.org/10.1016/j.mex.2020.101015)."
+  en: "New paper in *MethodsX*: [“Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”](https://doi.org/10.1016/j.mex.2020.101015)."
+
+- date: "2020-07-28"
+  type: role
+  pt: "Paulo Canas Rodrigues foi nomeado representante da ISBIS no grupo de trabalho do ISI em ciência de dados."
+  en: "Paulo Canas Rodrigues was appointed ISBIS representative in the ISI Working Group on Data Science."
+
+- date: "2020-07-23"
+  type: pub
+  pt: "Novo artigo em *Fluctuation and Noise Letters*: [“Non-negative time series reconstruction via singular spectrum analysis: A case study of precipitation dynamics in Nigeria”](https://doi.org/10.1142/S0219477520500455)."
+  en: "New paper in *Fluctuation and Noise Letters*: [“Non-negative time series reconstruction via singular spectrum analysis: A case study of precipitation dynamics in Nigeria”](https://doi.org/10.1142/S0219477520500455)."
+
+- date: "2020-07-22"
+  type: pub
+  pt: "Novo artigo em *Computers and Electronics in Agriculture*: [“New multiple imputation methods for genotype-by-environment data that combine singular value decomposition and Jackknife resampling or weighting schemes”](https://doi.org/10.1016/j.compag.2020.105617)."
+  en: "New paper in *Computers and Electronics in Agriculture*: [“New multiple imputation methods for genotype-by-environment data that combine singular value decomposition and Jackknife resampling or weighting schemes”](https://doi.org/10.1016/j.compag.2020.105617)."
+
+- date: "2020-06-30"
+  type: pub
+  pt: "Novo artigo em *Bulletin of Electrical Engineering and Informatics*: [“SSA-based hybrid forecasting models and applications”](https://doi.org/10.11591/eei.v9i5.1950)."
+  en: "New paper in *Bulletin of Electrical Engineering and Informatics*: [“SSA-based hybrid forecasting models and applications”](https://doi.org/10.11591/eei.v9i5.1950)."
+
+- date: "2020-06-30"
+  type: team
+  pt: "Tatiana Assis defendeu a tese de doutorado na ESALQ, Universidade de São Paulo, sobre generalizações dos modelos AMMI e GGE para interação genótipo-ambiente e QTL-ambiente, sob orientação de C. T. S. Dias e Paulo Canas Rodrigues."
+  en: "Tatiana Assis defended a PhD thesis at ESALQ, University of São Paulo, on generalizations of the AMMI and GGE models for genotype-by-environment and QTL-by-environment interaction, supervised by C. T. S. Dias and Paulo Canas Rodrigues."
+
+- date: "2020-06-23"
+  type: role
+  pt: "Paulo Canas Rodrigues passou a integrar o conselho editorial da revista *Stats*."
+  en: "Paulo Canas Rodrigues joined the Editorial Board of *Stats*."
+
+- date: "2020-06-01"
+  type: pub
+  pt: "Novo artigo em *Stats*: [“Modelling the behaviour of currency exchange rates with singular spectrum analysis and artificial neural networks”](https://doi.org/10.3390/stats3020012)."
+  en: "New paper in *Stats*: [“Modelling the behaviour of currency exchange rates with singular spectrum analysis and artificial neural networks”](https://doi.org/10.3390/stats3020012)."
+
+- date: "2020-04-30"
+  type: pub
+  pt: "Novo artigo em *Agronomy*: [“Adaptation of winter wheat cultivars to different environments: A case study in Poland”](https://doi.org/10.3390/agronomy10050632)."
+  en: "New paper in *Agronomy*: [“Adaptation of winter wheat cultivars to different environments: A case study in Poland”](https://doi.org/10.3390/agronomy10050632)."
+
+- date: "2020-03-13"
+  type: pub
+  pt: "Novo artigo em *Computational and Mathematical Methods*: [“Prediction intervals for the vector singular spectrum analysis forecasting algorithm in a median based singular spectrum analysis”](https://doi.org/10.1002/CMM4.1080)."
+  en: "New paper in *Computational and Mathematical Methods*: [“Prediction intervals for the vector singular spectrum analysis forecasting algorithm in a median based singular spectrum analysis”](https://doi.org/10.1002/CMM4.1080)."
+
+- date: "2020-03-01"
+  type: team
+  pt: "Olawale Awe entrou no SaLLy por 12 meses como pesquisador de pós-doutorado, com bolsa da CAPES."
+  en: "Olawale Awe joined SaLLy for 12 months as a postdoctoral researcher, with a CAPES grant."
+
+- date: "2020-02-17"
+  type: pub
+  pt: "Novo artigo em *Communications in Statistics: Simulation and Computation*: [“A new approach for the vector forecast algorithm in singular spectrum analysis”](https://doi.org/10.1080/03610918.2019.1664578)."
+  en: "New paper in *Communications in Statistics: Simulation and Computation*: [“A new approach for the vector forecast algorithm in singular spectrum analysis”](https://doi.org/10.1080/03610918.2019.1664578)."
+
+- date: "2020-01-16"
+  type: project
+  pt: "Paulo Canas Rodrigues recebeu a bolsa de Produtividade em Pesquisa do CNPq (PQ-2)."
+  en: "Paulo Canas Rodrigues was awarded a CNPq Research Productivity Fellowship (PQ-2)."
+
+- date: "2020-01-09"
+  type: pub
+  pt: "Novo artigo em *Entropy*: [“The Decomposition and Forecasting of Mutual Investment Funds Using Singular Spectrum Analysis”](https://doi.org/10.3390/e22010083). Co-authored with two BSc students."
+  en: "New paper in *Entropy*: [“The Decomposition and Forecasting of Mutual Investment Funds Using Singular Spectrum Analysis”](https://doi.org/10.3390/e22010083). Co-authored with two BSc students."
+
+- date: "2020-01-01"
+  type: pub
+  pt: "Novo artigo em *Energy*: [“Indonesian electricity load forecasting using singular spectrum analysis, fuzzy systems and neural networks”](https://doi.org/10.1016/j.energy.2019.116408)."
+  en: "New paper in *Energy*: [“Indonesian electricity load forecasting using singular spectrum analysis, fuzzy systems and neural networks”](https://doi.org/10.1016/j.energy.2019.116408)."
+

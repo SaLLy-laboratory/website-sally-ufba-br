@@ -1,0 +1,10 @@
+---
+title: "Paulo Canas Rodrigues faz palestra principal na ICSMSA 2026, nas Filipinas"
+date: 2026-05-08
+description: "Estatística e inteligência artificial na 4ª International Conference on Statistical Modelling and Software Applications."
+categories: [Eventos]
+---
+
+O diretor do SaLLy, Paulo Canas Rodrigues, foi palestrante principal (keynote) da 4ª International Conference on Statistical Modelling and Software Applications (ICSMSA), organizada pela PARSSU-Mindanao com a Caraga State University, em Butuan City, Filipinas, nos dias 7 e 8 de maio de 2026.
+
+A palestra tratou das relações entre estatística e inteligência artificial, tema central da nova área de [IA generativa](../../../research/generative-ai.qmd) do SaLLy.

@@ -1,0 +1,10 @@
+---
+title: "Visit to Universitas Sebelas Maret, Indonesia"
+date: 2026-10-29
+description: "Paulo Canas Rodrigues took part in academic and research activities at UNS, a SaLLy partner."
+categories: [Partnerships]
+---
+
+On 29 October 2026, SaLLy’s director, Paulo Canas Rodrigues, visited Universitas Sebelas Maret (UNS) in Surakarta, Indonesia, where he took part in academic and research activities in statistics, statistical learning and time series. The visit strengthened the collaboration between SaLLy/UFBA and UNS in joint research and student training. On the same trip he also visited Universitas Muhammadiyah Semarang (UNIMUS).
+
+UNS is one of SaLLy's [partner institutions](../../../about.qmd).

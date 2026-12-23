@@ -1,0 +1,107 @@
+---
+title: "Pessoas"
+description: "Equipe do Statistical Learning Laboratory (SaLLy): coordenação, pesquisadores, estudantes, colaboradores e ex-membros."
+listing:
+  - id: director
+    contents: data/people.yml
+    template: _templates/director.ejs
+    include:
+      group: director
+    template-params:
+      lang: pt
+      root: ""
+  - id: leader
+    contents: data/people.yml
+    template: _templates/people.ejs
+    include:
+      group: leader
+    template-params:
+      lang: pt
+      root: ""
+  - id: phd
+    contents: data/people.yml
+    template: _templates/people.ejs
+    include:
+      group: phd
+    template-params:
+      lang: pt
+      root: ""
+  - id: msc
+    contents: data/people.yml
+    template: _templates/people.ejs
+    include:
+      group: msc
+    template-params:
+      lang: pt
+      root: ""
+  - id: undergrad
+    contents: data/people.yml
+    template: _templates/people.ejs
+    include:
+      group: undergrad
+    template-params:
+      lang: pt
+      root: ""
+  - id: collaborator
+    contents: data/people.yml
+    template: _templates/people.ejs
+    include:
+      group: collaborator
+    template-params:
+      lang: pt
+      root: ""
+  - id: alumni
+    contents: data/people.yml
+    template: _templates/alumni.ejs
+    include:
+      group: alumni
+    template-params:
+      lang: pt
+---
+
+O SaLLy reúne professores, pesquisadores, estudantes e colaboradores de várias instituições do Brasil e do exterior. Cada pessoa aparece com uma breve biografia; os coordenadores de pesquisa aparecem também com as áreas que coordenam.
+
+## Coordenação
+
+::: {#director}
+:::
+
+## Coordenadores de pesquisa
+
+Cada coordenador lidera uma [área de pesquisa](research/index.qmd), indicada abaixo do nome, e orienta os estudantes que trabalham nela.
+
+::: {#leader}
+:::
+
+## Pós-doutorado
+
+No momento não há pós-doutorandos no SaLLy, mas a chamada para pós-doutorado está aberta. Veja [Junte-se a nós](join.qmd).
+
+## Doutorado
+
+::: {#phd}
+:::
+
+## Mestrado
+
+::: {#msc}
+:::
+
+## Graduação
+
+::: {#undergrad}
+:::
+
+## Colaboradores e membros associados
+
+Pesquisadores de outras instituições que trabalham conosco, e ex-estudantes que continuam colaborando com o grupo.
+
+::: {#collaborator}
+:::
+
+## Ex-membros
+
+::: {#alumni}
+:::
+
+*Você faz parte do SaLLy e seus dados estão desatualizados? Envie as correções para [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).*

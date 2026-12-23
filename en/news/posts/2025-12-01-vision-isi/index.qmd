@@ -1,0 +1,10 @@
+---
+title: "SaLLy article opens the first issue of ISI's vISIon magazine"
+date: 2025-12-01
+description: "Jonatha Pimentel, Rodrigo Bulhões and Paulo Canas Rodrigues write about what statistics reveals about Brazilian wildfires."
+categories: [Research, Publications]
+---
+
+SaLLy members Jonatha Pimentel, Rodrigo Bulhões and Paulo Canas Rodrigues wrote the first article of the first issue of *vISIon*, the new magazine of the International Statistical Institute (ISI).
+
+The article, *Beyond the Smoke: What Statistics Reveal About Brazilian Wildfires*, presents to a wide audience the group's results on fire spots in Brazil, obtained with Bayesian spatio-temporal models and hierarchical time series forecasting. See the [spatio-temporal modelling](../../../research/spatio-temporal.qmd) area.

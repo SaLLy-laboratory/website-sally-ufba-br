@@ -1,0 +1,35 @@
+<script>
+// Language switch: send the reader to the same page in the other language.
+// Troca de língua: leva o leitor para a mesma página na outra língua.
+// Portuguese pages live at the site root, English pages under /en/ with the same file names.
+document.addEventListener("DOMContentLoaded", function () {
+  var meta = document.querySelector('meta[name="quarto:offset"]');
+  var root = new URL(meta ? meta.content : "./", window.location.href);
+  var rel = decodeURI(window.location.pathname).slice(decodeURI(root.pathname).length);
+  if (rel === "" || rel.endsWith("/")) rel += "index.html";
+  var isEn = rel.indexOf("en/") === 0;
+  var target = new URL(isEn ? rel.slice(3) : "en/" + rel, root).href;
+  // on English pages the logo should lead to the English home page
+  if (isEn) document.querySelectorAll("a.navbar-brand").forEach(function (a) { a.href = new URL("en/index.html", root).href; });
+  document.querySelectorAll("a.nav-link").forEach(function (a) {
+    var t = a.textContent.trim();
+    if ((isEn && t === "Português") || (!isEn && t === "English")) {
+      a.href = target;
+      a.setAttribute("hreflang", isEn ? "pt" : "en");
+    }
+  });
+});
+</script>
+<script>
+// Links to other sites and PDF files open in a new tab.
+// Links para outros sites e arquivos PDF abrem em uma nova aba.
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("a[href]").forEach(function (a) {
+    var external = a.host && a.host !== location.host && /^https?:/.test(a.href);
+    if (external || /\.pdf$/i.test(a.pathname)) {
+      a.target = "_blank";
+      a.rel = "noopener";
+    }
+  });
+});
+</script>

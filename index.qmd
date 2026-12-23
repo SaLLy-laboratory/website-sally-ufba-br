@@ -1,0 +1,137 @@
+---
+pagetitle: "Statistical Learning Laboratory, UFBA"
+description: "Grupo de pesquisa da UFBA em estatística, ciência de dados e inteligência artificial: pesquisa, formação e consultoria."
+image: assets/img/brand/logo-sally-social.png
+listing:
+  - id: chart
+    contents: data/publications.yml
+    template: _templates/pubchart.ejs
+    template-params:
+      lang: pt
+  - id: facts
+    contents: data/people.yml
+    template: _templates/facts.ejs
+    template-params:
+      lang: pt
+  - id: latest
+    contents: data/news.yml
+    template: _templates/news-list.ejs
+    sort: "date desc"
+    date-format: "YYYY-MM-DD"
+    template-params:
+      lang: pt
+      root: ""
+      max: 6
+---
+
+::: {.hero}
+::: {}
+```{=html}
+<h1 class="hero-h1">Transformando dados em conhecimento</h1>
+```
+
+[O Statistical Learning Laboratory (SaLLy) é um grupo de pesquisa da Universidade Federal da Bahia, coordenado pelo Prof. Paulo Canas Rodrigues. Desenvolvemos métodos de estatística, ciência de dados e inteligência artificial, formamos estudantes e ajudamos instituições a usar melhor os seus dados.]{.lead}
+
+::: {.actions}
+[Conheça nossa pesquisa](research/index.qmd){.btn-sally}
+[Junte-se a nós](join.qmd){.btn-sally-outline}
+:::
+:::
+
+::: {#chart}
+:::
+:::
+
+::: {.band}
+## Uma rede internacional com base em Salvador {style="margin-top:0"}
+
+Estudantes, professores e pesquisadores do Brasil e de outros países trabalham juntos no SaLLy.
+
+::: {#facts}
+:::
+
+[Conheça a equipe](people.qmd)
+:::
+
+## Áreas de pesquisa
+
+::: {.theme-rows .theme-grid}
+::: {.theme-row .t-forecasting}
+### [Previsão de séries temporais](research/forecasting.qmd)
+Prevemos dados observados ao longo do tempo, como energia, poluição do ar, economia e queimadas, com modelos clássicos, híbridos e de deep learning e atenção à incerteza.
+:::
+
+::: {.theme-row .t-ml}
+### [Aprendizado de máquina](research/machine-learning.qmd)
+Métodos de aprendizado de máquina com base estatística sólida para classificação, predição, agrupamento e apoio à decisão, sobretudo em saúde.
+:::
+
+::: {.theme-row .t-deeplearning}
+### [Deep learning e inteligência artificial](research/deep-learning.qmd)
+Redes neurais profundas para imagens, sinais, textos e séries temporais, com destaque para a interpretação de dados sísmicos.
+:::
+
+::: {.theme-row .t-genai}
+### [IA generativa](research/generative-ai.qmd)
+Modelos de linguagem de grande porte (LLMs) e outros modelos generativos vistos pela estatística: como funcionam, quando são confiáveis e como medir a sua incerteza.
+:::
+
+::: {.theme-row .t-bigdata}
+### [Big data](research/big-data.qmd)
+Métodos e aplicações para grandes volumes de dados, com destaque para textos de redes sociais e para a democracia digital.
+:::
+
+::: {.theme-row .t-spatiotemporal}
+### [Modelagem espaço-temporal](research/spatio-temporal.qmd)
+Modelos, principalmente bayesianos, para dados que mudam no espaço e no tempo, como queimadas, doenças respiratórias e poluição do ar.
+:::
+
+::: {.theme-row .t-genetics}
+### [Estatística genética](research/genetics.qmd)
+Interação genótipo × ambiente, herdabilidade, QTLs e estudos de associação, com aplicações em melhoramento de plantas.
+:::
+
+::: {.theme-row .t-sports}
+### [Análise esportiva](research/sports-analytics.qmd)
+Estatística e aprendizado de máquina aplicados a dados de jogadores, equipes e competições, com estudos sobre a NBA.
+:::
+
+:::
+
+::: {.band}
+## Consultoria para empresas e órgãos públicos {style="margin-top:0"}
+
+Previsão, modelagem estatística, aprendizado de máquina e cursos para equipes, feitos por pesquisadores da UFBA e de universidades parceiras.
+
+[Saiba como trabalhamos](consultancy.qmd){.btn-sally}
+:::
+
+## Notícias recentes
+
+::: {#latest}
+:::
+
+[Todas as notícias](news/index.qmd). Acompanhe também o SaLLy no [LinkedIn](https://www.linkedin.com/company/sally-ufba/) e no [Instagram](https://www.instagram.com/sally.laboratory/).
+
+## SaLLy Day
+
+Todo ano o SaLLy organiza o SaLLy Day, um dia de palestras, mesa-redonda, minicursos e pôsteres, aberto a estudantes, pesquisadores e profissionais. A terceira edição, em 20 de setembro de 2025, tratou de IA generativa.
+
+[Veja todos os eventos](events/index.qmd)
+
+::: {.notice}
+**Quer trabalhar com a gente?** Recebemos estudantes de graduação, mestrado e doutorado, pós-doutorandos e pesquisadores visitantes. Também fazemos parcerias com empresas e órgãos públicos. [Saiba como participar](join.qmd).
+:::
+
+## Instituições parceiras
+
+Universidades com acordo de cooperação com o SaLLy e empresa parceira.
+
+::: {.logos}
+![](assets/img/brand/logo-uns.png){alt="Universitas Sebelas Maret (UNS), Indonésia"}
+![](assets/img/brand/logo-uii.png){alt="Universitas Islam Indonesia (UII), Indonésia"}
+![](assets/img/brand/logo-msu-iit.png){alt="Mindanao State University – Iligan Institute of Technology (MSU-IIT), Filipinas"}
+![](assets/img/brand/logo-carsu.png){alt="Caraga State University (CarSU), Filipinas"}
+![](assets/img/brand/logo-snsu.png){alt="Surigao del Norte State University (SNSU), Filipinas"}
+![](assets/img/brand/ppv-consultoria.png){alt="PPV Consultoria"}
+:::

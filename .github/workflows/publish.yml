@@ -1,0 +1,46 @@
+# Builds the bilingual site and publishes it with GitHub Pages on every push to main (pull requests are only built).
+# Gera o site bilíngue e publica no GitHub Pages a cada push na branch main.
+# In the repository: Settings > Pages > Source: "GitHub Actions".
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  pull_request:        # pull requests are built (to catch errors) but not published
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.9   # the version used to build and test this site
+      - name: Render Portuguese site (root)
+        run: quarto render --profile pt
+      - name: Render English site (/en/)
+        run: quarto render --profile en --no-clean
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

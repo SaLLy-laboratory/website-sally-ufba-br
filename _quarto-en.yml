@@ -1,0 +1,79 @@
+# English version (published under /en/)
+project:
+  render:
+    - "en/*.qmd"
+    - "en/research/*.qmd"
+    - "en/news/*.qmd"
+    - "en/news/posts/**/*.qmd"
+    - "en/events/*.qmd"
+lang: en-GB
+website:
+  description: "Statistical Learning Laboratory (SaLLy), Federal University of Bahia: research, training and consultancy in statistics, data science and artificial intelligence."
+  navbar:
+    logo: assets/img/brand/logo-sally-short-dark.svg
+    logo-alt: "SaLLy, home page"
+    title: false
+    collapse-below: xl
+    left:
+      - text: People
+        href: en/people.qmd
+      - text: Research
+        href: en/research/index.qmd
+      - text: Publications
+        href: en/publications.qmd
+      - text: Awards
+        href: en/awards.qmd
+      - text: News
+        href: en/news/index.qmd
+      - text: Events
+        href: en/events/index.qmd
+      - text: Training
+        href: en/training.qmd
+      - text: Consultancy
+        href: en/consultancy.qmd
+      - text: Join us
+        href: en/join.qmd
+      - text: About and contact
+        href: en/about.qmd
+    tools:
+      - icon: envelope
+        href: mailto:sally.laboratory@gmail.com
+        text: "Email SaLLy"
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=lF9yHwcAAAAJ
+        text: "SaLLy’s Google Scholar"
+        target: _blank
+      - icon: linkedin
+        href: https://www.linkedin.com/company/sally-ufba/
+        text: "SaLLy on LinkedIn"
+        target: _blank
+      - icon: instagram
+        href: https://www.instagram.com/sally.laboratory/
+        text: "SaLLy on Instagram"
+        target: _blank
+      - icon: github
+        href: https://github.com/SaLLy-laboratory
+        text: "SaLLy on GitHub"
+        target: _blank
+    right:
+      - text: Português
+        href: index.html
+        aria-label: "Ler esta página em português"
+  page-footer:
+    left: "© 2020–2026 SaLLy, Federal University of Bahia. Made with [Quarto](https://quarto.org)."
+    center:
+      - icon: linkedin
+        href: https://www.linkedin.com/company/sally-ufba/
+        aria-label: LinkedIn
+      - icon: instagram
+        href: https://www.instagram.com/sally.laboratory/
+        aria-label: Instagram
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=lF9yHwcAAAAJ
+        aria-label: Google Scholar
+      - icon: github
+        href: https://github.com/SaLLy-laboratory
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:sally.laboratory@gmail.com
+        aria-label: Email

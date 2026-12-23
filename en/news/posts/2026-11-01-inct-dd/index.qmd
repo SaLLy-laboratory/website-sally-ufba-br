@@ -1,0 +1,10 @@
+---
+title: "SaLLy is an associated laboratory of the National Institute in Digital Democracy"
+date: 2026-11-01
+description: "SaLLy joins the network of the National Institute of Science and Technology in Digital Democracy (INCT.DD)."
+categories: [Partnerships, Research]
+---
+
+SaLLy is one of the associated laboratories of the National Institute of Science and Technology in Digital Democracy (INCT.DD), coordinated by Professor Wilson Gomes at UFBA. The INCTs are long-term research networks that bring together researchers and institutions in areas that are strategic for Brazil.
+
+In its 2025–2030 phase, INCT.DD brings together more than 80 Brazilian and more than 30 international researchers. SaLLy members Paulo Canas Rodrigues and Crysttian Paixão take part as researchers, with expertise in statistics, data science, statistical learning and artificial intelligence. See the [big data](../../../research/big-data.qmd) area.

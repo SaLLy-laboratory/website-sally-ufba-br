@@ -1,0 +1,13 @@
+---
+title: "3rd SaLLy Day: the generative AI revolution"
+date: 2025-09-20
+description: "The third SaLLy Day brought a keynote talk, a panel discussion, short courses and a poster session to IME/UFBA."
+categories: [Events]
+image: ../../../../assets/img/events/sallyday31.jpg
+---
+
+The 3rd SaLLy Day took place on 20 September 2025 at the Institute of Mathematics and Statistics of UFBA. The theme was *The generative AI revolution*.
+
+Paulo Canas Rodrigues gave the opening talk, *From Statistics to Generative AI: building bridges between inference and algorithms*. The panel discussed whether generative AI will reinvent or replace professions. In the afternoon there were two short courses: LLM APIs for research, and data mining with Orange.
+
+[Full programme, materials and photos](../../../events/sally-day-2025.qmd)

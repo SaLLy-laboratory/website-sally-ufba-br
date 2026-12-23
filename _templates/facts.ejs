@@ -1,0 +1,19 @@
+```{=html}
+<%
+const P = (typeof templateParams !== 'undefined' && templateParams) ? templateParams : {};
+const lang = P.lang || 'pt';
+const current = items.filter(i => i.group !== 'alumni');
+const countries = new Set(current.map(i => i.country).filter(Boolean));
+const insts = new Set(current.map(i => i.institution).filter(Boolean));
+const students = current.filter(i => ['phd','msc','undergrad'].includes(i.group)).length;
+const L = lang === 'en'
+  ? ['members', 'students', 'institutions', 'countries']
+  : ['membros', 'estudantes', 'instituições', 'países'];
+%>
+<div class="facts">
+  <div><strong><%= current.length %></strong><%= L[0] %></div>
+  <div><strong><%= students %></strong><%= L[1] %></div>
+  <div><strong><%= insts.size %></strong><%= L[2] %></div>
+  <div><strong><%= countries.size %></strong><%= L[3] %></div>
+</div>
+```

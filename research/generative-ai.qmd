@@ -1,0 +1,60 @@
+---
+title: "IA generativa"
+description: "Modelos de linguagem de grande porte (LLMs) e outros modelos generativos, vistos pela estatística."
+listing:
+  - id: team
+    contents: ../data/people.yml
+    template: ../_templates/people.ejs
+    template-params:
+      lang: pt
+      root: "../"
+      theme: genai
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../data/publications.yml
+    template: ../_templates/publications.ejs
+    template-params:
+      lang: pt
+      theme: genai
+      max: 8
+---
+
+::: {.theme-row .t-genai}
+Estudamos os modelos de linguagem de grande porte (LLMs) e outros modelos generativos do ponto de vista da estatística: como funcionam, quando são confiáveis e como medir a incerteza das suas respostas. Também usamos esses modelos como ferramentas na pesquisa e no ensino.
+:::
+
+## O que estudamos
+
+- Fundamentos estatísticos dos LLMs e da arquitetura Transformer.
+- Incerteza, avaliação e confiança em sistemas de IA generativa.
+- Uso de LLMs na análise de dados, com aplicações em bioestatística.
+- Modelos fundacionais para séries temporais.
+
+## Onde aplicamos
+
+Bioestatística e saúde, análise de dados em pesquisa, ensino de estatística e ciência de dados.
+
+## Atividades
+
+- Minicurso de 7 horas *Large Language Models: Statistical Foundations, Transformer Architectures, and Applications in Biostatistics* na IBC 2026, em Seul, com 43 participantes.
+- O [3rd SaLLy Day](../events/sally-day-2025.qmd), em 2025, foi dedicado à IA generativa.
+- Palestra *Why AI Still Needs Statistics* na IntelligenceX 2026, na National University of Singapore.
+
+## Equipe
+
+Coordenação: Paulo Canas Rodrigues.
+
+::: {#team}
+:::
+
+## Publicações recentes
+
+::: {#pubs}
+:::
+
+[Ver todas as publicações](../publications.qmd)
+
+Quer colaborar nesta área? Escreva para [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[Todas as áreas de pesquisa](index.qmd)

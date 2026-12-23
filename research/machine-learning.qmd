@@ -1,0 +1,57 @@
+---
+title: "Aprendizado de máquina"
+description: "Aprendizado supervisionado e não supervisionado, IA explicável e apoio à decisão."
+listing:
+  - id: team
+    contents: ../data/people.yml
+    template: ../_templates/people.ejs
+    template-params:
+      lang: pt
+      root: "../"
+      theme: ml
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../data/publications.yml
+    template: ../_templates/publications.ejs
+    template-params:
+      lang: pt
+      theme: ml
+      max: 8
+---
+
+::: {.theme-row .t-ml}
+Usamos e desenvolvemos métodos de aprendizado de máquina com base estatística sólida, para classificação, predição, agrupamento e apoio à decisão.
+:::
+
+## O que estudamos
+
+- Aprendizado supervisionado e não supervisionado: árvores, máquinas de vetores de suporte, métodos de ensemble, agrupamento e redução de dimensão.
+- IA explicável e modelos para apoio à decisão em saúde.
+- Dados desbalanceados e avaliação de classificadores.
+- Otimização de hiperparâmetros e escolha de modelos.
+- Dados de alta dimensão: seleção de variáveis e métodos robustos.
+
+Deep learning, IA generativa e big data têm páginas próprias: [deep learning e IA](deep-learning.qmd), [IA generativa](generative-ai.qmd) e [big data](big-data.qmd).
+
+## Onde aplicamos
+
+Saúde (doença renal crônica, câncer de mama, diabetes, malária), comércio eletrônico, educação.
+
+## Equipe
+
+Coordenação: Jonatha Pimentel e Olawale Awe.
+
+::: {#team}
+:::
+
+## Publicações recentes
+
+::: {#pubs}
+:::
+
+[Ver todas as publicações](../publications.qmd)
+
+Quer colaborar nesta área? Escreva para [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[Todas as áreas de pesquisa](index.qmd)

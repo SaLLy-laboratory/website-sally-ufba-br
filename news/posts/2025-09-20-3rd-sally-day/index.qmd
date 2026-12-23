@@ -1,0 +1,13 @@
+---
+title: "3rd SaLLy Day: a revolução da IA generativa"
+date: 2025-09-20
+description: "A terceira edição do SaLLy Day reuniu palestra, mesa-redonda, minicursos e sessão de pôsteres no IME/UFBA."
+categories: [Eventos]
+image: ../../../assets/img/events/sallyday31.jpg
+---
+
+O 3rd SaLLy Day aconteceu em 20 de setembro de 2025, no Instituto de Matemática e Estatística da UFBA, com o tema *A revolução da IA generativa*.
+
+A palestra de abertura, *Da Estatística à IA Generativa: construindo pontes entre inferência e algoritmos*, foi apresentada por Paulo Canas Rodrigues. A mesa-redonda discutiu se a IA generativa vai reinventar ou substituir profissões, e à tarde houve dois minicursos: APIs de LLMs para pesquisa e mineração de dados com Orange.
+
+[Programa completo, materiais e fotos](../../../events/sally-day-2025.qmd)

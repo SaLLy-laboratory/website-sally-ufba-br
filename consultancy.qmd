@@ -1,0 +1,53 @@
+---
+title: "Consultoria"
+description: "Consultoria em estatística, ciência de dados e IA para empresas, órgãos públicos e pesquisadores, com a equipe do SaLLy (UFBA)."
+---
+
+Ajudamos empresas, órgãos públicos e pesquisadores a tomar decisões com base em dados. A equipe do SaLLy reúne estatísticos e cientistas de dados da Universidade Federal da Bahia e de universidades parceiras no Brasil e no exterior. Trabalhamos em português ou em inglês.
+
+[Peça uma conversa inicial](mailto:sally.laboratory@gmail.com?subject=Consultoria%20SaLLy){.btn-sally}
+
+## O que fazemos
+
+**Previsão e planejamento.** Previsão de demanda, vendas, preços, carga de energia e outras séries no tempo, com a incerteza de cada previsão, para planejar compras, estoques e orçamento.
+
+**Análise estatística e modelagem.** Modelos de regressão, modelos multivariados e espaço-temporais para responder a perguntas concretas da sua organização.
+
+**Aprendizado de máquina e IA.** Modelos de classificação e predição, análise de textos e uso de modelos de linguagem (LLMs), com atenção à qualidade e à explicação dos resultados.
+
+**Planejamento de estudos.** Desenho de experimentos e pesquisas, planos de amostragem, questionários e cálculo do tamanho da amostra.
+
+**Painéis e relatórios.** Visualização de dados e painéis para acompanhar indicadores.
+
+**Cursos para equipes.** Treinamentos sob medida em R, Python, previsão, aprendizado de máquina e IA generativa, como os minicursos que oferecemos no SaLLy Day e em congressos.
+
+**Apoio a teses e projetos.** Orientação na análise de dados de dissertações, teses e projetos de pesquisa.
+
+## Áreas com experiência do grupo
+
+Os membros do SaLLy já publicaram trabalhos aplicados em energia, agricultura e alimentos, meio ambiente e clima, saúde, economia e finanças, e esporte. Veja as [áreas de pesquisa](research/index.qmd) e as [publicações](publications.qmd).
+
+## Formas de trabalho
+
+- **Consulta pontual:** uma ou duas reuniões para orientar uma análise.
+- **Projeto:** escopo, prazo e entregas definidos desde o início.
+- **Parceria de longo prazo:** pesquisa e desenvolvimento junto com estudantes e pesquisadores do SaLLy.
+
+## O que você recebe
+
+- Um relatório em linguagem clara, com os resultados e as recomendações.
+- O código da análise em R ou Python, para repetir o trabalho quando houver dados novos.
+- Uma reunião para apresentar e discutir os resultados.
+- Sigilo sobre os seus dados. Se precisar, assinamos um acordo de confidencialidade.
+
+## Como funciona
+
+1. Você nos escreve descrevendo o problema, os dados disponíveis e o prazo.
+2. Marcamos uma reunião para entender as necessidades.
+3. Enviamos uma proposta com o escopo, o cronograma e, quando for o caso, o custo.
+4. Fazemos a análise e mantemos contato durante o trabalho.
+5. Entregamos o relatório e o código e apresentamos os resultados.
+
+::: {.notice}
+**Tem dados e não sabe como transformá-los em informação?** Escreva para [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com?subject=Consultoria%20SaLLy) com uma descrição curta do problema, os dados que você tem (tipo, tamanho e formato) e o prazo.
+:::

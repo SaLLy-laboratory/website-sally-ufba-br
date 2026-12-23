@@ -1,0 +1,10 @@
+---
+title: "SaLLy trains Salvador's Comptroller office in sampling for auditing"
+date: 2026-03-03
+description: "Statistics and sampling applied to auditing, for CGM professionals."
+categories: [Training, Consultancy]
+---
+
+SaLLy delivered a specialised training on *Statistics and Sampling Applied to Auditing*, led by its director, Paulo Canas Rodrigues, for professionals of the Office of the Comptroller General of the Municipality of Salvador (CGM).
+
+The training covered statistical methods and sampling techniques for auditing processes, to support data-driven decisions with more efficiency and reliability in the public sector. Would your team like a training course? See our [consultancy](../../../consultancy.qmd) page.

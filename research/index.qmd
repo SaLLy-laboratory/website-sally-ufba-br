@@ -1,0 +1,77 @@
+---
+title: "Pesquisa"
+description: "As oito áreas de pesquisa do SaLLy, da previsão de séries temporais à IA generativa e à estatística genética."
+---
+
+A pesquisa no SaLLy combina **novos métodos** e **aplicações a problemas reais**. Trabalhamos em oito áreas, que muitas vezes se cruzam. Cada área tem coordenadores, estudantes e colaboradores de várias instituições.
+
+::: {.theme-rows}
+::: {.theme-row .t-forecasting}
+### [Previsão de séries temporais](forecasting.qmd)
+Prevemos dados observados ao longo do tempo, como energia, poluição do ar, economia e queimadas, com modelos clássicos, híbridos e de deep learning e atenção à incerteza.
+
+*Coordenação: Javier Linkolk López e Naushad Mamode Khan.*
+:::
+
+::: {.theme-row .t-ml}
+### [Aprendizado de máquina](machine-learning.qmd)
+Métodos de aprendizado de máquina com base estatística sólida para classificação, predição, agrupamento e apoio à decisão, sobretudo em saúde.
+
+*Coordenação: Jonatha Pimentel e Olawale Awe.*
+:::
+
+::: {.theme-row .t-deeplearning}
+### [Deep learning e inteligência artificial](deep-learning.qmd)
+Redes neurais profundas para imagens, sinais, textos e séries temporais, com destaque para a interpretação de dados sísmicos.
+
+*Coordenação: Nayguel Costa.*
+:::
+
+::: {.theme-row .t-genai}
+### [IA generativa](generative-ai.qmd)
+Modelos de linguagem de grande porte (LLMs) e outros modelos generativos vistos pela estatística: como funcionam, quando são confiáveis e como medir a sua incerteza.
+
+*Coordenação: Paulo Canas Rodrigues.*
+:::
+
+::: {.theme-row .t-bigdata}
+### [Big data](big-data.qmd)
+Métodos e aplicações para grandes volumes de dados, com destaque para textos de redes sociais e para a democracia digital.
+
+*Coordenação: Crysttian Paixão.*
+:::
+
+::: {.theme-row .t-spatiotemporal}
+### [Modelagem espaço-temporal](spatio-temporal.qmd)
+Modelos, principalmente bayesianos, para dados que mudam no espaço e no tempo, como queimadas, doenças respiratórias e poluição do ar.
+
+*Coordenação: Rodrigo Bulhões.*
+:::
+
+::: {.theme-row .t-genetics}
+### [Estatística genética](genetics.qmd)
+Interação genótipo × ambiente, herdabilidade, QTLs e estudos de associação, com aplicações em melhoramento de plantas.
+
+*Coordenação: Vanda Lourenço.*
+:::
+
+::: {.theme-row .t-sports}
+### [Análise esportiva](sports-analytics.qmd)
+Estatística e aprendizado de máquina aplicados a dados de jogadores, equipes e competições, com estudos sobre a NBA.
+
+*Coordenação: João Vítor Rocha da Silva.*
+:::
+
+:::
+
+## Áreas de aplicação
+
+Meio ambiente e clima, energia, saúde e epidemiologia, agricultura e melhoramento de plantas, economia e finanças, políticas públicas, esportes, educação, indústria e negócios.
+
+## Colabore conosco
+
+Estamos abertos a colaborações com outros grupos de pesquisa, no Brasil e no exterior, incluindo apoio à análise de dados em dissertações, teses e projetos de qualquer área. Escreva para [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+A lista completa de publicações dos membros do SaLLy está na página de [publicações](../publications.qmd) e no nosso [perfil no Google Scholar](https://scholar.google.com/citations?user=lF9yHwcAAAAJ).
+
+O código do grupo está no [GitHub do SaLLy](https://github.com/SaLLy-laboratory), e os materiais de cursos e palestras estão na página de [formação](../training.qmd#materiais).

@@ -1,0 +1,48 @@
+---
+title: "1st SaLLy Day: a day of statistical learning"
+date: 2023-10-28
+place: "Federal University of Bahia, Salvador"
+description: "The first edition: statistical learning, the job market in data science, and hands-on short courses."
+image: ../../assets/img/brand/card1stsallyday.jpg
+---
+
+The first SaLLy Day brought together students, researchers and professionals for a day about statistical learning, the job market and data science in practice. The event was in Portuguese.
+
+**Date:** 28 October 2023\
+**Venue:** Auditorium of the Institute of Biology, UFBA
+
+[Book of abstracts (PDF, in Portuguese)](../../assets/docs/livro-de-resumos-1st-sally-day.pdf){.btn-sally}
+
+## Programme
+
+| Time | Activity |
+|---|---|
+| 09:00–09:30 | Opening |
+| 09:30–10:30 | Opening lecture: *Statistical learning: transforming data into knowledge*, Paulo Canas Rodrigues |
+| 10:30–11:00 | Coffee |
+| 11:00–12:30 | Panel on the job market. With Carlos Senra (VX Case), Gabriela Borges (iFood), Júnia Ortiz (Senai Cimatec) and Suzana Lima (Zup Innovation). Chair: João Vítor Rocha (VX Case) |
+| 12:30–14:00 | Lunch |
+| 14:00–17:30 | Short course 1: *Introduction to unsupervised machine learning: theory and practice*, Arthur Rios de Azevedo and João Vítor Rocha da Silva. Short course 2: *Data mining with Orange Data Mining*, Crysttian Paixão |
+| 17:30–18:30 | Poster session |
+
+: {.programme}
+
+## Photos
+
+::: {.photo-grid}
+![](../../assets/img/events/sallyday1.jpg){alt="1st SaLLy Day"}
+![](../../assets/img/events/sallyday2.jpg){alt="1st SaLLy Day"}
+![](../../assets/img/events/sallyday3.jpg){alt="1st SaLLy Day"}
+![](../../assets/img/events/sallyday4.jpg){alt="1st SaLLy Day"}
+![](../../assets/img/events/sallyday5.jpg){alt="1st SaLLy Day"}
+![](../../assets/img/events/sallyday9.jpg){alt="1st SaLLy Day"}
+![](../../assets/img/events/sallyday10.jpg){alt="1st SaLLy Day"}
+![](../../assets/img/events/sallyday11.jpg){alt="1st SaLLy Day"}
+![](../../assets/img/events/sallyday12.jpg){alt="1st SaLLy Day"}
+:::
+
+## Committees
+
+**Local organising committee:** João Vítor Rocha da Silva (chair), Ana Caroline Pinheiro da Cruz, Arthur Rios de Azevedo, Beatriz Lopes, Jonatha Pimentel, Kim Leone Silva, Marcelo Fonseca, Maria Andreina Moreira and Paulo Canas Rodrigues.
+
+**Scientific committee:** Paulo Canas Rodrigues (chair), Crysttian Paixão, João Vítor Rocha da Silva, Nayguel Costa, Rodrigo Bulhões and Valdério Anselmo Reisen.

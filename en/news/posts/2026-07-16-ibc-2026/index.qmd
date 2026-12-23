@@ -1,0 +1,12 @@
+---
+title: "SaLLy teaches a short course on LLMs at IBC 2026"
+date: 2026-07-16
+description: "A 7-hour course on large language models at the 33rd International Biometric Conference in Seoul."
+categories: [Training]
+---
+
+SaLLy contributed to the 33rd International Biometric Conference (IBC 2026), organised by the International Biometric Society in Seoul, South Korea, from 12 to 16 July 2026, with the short course **Large Language Models: Statistical Foundations, Transformer Architectures, and Applications in Biostatistics**.
+
+Paulo Canas Rodrigues taught the 7-hour course to 43 participants from many countries. The hands-on sessions used Jupyter notebooks prepared by Matheus Augusto.
+
+Read more about [SaLLy's courses and training](../../../training.qmd).

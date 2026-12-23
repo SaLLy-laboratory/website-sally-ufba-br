@@ -1,0 +1,57 @@
+---
+title: "3rd SaLLy Day: the generative AI revolution"
+date: 2025-09-20
+place: "IME, Federal University of Bahia, Salvador"
+description: "Generative AI and large language models (LLMs): their impact on research, education, language and work."
+image: ../../assets/img/brand/card3sallyday.jpg
+---
+
+The third SaLLy Day was about generative AI and large language models (LLMs), and how they are changing research, education, language and society. The event was in Portuguese.
+
+**Date:** 20 September 2025\
+**Venue:** Institute of Mathematics and Statistics, UFBA (in person)
+
+[Book of abstracts (PDF, in Portuguese)](../../assets/docs/livro-de-resumos-3rd-sally-day.pdf){.btn-sally}
+
+## Programme
+
+| Time | Activity |
+|---|---|
+| 09:15–09:30 | Opening |
+| 09:30–10:30 | Opening talk: *From Statistics to Generative AI: building bridges between inference and algorithms*, Paulo Canas Rodrigues (SaLLy, UFBA) |
+| 10:30–11:00 | Break |
+| 11:00–12:30 | Panel: *Generative AI and the future of work: reinvention or replacement?* With Júnia Ortiz (FACOM, UFBA), Luciano Rebouças Oliveira (IC-UFBA; Fiocruz), Fábio Martins (TJBA) and Marcelo Nunes Dourado Rocha (SEI; IHAC/UFBA). Chair: Vanessa Barros de Oliveira (SaLLy, UFBA) |
+| 12:30–14:00 | Lunch |
+| 14:00–17:30 | Short course 1: *Smart research solutions with LLM APIs*, Ricardo Rocha (UFBA). Short course 2: *Data mining and machine learning with Orange Data Mining*, Crysttian Paixão (UFBA) |
+| 17:30–18:30 | Poster session |
+| 18:30–18:45 | Closing and prizes |
+
+: {.programme}
+
+## Materials (in Portuguese)
+
+- [Opening talk, Paulo Canas Rodrigues](../../assets/docs/rodriguespc-3rdsallyday.pdf)
+- [Panel, Luciano Oliveira](../../assets/docs/luciano-3rdsallyday.pdf)
+- [Panel, Júnia Ortiz](../../assets/docs/junia-3rdsallyday.pdf)
+- [Panel, Marcelo Rocha](../../assets/docs/marcelo-3rdsallyday.pdf)
+- [Short course, Ricardo Rocha](../../assets/docs/ricardo-3rdsallyday.pdf)
+
+## Photos
+
+::: {.photo-grid}
+![](../../assets/img/events/sallyday31.jpg){alt="3rd SaLLy Day"}
+![](../../assets/img/events/sallyday32.jpg){alt="3rd SaLLy Day"}
+![](../../assets/img/events/sallyday33.jpg){alt="3rd SaLLy Day"}
+![](../../assets/img/events/sallyday34.jpg){alt="3rd SaLLy Day"}
+![](../../assets/img/events/sallyday35.jpg){alt="3rd SaLLy Day"}
+![](../../assets/img/events/sallyday36.jpg){alt="3rd SaLLy Day"}
+![](../../assets/img/events/sallyday37.jpg){alt="3rd SaLLy Day"}
+![](../../assets/img/events/sallyday38.jpg){alt="3rd SaLLy Day"}
+![](../../assets/img/events/sallyday39.jpg){alt="3rd SaLLy Day"}
+:::
+
+## Committees
+
+**Organising committee:** Vanessa Barros de Oliveira (chair), Ana Caroline Pinheiro da Cruz, Beatriz Lopes, Gabriel Ferreira dos Santos, João Vítor Rocha da Silva, Jonatha Pimentel, Kim Leone Silva, Maria Andreina Moreira, Paulo Canas Rodrigues, Raphaela Meira and Vinícius Soares.
+
+**Scientific committee:** Paulo Canas Rodrigues (chair), Crysttian Paixão, João Vítor Rocha da Silva, Olawale Awe, Rodrigo Bulhões, Valdério Anselmo Reisen, Vanda Lourenço and Vanessa Barros de Oliveira.

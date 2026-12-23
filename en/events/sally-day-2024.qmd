@@ -1,0 +1,40 @@
+---
+title: "2nd SaLLy Day: the power of artificial intelligence"
+date: 2024-11-30
+place: "Online event"
+description: "Machine learning and its borders with statistics, a panel on the role of statistics in AI, and a short course on RAG with R and Python."
+image: ../../assets/img/brand/card2ndsallyday.jpg
+---
+
+The second SaLLy Day was online, with a live stream, and was about artificial intelligence and its applications. The event was mostly in Portuguese.
+
+**Date:** 30 November 2024\
+**Venue:** online
+
+[Book of abstracts (PDF)](../../assets/docs/livro-de-resumos-2nd-sally-day.pdf){.btn-sally}
+[Preliminary programme (PDF)](../../assets/docs/programa-preliminar-2nd-sally-day.pdf){.btn-sally-outline}
+
+## Programme
+
+| Time | Activity |
+|---|---|
+| 09:15–09:30 | Opening |
+| 09:30–10:30 | Opening talk: *Machine learning and its borders with Statistics and Data Science*, Luciano Rebouças Oliveira (Institute of Computing, UFBA) |
+| 10:30–10:45 | Break |
+| 10:45–12:15 | Panel: *The role of Statistics in Artificial Intelligence*. With Jorge Mendes (NOVA University Lisbon), Júnia Ortiz (Senai Cimatec), Téo Calvo (Instituto Aaron Swartz) and Wagner Bonat (UFPR). Chair: João Vítor Rocha (SaLLy) |
+| 12:15–14:00 | Lunch |
+| 14:00–17:15 | Short course: *Turn your PDFs into chatbots: a complete guide to RAG with R and Python*, Magno T. F. Severino (Insper) |
+| 17:30–18:30 | Poster session |
+| 18:30–18:45 | Closing and prizes |
+
+: {.programme}
+
+## Posters
+
+Fourteen posters were presented, each with a 2-minute video. Topics included count data models for malaria, violent deaths in the state of Piauí, leak detection in water networks with deep learning, XGBoost for imbalanced data, explainable AI in industry, Alzheimer's disease detection and lightning activity in Brazil. The abstracts are in the book of abstracts.
+
+## Committees
+
+**Organising committee:** João Vítor Rocha da Silva (chair), Ana Caroline Pinheiro da Cruz, Ana Carolina Andrade, Augusto Perin, Beatriz Lopes, Carlos Senra, Jonatha Pimentel, Kim Leone Silva, Maria Andreina Moreira and Paulo Canas Rodrigues.
+
+**Scientific committee:** Paulo Canas Rodrigues (chair), Crysttian Paixão, João Vítor Rocha da Silva, Olawale Awe, Rodrigo Bulhões and Valdério Anselmo Reisen.

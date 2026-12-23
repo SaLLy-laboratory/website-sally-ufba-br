@@ -1,0 +1,86 @@
+```{=html}
+<%
+// News list built from data/news.yml. With template-params max: N it shows only the N newest items, without filters.
+// Lista de notícias gerada a partir de data/news.yml. Com template-params max: N mostra só as N mais recentes, sem filtros.
+const P = (typeof templateParams !== 'undefined' && templateParams) ? templateParams : {};
+const lang = P.lang || 'pt';
+const root = P.root || '';
+const max = P.max || 0;
+const T = lang === 'en'
+  ? {pub:['Paper','Papers'], award:['Award','Awards'], talk:['Talk','Talks and seminars'], course:['Course','Courses'], event:['Event','Events'],
+     visit:['Visit','Visits'], team:['Team','Team'], project:['Project','Projects and grants'], role:['Role','Roles']}
+  : {pub:['Artigo','Artigos'], award:['Prêmio','Prêmios'], talk:['Palestra','Palestras e seminários'], course:['Curso','Cursos'], event:['Evento','Eventos'],
+     visit:['Visita','Visitas'], team:['Equipe','Equipe'], project:['Projeto','Projetos e bolsas'], role:['Cargo','Cargos e funções']};
+const MO = lang === 'en' ? ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
+                         : ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const L = lang === 'en'
+  ? {allyears:'All years', alltypes:'All topics', year:'Year', type:'Topic', shown:'items shown', of:'of'}
+  : {allyears:'Todos os anos', alltypes:'Todos os assuntos', year:'Ano', type:'Assunto', shown:'notícias exibidas', of:'de'};
+const iso = i => String(i.date).slice(0, 10);
+let list = items.slice().sort((a, b) => iso(b).localeCompare(iso(a)));
+if (max) list = list.slice(0, max);
+const years = [...new Set(list.map(i => iso(i).slice(0, 4)))];
+const types = Object.keys(T).filter(k => list.some(i => i.type === k));
+const when = i => i.when ? String(i.when) : MO[+iso(i).slice(5, 7) - 1] + ' ' + iso(i).slice(0, 4);
+const href = l => /^https?:/.test(l) ? l : root + l;
+// minimal Markdown for the text fields: [text](url), **bold**, *italic* (raw HTML blocks are not processed by Quarto)
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const md = s => esc(s)
+  .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>')
+  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+  .replace(/\*([^*]+)\*/g, '<em>$1</em>');
+%>
+<div class="news-block">
+<% if (!max) { %>
+<div class="pub-tools news-tools">
+  <span class="year-row" role="group" aria-label="<%= L.year %>">
+  <button class="ychip" type="button" data-year="" aria-pressed="true"><%= L.allyears %></button>
+  <% for (const y of years) { %><button class="ychip" type="button" data-year="<%= y %>" aria-pressed="false"><%= y %><span class="yn"><%= list.filter(i => iso(i).startsWith(y)).length %></span></button><% } %>
+  </span>
+  <span class="chip-row" role="group" aria-label="<%= L.type %>">
+  <button class="chip" type="button" data-type="" aria-pressed="true"><%= L.alltypes %></button>
+  <% for (const k of types) { %><button class="chip" type="button" data-type="<%= k %>" aria-pressed="false"><%= T[k][1] %><span class="yn"><%= list.filter(i => i.type === k).length %></span></button><% } %>
+  </span>
+</div>
+<p class="pub-count" aria-live="polite"><span id="news-n"><%= list.length %></span> <%= L.of %> <%= list.length %> <%= L.shown %></p>
+<% } %>
+<ul class="news-list">
+<% for (const item of list) { const text = md(item[lang] || item.pt); %>
+  <li class="news-item" data-year="<%= iso(item).slice(0, 4) %>" data-type="<%= item.type %>">
+    <span class="news-date"><%= when(item) %></span>
+    <span class="news-text"><span class="pill p-<%= item.type %>"><%= (T[item.type] || [item.type])[0] %></span>
+    <% if (item.link && !/<a /.test(text)) { %><a href="<%= href(item.link) %>"><%= text %></a><% } else { %><%= text %><% } %></span>
+  </li>
+<% } %>
+</ul>
+</div>
+<% if (!max) { %>
+<script>
+(function () {
+  var ybtns = document.querySelectorAll('.news-tools .ychip'), tbtns = document.querySelectorAll('.news-tools .chip'),
+      lis = document.querySelectorAll('li.news-item'), n = document.getElementById('news-n'), year = '', type = '';
+  function apply() {
+    var shown = 0, cy = {}, ct = {};
+    lis.forEach(function (li) {
+      var okY = !year || li.dataset.year === year, okT = !type || li.dataset.type === type;
+      if (okT) cy[li.dataset.year] = (cy[li.dataset.year] || 0) + 1;
+      if (okY) ct[li.dataset.type] = (ct[li.dataset.type] || 0) + 1;
+      li.hidden = !(okY && okT); if (okY && okT) shown++;
+    });
+    ybtns.forEach(function (b) { if (b.dataset.year) { var c = cy[b.dataset.year] || 0; b.querySelector('.yn').textContent = c; b.disabled = !c && b.dataset.year !== year; } });
+    tbtns.forEach(function (b) { if (b.dataset.type) { var c = ct[b.dataset.type] || 0; b.querySelector('.yn').textContent = c; b.disabled = !c && b.dataset.type !== type; } });
+    n.textContent = shown;
+  }
+  function press(btns, attr, v) { btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset[attr] === v ? 'true' : 'false'); }); }
+  ybtns.forEach(function (b) { b.addEventListener('click', function () { year = b.dataset.year; press(ybtns, 'year', year); apply(); }); });
+  tbtns.forEach(function (b) { b.addEventListener('click', function () { type = b.dataset.type; press(tbtns, 'type', type); apply(); }); });
+  // news/index.html#2025 opens the list filtered to that year
+  function fromHash() {
+    var h = (location.hash || '').slice(1);
+    if (/^\d{4}$/.test(h) && document.querySelector('.news-tools .ychip[data-year="' + h + '"]')) { year = h; press(ybtns, 'year', year); apply(); }
+  }
+  fromHash(); window.addEventListener('hashchange', fromHash);
+})();
+</script>
+<% } %>
+```

@@ -1,0 +1,15 @@
+---
+title: "Publicações"
+description: "Artigos publicados por membros do Statistical Learning Laboratory (SaLLy), com busca e filtros por ano e por área de pesquisa."
+listing:
+  - id: pubs
+    contents: data/publications.yml
+    template: _templates/publications.ejs
+    template-params:
+      lang: pt
+---
+
+Artigos de membros do SaLLy desde 2020 que estão no [perfil do SaLLy no Google Scholar](https://scholar.google.com/citations?user=lF9yHwcAAAAJ), publicados em periódicos indexados no Journal Citation Reports ou no SCImago (Scopus), além do Brazilian Journal of Biometrics. Use a busca, o ano ou uma área de pesquisa para filtrar a lista. Nos trabalhos sem DOI, o título leva à busca no Google Scholar.
+
+::: {#pubs}
+:::

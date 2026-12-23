@@ -1,0 +1,53 @@
+---
+title: "Consultancy"
+description: "Consultancy in statistics, data science and AI for companies, public bodies and researchers, by the SaLLy team at the Federal University of Bahia."
+---
+
+We help companies, public bodies and researchers make decisions based on data. The SaLLy team brings together statisticians and data scientists from the Federal University of Bahia and from partner universities in Brazil and abroad. We work in Portuguese or in English.
+
+[Ask for a first meeting](mailto:sally.laboratory@gmail.com?subject=SaLLy%20consultancy){.btn-sally}
+
+## What we do
+
+**Forecasting and planning.** Forecasts of demand, sales, prices, energy load and other time series, with the uncertainty of each forecast, to plan purchases, stock and budgets.
+
+**Statistical analysis and modelling.** Regression, multivariate and spatio-temporal models to answer concrete questions of your organisation.
+
+**Machine learning and AI.** Classification and prediction models, text analysis and the use of large language models (LLMs), with care for the quality and the explanation of the results.
+
+**Study design.** Design of experiments and surveys, sampling plans, questionnaires and sample size calculation.
+
+**Dashboards and reports.** Data visualisation and dashboards to follow key indicators.
+
+**Training for teams.** Courses made to measure in R, Python, forecasting, machine learning and generative AI, like the short courses we give at SaLLy Day and at conferences.
+
+**Support for theses and projects.** Advice on the data analysis of theses and research projects.
+
+## Fields where the group has experience
+
+SaLLy members have published applied work in energy, agriculture and food, environment and climate, health, economics and finance, and sport. See our [research areas](research/index.qmd) and [publications](publications.qmd).
+
+## Ways of working
+
+- **Short advice:** one or two meetings to guide an analysis.
+- **Project:** scope, deadline and deliverables agreed at the start.
+- **Long-term partnership:** research and development together with SaLLy students and researchers.
+
+## What you get
+
+- A report in plain language, with the results and the recommendations.
+- The code of the analysis in R or Python, so you can repeat the work when new data arrive.
+- A meeting to present and discuss the results.
+- Confidentiality for your data. If you need it, we sign a non-disclosure agreement.
+
+## How it works
+
+1. You write to us describing the problem, the data you have and the deadline.
+2. We set up a meeting to understand your needs.
+3. We send a proposal with the scope, the timeline and, when needed, the cost.
+4. We carry out the analysis and keep in touch during the work.
+5. We deliver the report and the code and present the results.
+
+::: {.notice}
+**Do you have data but do not know how to turn it into information?** Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com?subject=SaLLy%20consultancy) with a short description of the problem, the data you have (type, size and format) and the deadline.
+:::

@@ -1,0 +1,40 @@
+---
+title: "Join us"
+description: "How to join SaLLy: undergraduate research, master's, PhD, postdoc and collaborations."
+---
+
+SaLLy is always open to people interested in statistics, data science and artificial intelligence. These are the ways to join.
+
+## Undergraduate students
+
+UFBA students can do undergraduate research (iniciação científica) and their final project at SaLLy. Many of our students started this way.
+
+## Master's and PhD
+
+We supervise master's and PhD students, for example in UFBA's [Graduate Programme in Statistics and Data Science (PGECD)](https://pgecd.ufba.br) and [Graduate Programme in Mathematics](https://pgmat.ufba.br), both with master's and PhD degrees. We also work with students from other programmes and institutions, in Brazil and abroad. Before you apply, write to us so that we can talk about possible topics.
+
+## Postdoctoral research
+
+::: {.notice}
+**Open call for postdoctoral research at SaLLy.** At the moment there is no grant available, but we will actively look for funding for successful candidates. The work can be done at UFBA or remotely.
+:::
+
+To apply, send to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com):
+
+1. a cover letter with a short biography and your motivation;
+2. a detailed CV;
+3. a research proposal of about 1,500 to 2,000 words.
+
+The proposal should include: title; non-technical summary (up to 250 words); problem and objective; introduction with a literature review; methods; expected outputs; work plan with a timeline; possible sources of funding; names of the proposed supervisors; references.
+
+## Visiting researchers and collaborators
+
+We host visiting researchers and work with research groups at other institutions. If you have a project in one of our [research areas](research/index.qmd), please get in touch.
+
+## Companies and public bodies
+
+See our [consultancy](consultancy.qmd) and [courses and training](training.qmd) pages.
+
+## Stay in touch
+
+Join the [SaLLy mailing list](https://groups.google.com/g/sally-lab) for news, events and opportunities, and follow the group on [LinkedIn](https://www.linkedin.com/company/sally-ufba/) and [Instagram](https://www.instagram.com/sally.laboratory/).

@@ -1,0 +1,12 @@
+---
+title: "SaLLy oferece minicurso sobre LLMs na IBC 2026"
+date: 2026-07-16
+description: "Curso de 7 horas sobre modelos de linguagem de grande porte na 33ª International Biometric Conference, em Seul."
+categories: [Formação]
+---
+
+O SaLLy contribuiu para a 33ª International Biometric Conference (IBC 2026), organizada pela International Biometric Society em Seul, Coreia do Sul, de 12 a 16 de julho de 2026, com o minicurso **Large Language Models: Statistical Foundations, Transformer Architectures, and Applications in Biostatistics**.
+
+O curso, de 7 horas, foi ministrado por Paulo Canas Rodrigues e recebeu 43 participantes de vários países. As aulas práticas usaram notebooks Jupyter preparados por Matheus Augusto.
+
+Saiba mais sobre os [cursos e treinamentos do SaLLy](../../../training.qmd).

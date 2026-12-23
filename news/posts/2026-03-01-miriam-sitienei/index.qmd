@@ -1,0 +1,10 @@
+---
+title: "Miriam Sitienei é a nova integrante do SaLLy"
+date: 2026-03-01
+description: "Doutora em Bioestatística e assistente de ensino no AIMS Ruanda."
+categories: [Pessoas]
+---
+
+O SaLLy dá as boas-vindas à Dra. Miriam C. Sitienei, do Quênia, assistente de ensino no Instituto Africano de Ciências Matemáticas (AIMS), em Ruanda.
+
+Miriam é bacharela em Estatística Aplicada, mestre e doutora em Bioestatística. Seus interesses incluem inferência estatística e bayesiana, quantificação de incerteza e aprendizado de máquina em saúde pública. A sua chegada reforça a rede internacional do SaLLy. Conheça a [equipe](../../../people.qmd).

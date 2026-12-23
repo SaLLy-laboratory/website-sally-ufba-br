@@ -1,0 +1,59 @@
+---
+title: "Statistical genetics"
+description: "Statistical methods for genetic and plant breeding data."
+listing:
+  - id: team
+    contents: ../../data/people.yml
+    template: ../../_templates/people.ejs
+    template-params:
+      lang: en
+      root: "../../"
+      theme: genetics
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../../data/publications.yml
+    template: ../../_templates/publications.ejs
+    template-params:
+      lang: en
+      theme: genetics
+      max: 8
+---
+
+::: {.theme-row .t-genetics}
+We develop and apply statistical methods for genetic and plant breeding data, to understand the genetic basis of complex traits and the interaction between genotypes and environments.
+:::
+
+## What we study
+
+- Genotype × environment interaction in cultivar trials, with AMMI and GGE models, including robust versions.
+- Heritability and predictive accuracy in plant breeding.
+- QTLs, QTL × environment interaction and genetic association studies.
+- Imputation of missing data in multi-environment trials.
+
+## Where we apply it
+
+Plant breeding and agriculture (wheat, maize, pepper and other crops), genetics and health.
+
+## Ongoing projects
+
+- A hybrid robust-weighted AMMI model with generalised weighting schemes.
+- Robust modelling of QTL × environment interaction, evaluated with simulation and real data.
+
+## Team
+
+Team leader: Vanda Lourenço.
+
+::: {#team}
+:::
+
+## Recent publications
+
+::: {#pubs}
+:::
+
+[See all publications](../publications.qmd)
+
+Would you like to collaborate in this area? Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[All research areas](index.qmd)

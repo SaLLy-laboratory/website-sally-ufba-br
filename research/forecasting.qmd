@@ -1,0 +1,56 @@
+---
+title: "Previsão de séries temporais"
+description: "Modelos estatísticos, híbridos e de deep learning para prever séries temporais, com medidas de incerteza."
+listing:
+  - id: team
+    contents: ../data/people.yml
+    template: ../_templates/people.ejs
+    template-params:
+      lang: pt
+      root: "../"
+      theme: forecasting
+      compact: true
+      showRole: true
+  - id: pubs
+    contents: ../data/publications.yml
+    template: ../_templates/publications.ejs
+    template-params:
+      lang: pt
+      theme: forecasting
+      max: 8
+---
+
+::: {.theme-row .t-forecasting}
+Prevemos o comportamento futuro de dados observados ao longo do tempo: consumo e preço de energia, poluição do ar, indicadores econômicos e financeiros, focos de queimadas. Comparamos modelos clássicos, híbridos e de deep learning e damos atenção especial à incerteza das previsões.
+:::
+
+## O que estudamos
+
+- Modelos híbridos e baseados em decomposição, como análise espectral singular (SSA), STL e regressão kernel, combinados com modelos estatísticos e de aprendizado de máquina.
+- Previsão hierárquica e reconciliação de previsões, por exemplo para regiões e setores que precisam somar de forma coerente.
+- Modelos para séries temporais de contagem (valores inteiros), como os processos INAR e BINAR.
+- Intervalos de predição com bootstrap para redes neurais recorrentes (LSTM) e modelos Transformer.
+- Métodos robustos e tratamento de dados faltantes em séries temporais.
+- Avaliação honesta de modelos: quando um modelo complexo realmente melhora a previsão?
+
+## Onde aplicamos
+
+Energia elétrica, qualidade do ar (PM2.5 e PM10), economia e finanças (inflação, câmbio, petróleo, criptomoedas), clima e queimadas no Brasil, e séries de contagem, como casos de doenças e de crimes.
+
+## Equipe
+
+Coordenação: Javier Linkolk López e Naushad Mamode Khan.
+
+::: {#team}
+:::
+
+## Publicações recentes
+
+::: {#pubs}
+:::
+
+[Ver todas as publicações](../publications.qmd)
+
+Quer colaborar nesta área? Escreva para [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[Todas as áreas de pesquisa](index.qmd)

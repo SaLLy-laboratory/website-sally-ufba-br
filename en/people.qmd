@@ -1,0 +1,107 @@
+---
+title: "People"
+description: "The Statistical Learning Laboratory (SaLLy) team: director, research leaders, students, collaborators and alumni."
+listing:
+  - id: director
+    contents: ../data/people.yml
+    template: ../_templates/director.ejs
+    include:
+      group: director
+    template-params:
+      lang: en
+      root: "../"
+  - id: leader
+    contents: ../data/people.yml
+    template: ../_templates/people.ejs
+    include:
+      group: leader
+    template-params:
+      lang: en
+      root: "../"
+  - id: phd
+    contents: ../data/people.yml
+    template: ../_templates/people.ejs
+    include:
+      group: phd
+    template-params:
+      lang: en
+      root: "../"
+  - id: msc
+    contents: ../data/people.yml
+    template: ../_templates/people.ejs
+    include:
+      group: msc
+    template-params:
+      lang: en
+      root: "../"
+  - id: undergrad
+    contents: ../data/people.yml
+    template: ../_templates/people.ejs
+    include:
+      group: undergrad
+    template-params:
+      lang: en
+      root: "../"
+  - id: collaborator
+    contents: ../data/people.yml
+    template: ../_templates/people.ejs
+    include:
+      group: collaborator
+    template-params:
+      lang: en
+      root: "../"
+  - id: alumni
+    contents: ../data/people.yml
+    template: ../_templates/alumni.ejs
+    include:
+      group: alumni
+    template-params:
+      lang: en
+---
+
+SaLLy brings together professors, researchers, students and collaborators from many institutions in Brazil and abroad. Each person is shown with a short biography; research team leaders are also shown with the area they lead.
+
+## Director
+
+::: {#director}
+:::
+
+## Research team leaders
+
+Each team leader runs a [research area](research/index.qmd), shown under their name, and supervises the students who work in it.
+
+::: {#leader}
+:::
+
+## Postdoctoral researchers
+
+There are no post-doctoral researchers at SaLLy right now, but the call for post-doctoral researchers is open. See [Join us](join.qmd).
+
+## PhD students
+
+::: {#phd}
+:::
+
+## MSc students
+
+::: {#msc}
+:::
+
+## Undergraduate students
+
+::: {#undergrad}
+:::
+
+## Collaborators and associate members
+
+Researchers from other institutions who work with us, and former students who keep collaborating with the group.
+
+::: {#collaborator}
+:::
+
+## Alumni
+
+::: {#alumni}
+:::
+
+*Are you part of SaLLy and is your information out of date? Please send corrections to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).*

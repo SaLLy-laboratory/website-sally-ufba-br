@@ -1,0 +1,3732 @@
+# SaLLy publications / Publicações do SaLLy
+# One record per publication, newest first. The Publications page, the research pages
+# and the chart on the home page are all built from this file.
+# Um registro por publicação. A página de publicações, as páginas de pesquisa e o gráfico
+# da página inicial são gerados a partir deste arquivo.
+#
+# Fields: title, authors, year, venue, type (article | proceedings | book | chapter | preprint),
+#         doi (without https://doi.org/), url (if no DOI), themes, featured (true = show first)
+# themes: forecasting | ml | deeplearning | genai | bigdata | spatiotemporal | genetics | sports
+#
+# SOURCE: only the papers on the SaLLy Google Scholar profile
+# (https://scholar.google.com/citations?user=lF9yHwcAAAAJ), checked on 21 December 2026, with the year
+# Scholar shows. One exception, kept at Paulo's request: the IEEE Access 2026 paper on robust feature selection
+# (doi 10.1109/access.2026.3749445), found in Crossref. Records with a DOI were matched with Crossref; the others (source: scholar) link to a
+# Scholar search. Authors are surnames only. Themes were set from the titles: please review.
+# To add a paper, copy a record and edit it. To rebuild the list from a .bib export, run:
+#   python tools/bib2yaml.py my-export.bib data/publications.yml > new.yml
+#
+# show: false marks a record that is not shown on the site: proceedings, books, chapters, and journal
+# papers in journals that are neither in the Journal Citation Reports nor in SCImago (Scopus).
+# The Brazilian Journal of Biometrics is always shown. Delete the line to show a paper again.
+
+- title: Robust Statistical Feature Selection for Binary Classification of High-Dimensional Gene Expression Data
+  authors: Hassan, Alamgir, Iftikhar, Gul, Rehman & Rodrigues
+  year: 2026
+  venue: IEEE Access
+  type: article
+  themes: [ml, genetics]
+  doi: 10.1109/access.2026.3749445
+
+- title: An Adaptive Generalized M-Ridge Estimator with Bounded Influence for Contaminated Multicollinear Data
+  authors: Junaid, Dar, Iftikhar, Qureshi & Rodrigues
+  year: 2026
+  venue: Stats
+  type: article
+  themes: [genetics]
+  doi: 10.3390/stats9060124
+
+- title: A Robust Masked Painter Framework for Gene Selection in Binary Classification of High-Dimensional Functional Genomic Data
+  authors: Hassan, Alamgir, Iftikhar, Gul, Rehman & Rodrigues
+  year: 2026
+  venue: Entropy
+  type: article
+  themes: [ml, genetics]
+  doi: 10.3390/e28090992
+
+- title: 'A Flexible Kernel Regression Decomposition-Based Hybrid Framework for Forecasting Foreign Exchange Rates: Uncovering Symmetric and Asymmetric Market Dynamics'
+  authors: Iftikhar, Shah, Almuhayfith & Rodrigues
+  year: 2026
+  venue: Symmetry
+  type: article
+  themes: [forecasting, ml]
+  doi: 10.3390/sym18081372
+
+- title: 'Toward Explainable Precision Nephrology: Machine Learning-Based Chronic Kidney Disease Prediction'
+  authors: Qureshi, Azad, Iftikhar & Rodrigues
+  year: 2026
+  venue: Biomedicines
+  type: article
+  themes: [ml]
+  doi: 10.3390/biomedicines14071459
+
+- title: 'Functional Time Series Modeling of Traffic Flow: A Probabilistic Approach to Temporal Symmetry'
+  authors: Jan, Iftikhar, Gul, Almuhayfith & Rodrigues
+  year: 2026
+  venue: Symmetry
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/sym18050819
+
+- title: Machine Learning Models for Predicting Professional Disqualification in Peruvian Association Members
+  authors: Pretel Pretel, Chávez Llempén, Sullon Macalupu, Rodrigues, López-Gonzales & Tocto-Cano
+  year: 2026
+  venue: Data
+  type: article
+  themes: [ml]
+  doi: 10.3390/data11050098
+
+- title: A Multi-Stage Decomposition and Hybrid Statistical Framework for Time Series Forecasting
+  authors: Abbasi, Abdelwahab, Hussain, Qureshi, Rind, Rodrigues, Hussain & Abdelkawy
+  year: 2026
+  venue: Axioms
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/axioms15040273
+
+- title: 'A new class of median estimators using auxiliary information under PPS sampling: theoretical properties and empirical evaluation'
+  authors: Shah, Mahmoudi, Qureshi, Iftikhar, Rodrigues, Gonzales Medina & López-Gonzales
+  year: 2026
+  venue: Computational Statistics
+  type: article
+  themes: [ml]
+  doi: 10.1007/s00180-026-01724-8
+
+- title: A Decomposition-Driven Hybrid Approach to Forecasting Oil Market Dynamics
+  authors: Dar, Abdelwahab, Aamir, Rind, Rodrigues & Abdelkawy
+  year: 2026
+  venue: Symmetry
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/sym18030465
+
+- title: An Intelligent Hybrid Ensemble Model for Early Detection of Breast Cancer in Multidisciplinary Healthcare Systems
+  authors: Iftikhar, Hashem, Qureshi, Rodrigues, Ali, Gonzales Medina & López-Gonzales
+  year: 2026
+  venue: Diagnostics
+  type: article
+  themes: [ml]
+  doi: 10.3390/diagnostics16030377
+
+- title: 'Hybrid approaches to forecast daily average PM2.5 concentrations: an application to the Brazilian state of Minas Gerais'
+  authors: da Silva, Iftikhar & Rodrigues
+  year: 2026
+  venue: 'Journal of Applied Statistics: Environmental Statistics and Data Science'
+  type: article
+  themes: [forecasting]
+  doi: 10.1080/29984688.2026.2672942
+  featured: true
+  show: false
+
+- title: A Novel Kernel Regression-Based Decomposition Hybrid Framework for Forecasting Cryptocurrency Markets
+  authors: Iftikhar, Shah, Rodrigues, Alamri & Alsaedi
+  year: 2026
+  venue: IEEE Access
+  type: article
+  themes: [forecasting, ml]
+  doi: 10.1109/access.2026.3727697
+
+- title: 'A Novel Hybrid Decomposition-Based Wind Speed Prediction Model: Application to Lahore, Pakistan'
+  authors: Noor, Nazir, Qureshi, Iftikhar, Rodrigues & Hashem
+  year: 2026
+  venue: IEEE Access
+  type: article
+  themes: [forecasting]
+  doi: 10.1109/access.2026.3688253
+
+- title: Robust Statistical Approach for Revealing Regulatory Genes in High-Dimension Chemometric Datasets
+  authors: Hassan, Iftikhar, Gul, Rehman & Rodrigues
+  year: 2026
+  venue: IEEE Access
+  type: article
+  themes: [genetics]
+  url: https://scholar.google.com/scholar?q=Robust+Statistical+Approach+for+Revealing+Regulatory+Genes+in+High-Dimension+Chemometric+Datasets
+  source: scholar
+
+- title: Adaptive Variational Mode Decomposition via RIME Optimization and Fuzzy Entropy for PatchTST-Based Financial Time-Series Forecasting
+  authors: Nasir, Qureshi, Hussain, Junaid, López-Gonzales et al.
+  year: 2026
+  venue: Stats
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Adaptive+Variational+Mode+Decomposition+via+RIME+Optimization+and+Fuzzy+Entropy+for+PatchTST-Based+Financial+Time-Series+Forecasting
+  source: scholar
+
+- title: 'VarFedFuse: An optimization-driven Bayesian federated variational fusion framework for uncertainty-aware multi-sensor drought monitoring'
+  authors: Iftikhar, Rodrigues, Alamri & Alsaedi
+  year: 2026
+  venue: AIMS Mathematics
+  type: article
+  themes: []
+  doi: 10.3934/math.20261366
+
+- title: Interpretable Tuned XGBoost and Prophet Models for Hourly Electricity Load Forecasting in Germany
+  authors: Rosyid, Hartanto, Basunjaya, Haydi, Ferawati et al.
+  year: 2026
+  venue: 2026 Eleventh International Conference on Informatics and Computing (ICIC)
+  type: proceedings
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=Interpretable+Tuned+XGBoost+and+Prophet+Models+for+Hourly+Electricity+Load+Forecasting+in+Germany
+  source: scholar
+  show: false
+
+- title: Financial Crisis Detection in Thailand Based on Currency Crisis Index Approach Using Artificial Neural Network
+  authors: Sulandari, Zukhronah, Hapsari & Amri
+  year: 2026
+  venue: Thailand Statistician
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Financial+Crisis+Detection+in+Thailand+Based+on+Currency+Crisis+Index+Approach+Using+Artificial+Neural+Network
+  source: scholar
+
+- title: Discrete Multivariate Copula-Based Model Fitting to Longitudinal Count Data
+  authors: Sunecher, Khan & Jowaheeer
+  year: 2026
+  venue: Computer Sciences & Mathematics Forum
+  type: proceedings
+  themes: []
+  url: https://scholar.google.com/scholar?q=Discrete+Multivariate+Copula-Based+Model+Fitting+to+Longitudinal+Count+Data
+  source: scholar
+  show: false
+
+- title: 'Changes in obesity prevalence across household wealth groups among Peruvian adults: a ten-year analysis of a national survey'
+  authors: Albornoz-Toyohama, Bobadilla-Bautista & López-Gonzales
+  year: 2026
+  venue: BMC Public Health
+  type: article
+  url: https://scholar.google.com/scholar?q=Changes+in+obesity+prevalence+across+household+wealth+groups+among+Peruvian+adults%3A+a+ten-year+analysis+of+a+national+survey
+  source: scholar
+  themes: []
+
+- title: Multivariate modeling of organizational dynamics and faculty well-being in higher education
+  authors: Alave Mamani, Tocto-Cano, Gonzales Medina et al.
+  year: 2026
+  venue: BMC Psychology
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Multivariate+modeling+of+organizational+dynamics+and+faculty+well-being+in+higher+education
+  source: scholar
+
+- title: Predicting global horizontal irradiance using regression-based machine learning models in high-altitude environments
+  authors: Humpiri-Flores, Mamani-Pari, Lévano, Gomez Apaza et al.
+  year: 2026
+  venue: Frontiers in Artificial Intelligence
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Predicting+global+horizontal+irradiance+using+regression-based+machine+learning+models+in+high-altitude+environments
+  source: scholar
+
+- title: 'Stability-ranked feature selection for classification in high-dimensional data: combining regularization and machine learning algorithms'
+  authors: Kazemi & Khadivi Noghredeh
+  year: 2026
+  venue: Computational and Applied Mathematics
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Stability-ranked+feature+selection+for+classification+in+high-dimensional+data%3A+combining+regularization+and+machine+learning+algorithms
+  source: scholar
+
+- title: 'A deep learning framework for causal estimation using the cascade additive noise model: An optimization perspective'
+  authors: Ahmad, ElWakeel, Qureshi, Iftikhar, Rodrigues et al.
+  year: 2026
+  venue: AIMS Mathematics
+  type: article
+  themes: [ml, deeplearning]
+  doi: 10.3934/math.20261031
+
+- title: A kernel regression-based hybrid forecasting framework for highly volatile energy commodity markets
+  authors: Iftikhar, Shah, Almuhayfith & Rodrigues
+  year: 2026
+  venue: AIMS Mathematics
+  type: article
+  themes: [forecasting, ml]
+  doi: 10.3934/math.20261000
+
+- title: A Hybrid Prophet–XGBoost Residual Approach for Hourly Electricity Demand Forecasting in South Korea
+  authors: Nanditya, Arisa, Wibowo, Alvitasari, Yudhanto et al.
+  year: 2026
+  venue: 2026 International Conference on Smart Data, Intelligence, and Analytics
+  type: proceedings
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=A+Hybrid+Prophet%E2%80%93XGBoost+Residual+Approach+for+Hourly+Electricity+Demand+Forecasting+in+South+Korea
+  source: scholar
+  show: false
+
+- title: Comparison of Prophet and XGBoost with feature engineering for hourly Yellow Taxi demand forecasting in New York City
+  authors: Al Hanif, Hidayat, Alifiani, Hersakentjana, Slamet et al.
+  year: 2026
+  venue: 2026 International Conference on Smart Data, Intelligence, and Analytics
+  type: proceedings
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=Comparison+of+Prophet+and+XGBoost+with+feature+engineering+for+hourly+Yellow+Taxi+demand+forecasting+in+New+York+City
+  source: scholar
+  show: false
+
+- title: Enhancing the Spatial Resolution of Rainfall Data Using a Super-Resolution Convolutional Neural Network with Modified Residual Block
+  authors: Febriana, Zukhronah, Pardede, Kadar & Sulandari
+  year: 2026
+  venue: 2026 International Conference on Smart Data, Intelligence, and Analytics
+  type: proceedings
+  themes: [ml, deeplearning, spatiotemporal]
+  url: https://scholar.google.com/scholar?q=Enhancing+the+Spatial+Resolution+of+Rainfall+Data+Using+a+Super-Resolution+Convolutional+Neural+Network+with+Modified+Residual+Block
+  source: scholar
+  show: false
+
+- title: 'Framework for spatiotemporal soil moisture assessment: an application to the integration of model-based clustering with non-parametric change points detection'
+  authors: Rabbia, Ellahi, Khalefa, Ismael, Hussain & Rodrigues
+  year: 2026
+  venue: Scientific Reports
+  type: article
+  themes: [ml, spatiotemporal]
+  doi: 10.1038/s41598-026-61805-y
+
+- title: 'Rethinking hyperparameter optimization for efficient and explainable machine learning in civic health decision-making: empirical evidence from malaria severity prediction'
+  authors: Awe, de Souza, Bittencourt Cruz, Adekunle, Owolabi et al.
+  year: 2026
+  venue: BMC Medical Informatics and Decision Making
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Rethinking+hyperparameter+optimization+for+efficient+and+explainable+machine+learning+in+civic+health+decision-making%3A+empirical+evidence+from+malaria+severity+prediction
+  source: scholar
+
+- title: Elastic net–based K2 algorithm for Bayesian network structure learning
+  authors: Fallahnejad, Rezaeitabar & Kazemi
+  year: 2026
+  venue: Statistics
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Elastic+net%E2%80%93based+K2+algorithm+for+Bayesian+network+structure+learning
+  source: scholar
+
+- title: A Cross-Validated Comparison of LSTM and GRU for Multi-Step Financial Forecasting
+  authors: Adani, Nirwana & Sulandari
+  year: 2026
+  venue: 2026 International Conference on Smart Computing, IoT, and Machine Learning
+  type: proceedings
+  themes: [forecasting, deeplearning]
+  url: https://scholar.google.com/scholar?q=A+Cross-Validated+Comparison+of+LSTM+and+GRU+for+Multi-Step+Financial+Forecasting
+  source: scholar
+  show: false
+
+- title: A predictive approach to teaching quality transition and improvement in higher education
+  authors: Mamani Morales, Quispe Mamani, Gonzales Medina et al.
+  year: 2026
+  venue: Frontiers in Education
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=A+predictive+approach+to+teaching+quality+transition+and+improvement+in+higher+education
+  source: scholar
+
+- title: Exploring patterns in intercultural bilingual education in Peru using machine learning
+  authors: Tarrillo Vásquez, Mamani, Tocto-Cano, Iftikhar et al.
+  year: 2026
+  venue: Frontiers in Education
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Exploring+patterns+in+intercultural+bilingual+education+in+Peru+using+machine+learning
+  source: scholar
+
+- title: Advanced data analysis with gretl
+  authors: Yalta, Cottrell & Rodrigues
+  year: 2026
+  venue: Computational Statistics
+  type: article
+  themes: []
+  doi: 10.1007/s00180-026-01753-3
+
+- title: 'User-Centered UI/UX Design and Development of a Vocational School Website: A Design Thinking Approach with HEART-Based Evaluation'
+  authors: Yudhanto, Sari, Sulandari & Purnomo
+  year: 2026
+  venue: Emerging Information Science and Technology
+  type: article
+  url: https://scholar.google.com/scholar?q=User-Centered+UI%2FUX+Design+and+Development+of+a+Vocational+School+Website%3A+A+Design+Thinking+Approach+with+HEART-Based+Evaluation
+  source: scholar
+  show: false
+  themes: []
+
+- title: 'Data-Driven Socioeconomic Segmentation for Residential Energy Planning: A Machine Learning Approach'
+  authors: Ferreira, Leite Coelho da Silva, da Silva Cordeiro et al.
+  year: 2026
+  venue: Energies
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Data-Driven+Socioeconomic+Segmentation+for+Residential+Energy+Planning%3A+A+Machine+Learning+Approach
+  source: scholar
+
+- title: Comparison between hierarchical time series forecasting approaches for the electricity consumption in the brazilian industrial sector
+  authors: Mesquita Lopes Cabreira, Leite Coelho da Silva, da Silva Cordeiro et al.
+  year: 2026
+  venue: Applied Stochastic Models in Business and Industry
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Comparison+between+hierarchical+time+series+forecasting+approaches+for+the+electricity+consumption+in+the+brazilian+industrial+sector
+  source: scholar
+
+- title: 'AI-driven optimization in cloud computing: a systematic review of cost, resource management, and security'
+  authors: López, Oscata, Condori-Coaquira, Medina et al.
+  year: 2026
+  venue: Frontiers in Artificial Intelligence
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=AI-driven+optimization+in+cloud+computing%3A+a+systematic+review+of+cost%2C+resource+management%2C+and+security
+  source: scholar
+
+- title: Prophet with Google Trends for Forecasting Train Passengers in Java
+  authors: Ferawati, Sulandari & Kamisan
+  year: 2026
+  venue: Jurnal Teknik Informatika (Jutif)
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Prophet+with+Google+Trends+for+Forecasting+Train+Passengers+in+Java
+  source: scholar
+  show: false
+
+- title: A copula based BINAR (1) process with applications
+  authors: Khan, Irshad, Krishna, Maya & Longobardi
+  year: 2026
+  venue: Ricerche di Matematica
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+copula+based+BINAR+%281%29+process+with+applications
+  source: scholar
+
+- title: 'Teaching vocation as a key dimension of teacher education in Peru: evidence from the CVOC-D scale'
+  authors: Vera-Mendoza, Gonzales Medina, Orrego Granados et al.
+  year: 2026
+  venue: Frontiers in Education
+  type: article
+  url: https://scholar.google.com/scholar?q=Teaching+vocation+as+a+key+dimension+of+teacher+education+in+Peru%3A+evidence+from+the+CVOC-D+scale
+  source: scholar
+  themes: []
+
+- title: Family of High-Ordered Integer-Valued Auto-Regressive Models and Applications
+  authors: Soobhug, Khan & Yuvraj
+  year: 2026
+  venue: CRC Press
+  type: book
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Family+of+High-Ordered+Integer-Valued+Auto-Regressive+Models+and+Applications
+  source: scholar
+  show: false
+
+- title: Advancing critical data science and statistical literacy for democratic and civic education
+  authors: Awe, Engel & Weber-Stein
+  year: 2026
+  venue: IASE Conference Proceedings Series
+  type: proceedings
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Advancing+critical+data+science+and+statistical+literacy+for+democratic+and+civic+education
+  source: scholar
+  show: false
+
+- title: Civic statistical literacy for democratic education
+  authors: Engel
+  year: 2026
+  venue: IASE Conference Proceedings Series
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=Civic+statistical+literacy+for+democratic+education
+  source: scholar
+  show: false
+  themes: []
+
+- title: Civic statistics in teacher education-Effects among future math and civic teachers
+  authors: Weber-Stein & Awe
+  year: 2026
+  venue: IASE Conference Proceedings Series
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=Civic+statistics+in+teacher+education-Effects+among+future+math+and+civic+teachers
+  source: scholar
+  show: false
+  themes: []
+
+- title: 'PROG+: Programando Jogos para Ensino e Aprendizagem'
+  authors: Paixão, Paixão, Moura, Sousa, Silva, Martins et al.
+  year: 2026
+  venue: Proceeding Series of the Brazilian Society of Computational and Applied Mathematics
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=PROG%2B%3A+Programando+Jogos+para+Ensino+e+Aprendizagem
+  source: scholar
+  show: false
+  themes: []
+
+- title: Introdução à Programação com Tutoriais–Programação de Forma Lúdica
+  authors: Oliveira, Oliveira, Lima, Paixão, Paixão & Almeida
+  year: 2026
+  venue: Proceeding Series of the Brazilian Society of Computational and Applied Mathematics
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=Introdu%C3%A7%C3%A3o+%C3%A0+Programa%C3%A7%C3%A3o+com+Tutoriais%E2%80%93Programa%C3%A7%C3%A3o+de+Forma+L%C3%BAdica
+  source: scholar
+  show: false
+  themes: []
+
+- title: 'Safety and efficacy of botulinum toxin in Human T-Lymphotropic Virus-1-Associated Myelopathy/Tropical Spastic Paraparesis: A randomized clinical trial'
+  authors: Sales, De Almeida Scaldafferri, Almeida, Melo, Dias et al.
+  year: 2026
+  venue: The Journal of Spinal Cord Medicine
+  type: article
+  url: https://scholar.google.com/scholar?q=Safety+and+efficacy+of+botulinum+toxin+in+Human+T-Lymphotropic+Virus-1-Associated+Myelopathy%2FTropical+Spastic+Paraparesis%3A+A+randomized+clinical+trial
+  source: scholar
+  themes: []
+
+- title: Validation of a questionnaire assessing artificial intelligence use in secondary mathematics education in Peru
+  authors: Susanibar Ramirez, Tapia Díaz, Torres Gallegos et al.
+  year: 2026
+  venue: Frontiers in Education
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Validation+of+a+questionnaire+assessing+artificial+intelligence+use+in+secondary+mathematics+education+in+Peru
+  source: scholar
+
+- title: An intelligent ensemble machine learning model for early detection of chronic kidney disease in aging populations
+  authors: Iftikhar, Hashem, Mohamud, Al-Moisheer, Medina et al.
+  year: 2026
+  venue: Scientific Reports
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=An+intelligent+ensemble+machine+learning+model+for+early+detection+of+chronic+kidney+disease+in+aging+populations
+  source: scholar
+
+- title: A Conceptual Technical–Economic Framework for Life-Cycle Management of Residential Photovoltaic Modules
+  authors: Cardoso, Saba, Marques, Mendes, Wentz, Mota et al.
+  year: 2026
+  venue: Clean Technologies
+  type: article
+  url: https://scholar.google.com/scholar?q=A+Conceptual+Technical%E2%80%93Economic+Framework+for+Life-Cycle+Management+of+Residential+Photovoltaic+Modules
+  source: scholar
+  themes: []
+
+- title: Comparison of MBERT and IndoBERT performance in classifying court decision texts in Indonesia
+  authors: Putri, Slamet, Zukhronah, Isnaini, Khoirunissa, Pardede et al.
+  year: 2026
+  venue: Procedia Computer Science
+  type: proceedings
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Comparison+of+MBERT+and+IndoBERT+performance+in+classifying+court+decision+texts+in+Indonesia
+  source: scholar
+  show: false
+
+- title: 'An improved randomized response model: Theory, efficiency analysis, and applications'
+  authors: Khan, Qureshi, Iftikhar, Almuhayfith & Rodrigues
+  year: 2026
+  venue: AIMS Mathematics
+  type: article
+  themes: []
+  doi: 10.3934/math.2026760
+
+- title: 'Challenges to the conservation of threatened species in alkaline fens: Study of Bagno Bubnów PLB060001'
+  authors: Sienkiewicz-Paderewska & Paderewski
+  year: 2026
+  venue: Journal of Water and Land Development
+  type: article
+  url: https://scholar.google.com/scholar?q=Challenges+to+the+conservation+of+threatened+species+in+alkaline+fens%3A+Study+of+Bagno+Bubn%C3%B3w+PLB060001
+  source: scholar
+  themes: []
+
+- title: A New Approach to SSA Trajectory Matrix Construction Based on Subseries Partitioning
+  authors: Mahmoudvand & Rodrigues
+  year: 2026
+  venue: Fluctuation and Noise Letters
+  type: article
+  themes: [forecasting]
+  doi: 10.1142/s0219477526500021
+
+- title: Application of Machine Learning Techniques for Fake News Classification
+  authors: Silva, Paixão & Rodrigues
+  year: 2026
+  venue: 'Measurement: Interdisciplinary Research and Perspectives'
+  type: article
+  themes: [ml]
+  doi: 10.1080/15366367.2024.2375474
+
+- title: A Hybrid STL-Based Ensemble Model for PM2.5 Forecasting in Pakistani Cities
+  authors: Qureshi, Hashem, Iftikhar & Rodrigues
+  year: 2025
+  venue: Symmetry
+  type: article
+  themes: [forecasting, ml]
+  doi: 10.3390/sym17111827
+
+- title: 'A Novel Family of CDF Estimators Under PPS Sampling: Computational, Theoretical, and Applied Perspectives'
+  authors: Shah, Mahmoudi, Iftikhar, Rodrigues, Gonzales Medina & López-Gonzales
+  year: 2025
+  venue: Axioms
+  type: article
+  themes: [ml]
+  doi: 10.3390/axioms14110796
+
+- title: Clinical Application of Machine Learning Models for Early-Stage Chronic Kidney Disease Detection
+  authors: Iftikhar, Hashem, Qureshi & Rodrigues
+  year: 2025
+  venue: Diagnostics
+  type: article
+  themes: [ml]
+  doi: 10.3390/diagnostics15202610
+
+- title: 'Global Shocks and Local Fragilities: A Financial Stress Index Approach to Pakistan’s Monetary and Asset Market Dynamics'
+  authors: Yousfani, Iftikhar, Rodrigues, Torres Armas & López-Gonzales
+  year: 2025
+  venue: Economies
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/economies13080243
+
+- title: A Numerical Assessment of Some Recurrent Crime Series in the State of Pittsburg
+  authors: Sunecher, Khan & Rodrigues
+  year: 2025
+  venue: The 11th International Conference on Time Series and Forecasting
+  type: proceedings
+  themes: [forecasting, deeplearning]
+  doi: 10.3390/cmsf2025011035
+  show: false
+
+- title: 'A Hybrid LMD–ARIMA–Machine Learning Framework for Enhanced Forecasting of Financial Time Series: Evidence from the NASDAQ Composite Index'
+  authors: Nasir, Iftikhar, Aamir, Iftikhar, Rodrigues & Rehman
+  year: 2025
+  venue: Mathematics
+  type: article
+  themes: [forecasting, ml]
+  doi: 10.3390/math13152389
+
+- title: Bootstrap prediction intervals for the long short term memory (LSTM) recurrent neural network
+  authors: Nguinabé, Rockefeller, Khan & Rodrigues
+  year: 2025
+  venue: Expert Systems with Applications
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  doi: 10.1016/j.eswa.2025.127728
+  featured: true
+
+- title: 'Bayesian spatio-temporal modeling of severe acute respiratory syndrome in Brazil: A comparative analysis across pre-, during, and post-COVID-19 eras'
+  authors: Souza Bulhões, Pimentel & Rodrigues
+  year: 2025
+  venue: Infectious Disease Modelling
+  type: article
+  themes: [spatiotemporal]
+  doi: 10.1016/j.idm.2024.12.010
+  featured: true
+
+- title: 'A Hybrid Vector Autoregressive Model for Accurate Macroeconomic Forecasting: An Application to the U.S. Economy'
+  authors: Khan, Iftikhar, Khan, Rodrigues, Alharbi & Allohibi
+  year: 2025
+  venue: Mathematics
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/math13111706
+
+- title: 'Hybrid Time Series Forecasting Models: An In-depth Evaluation Across Financial and Climatic Indicators'
+  authors: Kouokam, Pemberton & Rodrigues
+  year: 2025
+  venue: Fluctuation and Noise Letters
+  type: article
+  themes: [forecasting]
+  doi: 10.1142/s0219477525500245
+
+- title: 'Forecasting of Inflation Based on Univariate and Multivariate Time Series Models: An Empirical Application'
+  authors: Iftikhar, Khan, Rodrigues, Alharbi & Allohibi
+  year: 2025
+  venue: Mathematics
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/math13071121
+
+- title: A novel hybrid framework for forecasting stock indices based on the nonlinear time series models
+  authors: Iftikhar, Khan, Torres Armas, Rodrigues & López-Gonzales
+  year: 2025
+  venue: Computational Statistics
+  type: article
+  themes: [forecasting]
+  doi: 10.1007/s00180-025-01614-5
+
+- title: 'Time series forecasting via integrating a filtering method: an application to electricity consumption'
+  authors: Leite Coelho da Silva, da Silva Cordeiro, da Costa, Saboya, Canas Rodrigues & López-Gonzales
+  year: 2025
+  venue: Computational Statistics
+  type: article
+  themes: [forecasting]
+  doi: 10.1007/s00180-024-01595-x
+
+- title: 'Advancing Economic Forecasting With Hybrid Time Series and Functional Models: Evidence From Electricity Demand Data'
+  authors: Jan, Iftikhar, Gul, Rodrigues, Shah & Rehman
+  year: 2025
+  venue: IEEE Access
+  type: article
+  themes: [forecasting]
+  doi: 10.1109/access.2025.3631725
+
+- title: Hybrid Prophet-NAR Model for Short-Term Electricity Load Forecasting
+  authors: Sulandari, Yudhanto, Zukhronah, Slamet, Pardede, Rodrigues & Lee
+  year: 2025
+  venue: IEEE Access
+  type: article
+  themes: [forecasting]
+  doi: 10.1109/access.2025.3526735
+
+- title: 'Performance of Classification Algorithms Under Class Imbalance: Simulation and Real-World Evidence'
+  authors: Arshad, Umair, Jan, Iftikhar, Canas Rodrigues, Gonzales Medina & López-Gonzales
+  year: 2025
+  venue: IEEE Access
+  type: article
+  themes: [ml]
+  doi: 10.1109/access.2025.3620264
+
+- title: Daily Crude Oil Prices Forecasting Using a Novel Hybrid Time Series Technique
+  authors: Iftikhar, Qureshi, Rodrigues, Iftikhar, López-Gonzales & Iftikhar
+  year: 2025
+  venue: IEEE Access
+  type: article
+  themes: [forecasting]
+  doi: 10.1109/access.2025.3574788
+
+- title: 'Random Forest Model for Optimizing Coagulant Doses in Drinking Water Treatment: Application at the Miguel de la Cuba Ibarra Plant'
+  authors: Gonzales Medina, Carlos Mendoza, Zuñiga Goyzueta et al.
+  year: 2025
+  venue: Environments
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Random+Forest+Model+for+Optimizing+Coagulant+Doses+in+Drinking+Water+Treatment%3A+Application+at+the+Miguel+de+la+Cuba+Ibarra+Plant
+  source: scholar
+
+- title: 'Community Annoyance Due to Settleable Dust: Influential Factors in Air Pollution Perception'
+  authors: Machado, Cavalcante, Benaquio, Filho, Frère, Ispány et al.
+  year: 2025
+  venue: Atmosphere
+  type: article
+  url: https://scholar.google.com/scholar?q=Community+Annoyance+Due+to+Settleable+Dust%3A+Influential+Factors+in+Air+Pollution+Perception
+  source: scholar
+  themes: []
+
+- title: 'Measurement of maximal voluntary isometric lower limb muscle strength using a hand-held dynamometer in a non-injured healthy population: A systematic review of reference values, protocols, and sex differences'
+  authors: Machado, De Carvalho, Schindler, Rodrigues, Saquetto et al.
+  year: 2025
+  venue: Journal of Electromyography and Kinesiology
+  type: article
+  themes: []
+  doi: 10.1016/j.jelekin.2025.103102
+
+- title: Analysis of University Mobility and Internationalization in Institutional Accreditation Processes in Higher Education in Peru
+  authors: Rivera & Gonzales
+  year: 2025
+  venue: LACCEI
+  type: article
+  url: https://scholar.google.com/scholar?q=Analysis+of+University+Mobility+and+Internationalization+in+Institutional+Accreditation+Processes+in+Higher+Education+in+Peru
+  source: scholar
+  show: false
+  themes: []
+
+- title: Probability Distribution of Risk Priority Numbers in Failure Mode and Effects Analysis
+  authors: Mahmoudvand, Fiori Maccioni, Frigau & Banks
+  year: 2025
+  venue: Risk Analysis
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Probability+Distribution+of+Risk+Priority+Numbers+in+Failure+Mode+and+Effects+Analysis
+  source: scholar
+
+- title: A novel leading moving average indicator using ANFIS-Wavelet hybrid method for financial market forecasting
+  authors: Kazemi, Mohammadi Peyhani & Akbari
+  year: 2025
+  venue: Journal of Mathematical Modeling
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+novel+leading+moving+average+indicator+using+ANFIS-Wavelet+hybrid+method+for+financial+market+forecasting
+  source: scholar
+
+- title: Optimizing Train-Test Splits for LSTM and MLP Models in Bitcoin Price Forecasting Accuracy
+  authors: Kamisan, Lee & Sulandari
+  year: 2025
+  venue: Statistika
+  type: article
+  themes: [forecasting, deeplearning]
+  url: https://scholar.google.com/scholar?q=Optimizing+Train-Test+Splits+for+LSTM+and+MLP+Models+in+Bitcoin+Price+Forecasting+Accuracy
+  source: scholar
+
+- title: Adaptive LASSO Quantile Regression with Fixed Effects
+  authors: Danilevicz, Bondon & Reisen
+  year: 2025
+  venue: Applied Mathematical Modelling
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Adaptive+LASSO+Quantile+Regression+with+Fixed+Effects
+  source: scholar
+
+- title: Classification of Court Judgements Using IndoLaw-BERT
+  authors: Putri, Sulandari, Yuliani, Sartono, Yaman, Prini et al.
+  year: 2025
+  venue: 2025 International Conference on Radar, Antenna, Microwave, Electronics, and Telecommunications
+  type: proceedings
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Classification+of+Court+Judgements+Using+IndoLaw-BERT
+  source: scholar
+  show: false
+
+- title: Enhancing LSTM-Based Models for Electricity Consumption Forecasting with Bayesian Hyperparameter Tuning
+  authors: Sulandari, Hidayat, Yudhanto, Prastyo, Nataya et al.
+  year: 2025
+  venue: Mathematical Modelling of Engineering Problems
+  type: article
+  themes: [forecasting, deeplearning]
+  doi: 10.18280/mmep.121101
+
+- title: Efficient estimators of finite population variance using raw moments under two-and three-stage cluster sampling schemes
+  authors: Abbas, Shehzad, Iftikhar, Rodrigues, Alharbi & Allohibi
+  year: 2025
+  venue: AIMS Mathematics
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Efficient+estimators+of+finite+population+variance+using+raw+moments+under+two-and+three-stage+cluster+sampling+schemes
+  source: scholar
+
+- title: A hybrid AI approach for predicting academic performance in RBE students
+  authors: Gonzales, Cordero, Abanto-Ramírez, Susanibar Ramírez et al.
+  year: 2025
+  venue: Frontiers in Artificial Intelligence
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=A+hybrid+AI+approach+for+predicting+academic+performance+in+RBE+students
+  source: scholar
+
+- title: 'Determinants of Odor-Related Perception: Analysis of Community Response'
+  authors: Cavalcante, Machado, Reisen, Furieri, Goulart et al.
+  year: 2025
+  venue: Atmosphere
+  type: article
+  url: https://scholar.google.com/scholar?q=Determinants+of+Odor-Related+Perception%3A+Analysis+of+Community+Response
+  source: scholar
+  themes: []
+
+- title: A new generalized binomial thinning-based INAR (1) process with Poisson–Lindley innovations
+  authors: Ahmed Aly, Mamode Khan, Irshad, D'cruz & Maya
+  year: 2025
+  venue: Statistical Theory and Related Fields
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+new+generalized+binomial+thinning-based+INAR+%281%29+process+with+Poisson%E2%80%93Lindley+innovations
+  source: scholar
+
+- title: 'Revisiting the Ellenberg indicator: A reformulated approach to preserve its ordinal nature'
+  authors: Paderewski, Sienkiewicz-Paderewska, Rodrigues & Kozak
+  year: 2025
+  venue: Ecological Indicators
+  type: article
+  themes: []
+  doi: 10.1016/j.ecolind.2025.114241
+
+- title: A robust partial linear model combining modified Huber loss function and variable selection
+  authors: Goodarzi Vanani, Shahsavani & Kazemi
+  year: 2025
+  venue: Statistical Papers
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=A+robust+partial+linear+model+combining+modified+Huber+loss+function+and+variable+selection
+  source: scholar
+
+- title: Is the Box-Cox Transformation Needed in Modeling Telkom’s Stock Price Using NNAR and DESH Methods?
+  authors: Noven, Respatiwulan & Sulandari
+  year: 2025
+  venue: Media Statistika
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Is+the+Box-Cox+Transformation+Needed+in+Modeling+Telkom%27s+Stock+Price+Using+NNAR+and+DESH+Methods%3F
+  source: scholar
+  show: false
+
+- title: Prediction of Winter Wheat Cultivar Performance Using Mixed Models and Environmental Mean Regression from Multi-Environment Trials for Cultivar Recommendation to Reduce Yield …
+  authors: Iwańska, Paderewski & Stępień
+  year: 2025
+  venue: Agronomy
+  type: article
+  themes: [ml, genetics]
+  url: https://scholar.google.com/scholar?q=Prediction+of+Winter+Wheat+Cultivar+Performance+Using+Mixed+Models+and+Environmental+Mean+Regression+from+Multi-Environment+Trials+for+Cultivar+Recommendation+to+Reduce+Yield+%E2%80%A6
+  source: scholar
+
+- title: A robust-weighted AMMI modeling approach with generalized weighting schemes
+  authors: Fonsêca, Lourenço & Rodrigues
+  year: 2025
+  venue: Ecological Informatics
+  type: article
+  themes: [genetics]
+  url: https://scholar.google.com/scholar?q=A+robust-weighted+AMMI+modeling+approach+with+generalized+weighting+schemes
+  source: scholar
+
+- title: 'Recurrent neural networks for hierarchical time series forecasting: An application to the S&P 500 market value'
+  authors: Munyao, Oluoch, Iftikhar & Rodrigues
+  year: 2025
+  venue: 'Physica A: Statistical Mechanics and its Applications'
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  doi: 10.1016/j.physa.2025.130869
+
+- title: A comparative analysis of generalized additive models for obesity risk prediction
+  authors: Awe, Olaniyan, Olatunde, SewPaul & Dukhi
+  year: 2025
+  venue: Healthcare Analytics
+  type: article
+  url: https://scholar.google.com/scholar?q=A+comparative+analysis+of+generalized+additive+models+for+obesity+risk+prediction
+  source: scholar
+  themes: []
+
+- title: SSA-ARIMA-GARCH Hybrid Model for Time Series with Heteroscedasticity
+  authors: Safitri, Susyanto & Sulandari
+  year: 2025
+  venue: Mathematical Modelling of Engineering Problems
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=SSA-ARIMA-GARCH+Hybrid+Model+for+Time+Series+with+Heteroscedasticity
+  source: scholar
+
+- title: Modelling Crime Data Using the Non-Stationary Bivariate Integer-Valued Autoregressive (BINAR (1)) Models with Poisson-Lindley (PL) Innovations
+  authors: Sunecher, Khan, Irshad & Pretorius
+  year: 2025
+  venue: Computer Sciences & Mathematics Forum
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Modelling+Crime+Data+Using+the+Non-Stationary+Bivariate+Integer-Valued+Autoregressive+%28BINAR+%281%29%29+Models+with+Poisson-Lindley+%28PL%29+Innovations
+  source: scholar
+  show: false
+
+- title: A Comparative Analysis of Price Forecasting Methods for Maximizing Battery Storage Profits
+  authors: Fiori Maccioni, Sbaraglia, Mahmoudvand & Zedda
+  year: 2025
+  venue: Energies
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+Comparative+Analysis+of+Price+Forecasting+Methods+for+Maximizing+Battery+Storage+Profits
+  source: scholar
+
+- title: Quantifying the Influence of Climatic Variables on the Incidence of Diseases in Salvador-BA
+  authors: Guedes, da Cruz & Filho
+  year: 2025
+  venue: Fluctuation and Noise Letters
+  type: article
+  url: https://scholar.google.com/scholar?q=Quantifying+the+Influence+of+Climatic+Variables+on+the+Incidence+of+Diseases+in+Salvador-BA
+  source: scholar
+  themes: []
+
+- title: 'Modeling Air Pollution in Metropolitan Lima: A Statistical and Artificial Neural Network Approach'
+  authors: Solis Teran, Leite Coelho da Silva, Torres Armas et al.
+  year: 2025
+  venue: Environments
+  type: article
+  themes: [ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Modeling+Air+Pollution+in+Metropolitan+Lima%3A+A+Statistical+and+Artificial+Neural+Network+Approach
+  source: scholar
+
+- title: 'Application of weighted low rank approximations: outlier detection in a data matrix'
+  authors: García-Peña, Arciniegas-Alarcón & Basford
+  year: 2025
+  venue: BMC Research Notes
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Application+of+weighted+low+rank+approximations%3A+outlier+detection+in+a+data+matrix
+  source: scholar
+
+- title: DCCA multi cross-correlation analysis applied on EEG signals to study motor activity (Real/Imaginary)
+  authors: Ribeiro, de Almeida Brito, Oliveira Filho, Cruz & Zebende
+  year: 2025
+  venue: Biomedical Signal Processing and Control
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=DCCA+multi+cross-correlation+analysis+applied+on+EEG+signals+to+study+motor+activity+%28Real%2FImaginary%29
+  source: scholar
+
+- title: A new auxiliary variables-based estimator for population distribution function under stratified random sampling and non-response
+  authors: Ahmad, Iftikhar, Qureshi, Khan, Omer, Armas et al.
+  year: 2025
+  venue: Scientific Reports
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=A+new+auxiliary+variables-based+estimator+for+population+distribution+function+under+stratified+random+sampling+and+non-response
+  source: scholar
+
+- title: Explainable AI for enhanced accuracy in malaria diagnosis using ensemble machine learning models
+  authors: Awe, Mwangi, Goudoungou, Esho & Oyejide
+  year: 2025
+  venue: BMC Medical Informatics and Decision Making
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Explainable+AI+for+enhanced+accuracy+in+malaria+diagnosis+using+ensemble+machine+learning+models
+  source: scholar
+
+- title: A comparative study of soil classification machine learning models for construction management
+  authors: Obasi, Pemberton & Awe
+  year: 2025
+  venue: International Journal of Construction Management
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=A+comparative+study+of+soil+classification+machine+learning+models+for+construction+management
+  source: scholar
+
+- title: A Generalized K2 Algorithm for Learning Bayesian Network Structures Using Ridge Regression
+  authors: Fallahnejad, Rezaeitabar & Kazemi
+  year: 2025
+  venue: Lobachevskii Journal of Mathematics
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=A+Generalized+K2+Algorithm+for+Learning+Bayesian+Network+Structures+Using+Ridge+Regression
+  source: scholar
+
+- title: Applications of Singular Spectrum Analysis in Agricultural Financial Time Series
+  authors: Mahmoudvand
+  year: 2025
+  venue: Quantitative Risk Management in Agricultural Business
+  type: chapter
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Applications+of+Singular+Spectrum+Analysis+in+Agricultural+Financial+Time+Series
+  source: scholar
+  show: false
+
+- title: Forecasting day-ahead electric power prices with functional data analysis
+  authors: Jan, Iftikhar, Tahir & Khan
+  year: 2025
+  venue: Frontiers in Energy Research
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Forecasting+day-ahead+electric+power+prices+with+functional+data+analysis
+  source: scholar
+
+- title: Study of autocorrelations and uncertainties applied to patients with Parkinson’s disease
+  authors: Oliveira Filho, dos Santos Silva, de Freitas Santos et al.
+  year: 2025
+  venue: Scientific Reports
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Study+of+autocorrelations+and+uncertainties+applied+to+patients+with+Parkinson%27s+disease
+  source: scholar
+
+- title: A Flexible Bivariate Integer-Valued Autoregressive of Order (1) Model for Over-and Under-Dispersed Time Series Applications
+  authors: Mamode Khan & Sunecher
+  year: 2025
+  venue: Stats
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+Flexible+Bivariate+Integer-Valued+Autoregressive+of+Order+%281%29+Model+for+Over-and+Under-Dispersed+Time+Series+Applications
+  source: scholar
+
+- title: Combining Generalized Linear Autoregressive Moving Average and Bootstrap Models for Analyzing Time Series of Respiratory Diseases and Air Pollutants
+  authors: Camara, Reisen, Franco & Bondon
+  year: 2025
+  venue: Mathematics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Combining+Generalized+Linear+Autoregressive+Moving+Average+and+Bootstrap+Models+for+Analyzing+Time+Series+of+Respiratory+Diseases+and+Air+Pollutants
+  source: scholar
+
+- title: 'Comparative Analysis of Activation Functions in Recurrent Neural Network: An Application to Indonesian Inflation Forecasting'
+  authors: Yotenka, Muhajir & Rodrigues
+  year: 2025
+  venue: Mathematical Modelling of Engineering Problems
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  doi: 10.18280/mmep.120302
+
+- title: Modelling stock data using a geometric BINAR (1) model
+  authors: Sunecher & Khan
+  year: 2025
+  venue: Journal of Statistics and Management Systems
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Modelling+stock+data+using+a+geometric+BINAR+%281%29+model
+  source: scholar
+
+- title: Comparing methods for forecasting time series with multiple observations per period using singular spectrum analysis
+  authors: Mahmoudvand
+  year: 2025
+  venue: Environmental and Ecological Statistics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Comparing+methods+for+forecasting+time+series+with+multiple+observations+per+period+using+singular+spectrum+analysis
+  source: scholar
+
+- title: Pemodelan hierarchical time series volume ekspor di Indonesia menggunakan SARIMA
+  authors: Al Hawa, Sulandari & Pratiwi
+  year: 2025
+  venue: Prosiding Seminar Nasional Sains dan Teknologi SainTek
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Pemodelan+hierarchical+time+series+volume+ekspor+di+Indonesia+menggunakan+SARIMA
+  source: scholar
+  show: false
+
+- title: Peramalan harga saham harian PT Bank Syariah Indonesia Tbk. menggunakan hibrida autoregressive integrated moving average-neural network
+  authors: Dzulkarnain & Sulandari
+  year: 2025
+  venue: Prosiding Seminar Nasional Sains dan Teknologi SainTek
+  type: proceedings
+  themes: [forecasting, ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Peramalan+harga+saham+harian+PT+Bank+Syariah+Indonesia+Tbk.+menggunakan+hibrida+autoregressive+integrated+moving+average-neural+network
+  source: scholar
+  show: false
+
+- title: A Holistic Maturity Model for Quality Assessment and Innovation in Peruvian Universities
+  authors: Tocto-Cano, Paz Collado & López-Gonzales
+  year: 2025
+  venue: Education Sciences
+  type: article
+  url: https://scholar.google.com/scholar?q=A+Holistic+Maturity+Model+for+Quality+Assessment+and+Innovation+in+Peruvian+Universities
+  source: scholar
+  themes: []
+
+- title: Implementation of cross-validation on Hang Seng Index forecasting using Holt’s exponential smoothing and Auto-ARIMA method
+  authors: Sucipto, Sulandari & Susanti
+  year: 2025
+  venue: 'BAREKENG: Jurnal Ilmu Matematika dan Terapan'
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Implementation+of+cross-validation+on+Hang+Seng+Index+forecasting+using+Holt%27s+exponential+smoothing+and+Auto-ARIMA+method
+  source: scholar
+
+- title: Forecasting cardiovascular disease mortality using artificial neural networks in Sindh, Pakistan
+  authors: Qureshi, Ishaq, Daniyal, Iftikhar, Rehman & Salar
+  year: 2025
+  venue: BMC Public Health
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Forecasting+cardiovascular+disease+mortality+using+artificial+neural+networks+in+Sindh%2C+Pakistan
+  source: scholar
+
+- title: Exploring Spatial Nonstationarity in the Number of Motor Vehicles in East Java Using Robust Geographically Weighted Regression with an MM-Estimator
+  authors: Isnaini, Slamet, Sulandari & Khoirunissa
+  year: 2025
+  venue: PYTHAGORAS Jurnal Matematika dan Pendidikan Matematika
+  type: article
+  themes: [spatiotemporal]
+  url: https://scholar.google.com/scholar?q=Exploring+Spatial+Nonstationarity+in+the+Number+of+Motor+Vehicles+in+East+Java+Using+Robust+Geographically+Weighted+Regression+with+an+MM-Estimator
+  source: scholar
+  show: false
+
+- title: 'A novel hybrid LMD-SPF forecasting framework for financial time series: Evidence from gold returns'
+  authors: Aamir, Iftikhar, Nasir, Rodrigues, Alharbi & Allohibi
+  year: 2025
+  venue: AIMS Mathematics
+  type: article
+  themes: [forecasting]
+  doi: 10.3934/math.2025974
+
+- title: 'Predicting Housing Prices Using Advanced Analytics: A Study on Key Property Features and Market Dynamics'
+  authors: Iftikhar, Iftikhar & Mughal
+  year: 2025
+  venue: Journal of Information Systems Engineering & Management
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Predicting+Housing+Prices+Using+Advanced+Analytics%3A+A+Study+on+Key+Property+Features+and+Market+Dynamics
+  source: scholar
+  show: false
+
+- title: Explainable artificial intelligence models for predicting malaria risk in Kenya
+  authors: Muriithi, Lumumba, Awe & Muriithi
+  year: 2025
+  venue: European Journal of Artificial Intelligence and Machine Learning
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Explainable+artificial+intelligence+models+for+predicting+malaria+risk+in+Kenya
+  source: scholar
+  show: false
+
+- title: Long-term dynamics, distribution, and protection of the Eurasian beaver Castor fiber in Poland
+  authors: Paderewski & Sienkiewicz-Paderewska
+  year: 2025
+  venue: Journal of Water and Land Development
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Long-term+dynamics%2C+distribution%2C+and+protection+of+the+Eurasian+beaver+Castor+fiber+in+Poland
+  source: scholar
+
+- title: Temporal changes in diversity of vascular flora accompanying Salix viminalis L. plantations
+  authors: Janicka, Kutkowska & Paderewski
+  year: 2025
+  venue: Journal of Water and Land Development
+  type: article
+  url: https://scholar.google.com/scholar?q=Temporal+changes+in+diversity+of+vascular+flora+accompanying+Salix+viminalis+L.+plantations
+  source: scholar
+  themes: []
+
+- title: An improved family of unbiased ratio estimators for a population distribution function
+  authors: Ahmad, Qureshi, Iftikhar, Rodrigues & Rehman
+  year: 2025
+  venue: AIMS Mathematics
+  type: article
+  themes: [ml]
+  doi: 10.3934/math.2025051
+
+- title: 'Robust estimate for count time series using GLARMA models: An application to environmental and epidemiological data'
+  authors: Camara, Reisen & Bondon
+  year: 2025
+  venue: Applied Mathematical Modelling
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Robust+estimate+for+count+time+series+using+GLARMA+models%3A+An+application+to+environmental+and+epidemiological+data
+  source: scholar
+
+- title: Experimental and machine learning study on the influence of nanoparticle size and pulsating flow on heat transfer performance in nanofluid-jet impingement cooling
+  authors: Atofarati, Sharifpur, Huan, Awe & Meyer
+  year: 2025
+  venue: Applied Thermal Engineering
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Experimental+and+machine+learning+study+on+the+influence+of+nanoparticle+size+and+pulsating+flow+on+heat+transfer+performance+in+nanofluid-jet+impingement+cooling
+  source: scholar
+
+- title: A robust M-estimator for Gaussian ARMA time series based on the Whittle approximation
+  authors: Reisen, Lévy-Leduc & Solci
+  year: 2025
+  venue: Applied Mathematical Modelling
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+robust+M-estimator+for+Gaussian+ARMA+time+series+based+on+the+Whittle+approximation
+  source: scholar
+
+- title: 'Robust singular spectrum analysis: Comparison between classic and robust approaches for model fit and forecasting'
+  authors: Kazemi & Rodrigues
+  year: 2025
+  venue: Computational Statistics
+  type: article
+  themes: [forecasting]
+  doi: 10.1007/s00180-022-01322-4
+  featured: true
+
+- title: Air Quality Prediction Based on Singular Spectrum Analysis and Artificial Neural Networks
+  authors: López-Gonzales, Salas, Velandia & Canas Rodrigues
+  year: 2024
+  venue: Entropy
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  doi: 10.3390/e26121062
+
+- title: 'Statistical Modeling to Improve Time Series Forecasting Using Machine Learning, Time Series, and Hybrid Models: A Case Study of Bitcoin Price Forecasting'
+  authors: Qureshi, Iftikhar, Rodrigues, Rehman & Salar
+  year: 2024
+  venue: Mathematics
+  type: article
+  themes: [forecasting, ml]
+  doi: 10.3390/math12233666
+
+- title: A Hybrid Approach for Hierarchical Forecasting of Industrial Electricity Consumption in Brazil
+  authors: Mesquita Lopes Cabreira, Leite Coelho da Silva, da Silva Cordeiro, Serrano Hernández, Canas Rodrigues & López-Gonzales
+  year: 2024
+  venue: Energies
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/en17133200
+
+- title: 'Hierarchical Time Series Forecasting of Fire Spots in Brazil: A Comprehensive Approach'
+  authors: Pinheiro & Canas Rodrigues
+  year: 2024
+  venue: Stats
+  type: article
+  themes: [forecasting, spatiotemporal]
+  doi: 10.3390/stats7030039
+  featured: true
+
+- title: Bayesian Spatio-Temporal Modeling of the Dynamics of COVID-19 Deaths in Peru
+  authors: Castro Galarza, Díaz Sánchez, Pimentel, Bulhões, López-Gonzales & Canas Rodrigues
+  year: 2024
+  venue: Entropy
+  type: article
+  themes: [spatiotemporal]
+  doi: 10.3390/e26060474
+
+- title: A Flat-Hierarchical Approach Based on Machine Learning Model for e-Commerce Product Classification
+  authors: Cotacallapa, Saboya, Canas Rodrigues, Salas & López-Gonzales
+  year: 2024
+  venue: IEEE Access
+  type: article
+  themes: [ml, bigdata]
+  doi: 10.1109/access.2024.3400693
+
+- title: 'Practical Statistical Learning and Data Science Methods: Case Studies from LISA 2020 Global Network, USA'
+  authors: Awe & Vance
+  year: 2024
+  venue: Springer Nature
+  type: book
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Practical+Statistical+Learning+and+Data+Science+Methods%3A+Case+Studies+from+LISA+2020+Global+Network%2C+USA
+  source: scholar
+  show: false
+
+- title: The Family of Bivariate Integer-Valued Auto-Regressive (BINAR) Structures and Estimation Procedures
+  authors: Soobhug, Mamode Khan & Sunecher
+  year: 2024
+  venue: 'Practical Statistical Learning and Data Science Methods: Case Studies from LISA 2020 Global Network'
+  type: chapter
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=The+Family+of+Bivariate+Integer-Valued+Auto-Regressive+%28BINAR%29+Structures+and+Estimation+Procedures
+  source: scholar
+  show: false
+
+- title: A Comparative Exploration of SHAP and LIME for Enhancing the Interpretability of Machine Learning Models in Obesity Prediction
+  authors: Awe, Salako, Rodrigues, Dukhi & Dias
+  year: 2024
+  venue: 'Practical Statistical Learning and Data Science Methods: Case Studies from LISA 2020 Global Network'
+  type: chapter
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=A+Comparative+Exploration+of+SHAP+and+LIME+for+Enhancing+the+Interpretability+of+Machine+Learning+Models+in+Obesity+Prediction
+  source: scholar
+  show: false
+
+- title: Identifiability and Whittle Estimation of Periodic ARMA Models
+  authors: Sarnaglia, Reisen, Bondon, Solci & Ispány
+  year: 2024
+  venue: 'Time Series and Wavelet Analysis: Festschrift in Honor of Pedro A. Morettin'
+  type: chapter
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Identifiability+and+Whittle+Estimation+of+Periodic+ARMA+Models
+  source: scholar
+  show: false
+
+- title: Scale mixtures of multivariate centered skew-normal distributions
+  authors: de Freitas, Bondon, Azevedo, Reisen & Nobre
+  year: 2024
+  venue: Statistics and Computing
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Scale+mixtures+of+multivariate+centered+skew-normal+distributions
+  source: scholar
+
+- title: Implementation of Prophet in American Electricity Forecasting With and Without Parameter Tuning
+  authors: Sulandari, Yudhanto, Hapsari, Wijayanti & Pardede
+  year: 2024
+  venue: Media Statistika
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Implementation+of+Prophet+in+American+Electricity+Forecasting+With+and+Without+Parameter+Tuning
+  source: scholar
+  show: false
+
+- title: 'On A New Extended Log-Normal Distribution: Properties, Regression, Bayesian Regression, and Data Analysis'
+  authors: Nitin, Shibu, Maya, Chesneau, Irshad & Khan
+  year: 2024
+  venue: Journal of the Indian Society for Probability and Statistics
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=On+A+New+Extended+Log-Normal+Distribution%3A+Properties%2C+Regression%2C+Bayesian+Regression%2C+and+Data+Analysis
+  source: scholar
+
+- title: Computational econometrics with gretl
+  authors: Yalta, Cottrell & Rodrigues
+  year: 2024
+  venue: Computational Statistics
+  type: article
+  themes: []
+  doi: 10.1007/s00180-024-01523-z
+
+- title: A new bivariate INAR (1) model with paired Poisson-weighted exponential distributed innovations
+  authors: Sajjadnia, Sharafi, Mamode Khan & Soobhug
+  year: 2024
+  venue: Communications in Statistics-Simulation and Computation
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+new+bivariate+INAR+%281%29+model+with+paired+Poisson-weighted+exponential+distributed+innovations
+  source: scholar
+
+- title: Perbandingan Algoritma Density-Based Spatial Clustering Algorithm with Noise (DBSCAN) dan Self-Organizing Map (SOM) untuk Clustering Data Gempa Bumi
+  authors: Wati, Pratiwi & Sulandari
+  year: 2024
+  venue: Statistika
+  type: article
+  themes: [ml, spatiotemporal]
+  url: https://scholar.google.com/scholar?q=Perbandingan+Algoritma+Density-Based+Spatial+Clustering+Algorithm+with+Noise+%28DBSCAN%29+dan+Self-Organizing+Map+%28SOM%29+untuk+Clustering+Data+Gempa+Bumi
+  source: scholar
+
+- title: Analysis of Hybrid Feature and Data Adaptation Techniques for User-Dependent and User-Independent Driver Condition Recognition
+  authors: Kadar, Fhadilla, Susanto, Sulandari, Ardiatna, Yuwana et al.
+  year: 2024
+  venue: 2024 International Conference on Radar, Antenna, Microwave, Electronics, and Telecommunications
+  type: proceedings
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Analysis+of+Hybrid+Feature+and+Data+Adaptation+Techniques+for+User-Dependent+and+User-Independent+Driver+Condition+Recognition
+  source: scholar
+  show: false
+
+- title: 'Modeling water table depth fluctuation with special reference to Iran: the singular spectrum analysis approach'
+  authors: Barati, Mahmoudvand, Seif, Ranjbarian & Moazzez
+  year: 2024
+  venue: Environmental Earth Sciences
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Modeling+water+table+depth+fluctuation+with+special+reference+to+Iran%3A+the+singular+spectrum+analysis+approach
+  source: scholar
+
+- title: Perbandingan peramalan harga saham PT Bank Central Asia Tbk menggunakan model ARIMA dan hibrida TSR-ARIMA
+  authors: Rahmawati, Zukhronah & Sulandari
+  year: 2024
+  venue: Jurnal Gaussian
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Perbandingan+peramalan+harga+saham+PT+Bank+Central+Asia+Tbk+menggunakan+model+ARIMA+dan+hibrida+TSR-ARIMA
+  source: scholar
+  show: false
+
+- title: Indonesian Inflation Forecasting with Recurrent Neural Network Long Short-Term Memory (RNN-LSTM)
+  authors: Muhajir & Rodrigues
+  year: 2024
+  venue: 'Enthusiastic: International Journal of Applied Statistics and Data Science'
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Indonesian+Inflation+Forecasting+with+Recurrent+Neural+Network+Long+Short-Term+Memory+%28RNN-LSTM%29
+  source: scholar
+  show: false
+
+- title: Modeling the Number of Foreign Tourist Visits to Indonesia in 2020 Using GWPR Method
+  authors: Subarkah, Wahyuningtia, Hildha & Sulandari
+  year: 2024
+  venue: 'Enthusiastic: International Journal of Applied Statistics and Data Science'
+  type: article
+  themes: [spatiotemporal]
+  url: https://scholar.google.com/scholar?q=Modeling+the+Number+of+Foreign+Tourist+Visits+to+Indonesia+in+2020+Using+GWPR+Method
+  source: scholar
+  show: false
+
+- title: Combined Model of Markov Switching and Asymmetry of Generalized Seasonal Autoregressive Moving Average Conditional Heteroscedasticity for Early Detection of Financial Crisis
+  authors: Sugiyanto, Subanti, Slamet, Zukhronah, Susanto, Sulandari et al.
+  year: 2024
+  venue: International Journal of Computing Science and Applied Mathematics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Combined+Model+of+Markov+Switching+and+Asymmetry+of+Generalized+Seasonal+Autoregressive+Moving+Average+Conditional+Heteroscedasticity+for+Early+Detection+of+Financial+Crisis
+  source: scholar
+  show: false
+
+- title: Forecasting of Indonesian Crude Prices using ARIMA and Hybrid TSR-ARIMA
+  authors: Zukhronah, Sulandari, Subanti, Slamet, Sugiyanto & Susanto
+  year: 2024
+  venue: International Journal of Computing Science and Applied Mathematics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Forecasting+of+Indonesian+Crude+Prices+using+ARIMA+and+Hybrid+TSR-ARIMA
+  source: scholar
+  show: false
+
+- title: 'A comprehensive systematic survey of IoT protocols: Implications for data quality and performance'
+  authors: Saleem, Shah, Iftikhar, Zywiołek & Albalawi
+  year: 2024
+  venue: IEEE Access
+  type: article
+  url: https://scholar.google.com/scholar?q=A+comprehensive+systematic+survey+of+IoT+protocols%3A+Implications+for+data+quality+and+performance
+  source: scholar
+  themes: []
+
+- title: An Innovative Prototype to Measure Carbon Dioxide, Ethylene, and Nitric and Nitrous Oxides in the Soil Air
+  authors: Kormann, Paixão, Hungria, Nogueira & Purin da Cruz
+  year: 2024
+  venue: Communications in Soil Science and Plant Analysis
+  type: article
+  url: https://scholar.google.com/scholar?q=An+Innovative+Prototype+to+Measure+Carbon+Dioxide%2C+Ethylene%2C+and+Nitric+and+Nitrous+Oxides+in+the+Soil+Air
+  source: scholar
+  themes: []
+
+- title: 'Sex differences in social network addiction and emotional eating among adolescents in a Peruvian region: a cross-sectional analysis'
+  authors: Saintila, Soriano-Moreno, Basauri-Delgado, Carranza-Cubas et al.
+  year: 2024
+  venue: Journal of Eating Disorders
+  type: article
+  url: https://scholar.google.com/scholar?q=Sex+differences+in+social+network+addiction+and+emotional+eating+among+adolescents+in+a+Peruvian+region%3A+a+cross-sectional+analysis
+  source: scholar
+  themes: []
+
+- title: Bayesian spatio-temporal modeling of the Brazilian fire spots between 2011 and 2022
+  authors: Pimentel, Bulhões & Rodrigues
+  year: 2024
+  venue: Scientific Reports
+  type: article
+  themes: [spatiotemporal]
+  doi: 10.1038/s41598-024-70082-6
+
+- title: 'Optimal features selection in the high dimensional data based on robust technique: Application to different health database'
+  authors: Hussain, Qureshi, Ismail, Iftikhar, Zywiołek & López-Gonzales
+  year: 2024
+  venue: Heliyon
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Optimal+features+selection+in+the+high+dimensional+data+based+on+robust+technique%3A+Application+to+different+health+database
+  source: scholar
+
+- title: Forecasting the Stock Price of Bank Central Asia Using Singular Spectrum Analysis Based Model
+  authors: Zukhronah, Sulandari, Subanti, Slamet & Susanto
+  year: 2024
+  venue: 2024 2nd International Conference on Technology Innovation and Its ...
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Forecasting+the+Stock+Price+of+Bank+Central+Asia+Using+Singular+Spectrum+Analysis+Based+Model
+  source: scholar
+  show: false
+
+- title: Short-term PM2.5 forecasting using a unique ensemble technique for proactive environmental management initiatives
+  authors: Iftikhar, Qureshi, Zywiołek, López-Gonzales & Albalawi
+  year: 2024
+  venue: Frontiers in Environmental Science
+  type: article
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=Short-term+PM2.5+forecasting+using+a+unique+ensemble+technique+for+proactive+environmental+management+initiatives
+  source: scholar
+
+- title: Electricity consumption forecasting using a novel homogeneous and heterogeneous ensemble learning
+  authors: Iftikhar, Zywiołek, López-Gonzales & Albalawi
+  year: 2024
+  venue: Frontiers in Energy Research
+  type: article
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=Electricity+consumption+forecasting+using+a+novel+homogeneous+and+heterogeneous+ensemble+learning
+  source: scholar
+
+- title: 'Improving class probability estimates in asymmetric health data classification: An experimental comparison of novel calibration methods'
+  authors: Awe, Adedeji & Dias
+  year: 2024
+  venue: Brazilian Journal of Biometrics
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Improving+class+probability+estimates+in+asymmetric+health+data+classification%3A+An+experimental+comparison+of+novel+calibration+methods
+  source: scholar
+
+- title: Implementasi High Order Intuitionistic Fuzzy Time Series Pada Peramalan Indeks Harga Saham Gabungan
+  authors: Nugraha, Sulandari, Slamet, Subanti, Zukhronah, Sugianto et al.
+  year: 2024
+  venue: Jurnal Teknologi Informasi dan Ilmu Komputer
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Implementasi+High+Order+Intuitionistic+Fuzzy+Time+Series+Pada+Peramalan+Indeks+Harga+Saham+Gabungan
+  source: scholar
+  show: false
+
+- title: Early Detection Model of Currency Crisis in Malaysia Based on Real Exchange Rate Indicators Using Markov Switching
+  authors: Sulandari, Slamet, Zukhronah, Subanti & Susanto
+  year: 2024
+  venue: 2024 International Conference on Artificial Intelligence, Blockchain, Cloud ...
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Early+Detection+Model+of+Currency+Crisis+in+Malaysia+Based+on+Real+Exchange+Rate+Indicators+Using+Markov+Switching
+  source: scholar
+  show: false
+
+- title: 'A longitudinal study of the influence of air pollutants on children: a robust multivariate approach'
+  authors: Meneghel Danilevicz, Bondon, Anselmo Reisen & Sarquis Serpa
+  year: 2024
+  venue: Journal of Applied Statistics
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=A+longitudinal+study+of+the+influence+of+air+pollutants+on+children%3A+a+robust+multivariate+approach
+  source: scholar
+
+- title: Utilizing the Hybrid Models of Double Exponential Smoothing and Double Moving Average with Fuzzy Time Series Markov Chain for Stock Price Forecasting
+  authors: Valentina & Sulandari
+  year: 2024
+  venue: Proceeding of International Conference of Religion, Health, Education ...
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Utilizing+the+Hybrid+Models+of+Double+Exponential+Smoothing+and+Double+Moving+Average+with+Fuzzy+Time+Series+Markov+Chain+for+Stock+Price+Forecasting
+  source: scholar
+  show: false
+
+- title: Modeling and Analysis of Monkeypox Outbreak Using a New Time Series Ensemble Technique
+  authors: Cuba, Huaman Alfaro, Iftikhar & López-Gonzales
+  year: 2024
+  venue: Axioms
+  type: article
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=Modeling+and+Analysis+of+Monkeypox+Outbreak+Using+a+New+Time+Series+Ensemble+Technique
+  source: scholar
+
+- title: Negative binomial integer-valued auto-regressive process for longitudinal count data
+  authors: Khan, Jowaheer & Sunecher
+  year: 2024
+  venue: Journal of Statistical Research
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Negative+binomial+integer-valued+auto-regressive+process+for+longitudinal+count+data
+  source: scholar
+
+- title: Retinopathy Classification using Convolutional Neural Network Method with Adaptive Momentum Optimization and Applied Batch Normalization
+  authors: Slamet, Susilotomoa, Zukhronah, Subanti, Susanto et al.
+  year: 2024
+  venue: Journal of Applied Data Sciences
+  type: article
+  themes: [ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Retinopathy+Classification+using+Convolutional+Neural+Network+Method+with+Adaptive+Momentum+Optimization+and+Applied+Batch+Normalization
+  source: scholar
+
+- title: Hybrid model of singular spectrum analysis with autoregressive integrated moving average and fuzzy time series for Indonesian crude price forecasting
+  authors: Zukhronah, Sulandari & Ilahi
+  year: 2024
+  venue: 'BAREKENG: Jurnal Ilmu Matematika dan Terapan'
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Hybrid+model+of+singular+spectrum+analysis+with+autoregressive+integrated+moving+average+and+fuzzy+time+series+for+Indonesian+crude+price+forecasting
+  source: scholar
+
+- title: 'The Negative Binomial INAR (1) Process under Different Thinning Processes: Can We Separate between the Different Models?'
+  authors: Karlis, Mamode Khan & Sunecher
+  year: 2024
+  venue: Stats
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=The+Negative+Binomial+INAR+%281%29+Process+under+Different+Thinning+Processes%3A+Can+We+Separate+between+the+Different+Models%3F
+  source: scholar
+
+- title: Implementation of Scale-Invariant Feature Transform Convolutional Neural Network for Detecting Distracted Driver
+  authors: Fhadilla, Sulandari, Susanto, Slamet, Sugiyanto, Subanti et al.
+  year: 2024
+  venue: Journal of Applied Data Sciences
+  type: article
+  themes: [ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Implementation+of+Scale-Invariant+Feature+Transform+Convolutional+Neural+Network+for+Detecting+Distracted+Driver
+  source: scholar
+
+- title: Modeling and forecasting carbon dioxide emission in Pakistan using a hybrid combination of regression and time series models
+  authors: Iftikhar, Khan, Żywiołek, Khan & López-Gonzales
+  year: 2024
+  venue: Heliyon
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Modeling+and+forecasting+carbon+dioxide+emission+in+Pakistan+using+a+hybrid+combination+of+regression+and+time+series+models
+  source: scholar
+
+- title: Comparison of Inferential Methods for a Novel CMP Model
+  authors: Sunecher & Mamode Khan
+  year: 2024
+  venue: Engineering Proceedings
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=Comparison+of+Inferential+Methods+for+a+Novel+CMP+Model
+  source: scholar
+  show: false
+  themes: []
+
+- title: Cross-validation to select the optimum rank for a reduced-rank approximation to multivariate data
+  authors: Arciniegas-Alarcón, García-Peña, Krzanowski & Rengifo
+  year: 2024
+  venue: Journal of Crop Improvement
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Cross-validation+to+select+the+optimum+rank+for+a+reduced-rank+approximation+to+multivariate+data
+  source: scholar
+
+- title: 'A dimension reduction factor approach for multivariate time series with long-memory: a robust alternative method'
+  authors: Reisen, Lévy-Leduc, Monte & Bondon
+  year: 2024
+  venue: Statistical Papers
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+dimension+reduction+factor+approach+for+multivariate+time+series+with+long-memory%3A+a+robust+alternative+method
+  source: scholar
+
+- title: 'Fish-NET: Advancing Aquaculture Management through AI-Enhanced Fish Monitoring and Tracking'
+  authors: Salako, Ojo & Awe
+  year: 2024
+  venue: AGRIS on-line Papers in Economics and Informatics
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Fish-NET%3A+Advancing+Aquaculture+Management+through+AI-Enhanced+Fish+Monitoring+and+Tracking
+  source: scholar
+
+- title: Two New Estimators for the Autocorrelation Function Through Singular Spectrum Analysis
+  authors: Mahmoudvand
+  year: 2024
+  venue: Fluctuation and Noise Letters
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Two+New+Estimators+for+the+Autocorrelation+Function+Through+Singular+Spectrum+Analysis
+  source: scholar
+
+- title: Electricity demand forecasting using a novel time series ensemble technique
+  authors: Iftikhar, Gonzales, Zywiołek & López-Gonzales
+  year: 2024
+  venue: IEEE Access
+  type: article
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=Electricity+demand+forecasting+using+a+novel+time+series+ensemble+technique
+  source: scholar
+
+- title: Data Science, Citizen Science and Smart Official Statistics
+  authors: Carfagna, Di Fonzo, Lasinio & Rodrigues
+  year: 2024
+  venue: Scientific Meeting of the Italian Statistical Society
+  type: proceedings
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Data+Science%2C+Citizen+Science+and+Smart+Official+Statistics
+  source: scholar
+  show: false
+
+- title: A novel fusion Support Vector Machine integrating weak and sphere models for classification challenges with massive data
+  authors: Pimentel, Ospina & Ara
+  year: 2024
+  venue: Decision Analytics Journal
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=A+novel+fusion+Support+Vector+Machine+integrating+weak+and+sphere+models+for+classification+challenges+with+massive+data
+  source: scholar
+
+- title: Expectile and M-quantile regression for panel data
+  authors: Danilevicz, Reisen & Bondon
+  year: 2024
+  venue: Statistics and Computing
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Expectile+and+M-quantile+regression+for+panel+data
+  source: scholar
+
+- title: On Some Non-stationary Bivariate INAR(p) Models with Applications to Intra-day Stock Transaction Series
+  authors: Sunecher, Mamode Khan, Bakouch & Jowaheer
+  year: 2024
+  venue: Journal of the Indian Society for Probability and Statistics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=On+Some+Non-stationary+Bivariate+INAR%28p%29+Models+with+Applications+to+Intra-day+Stock+Transaction+Series
+  source: scholar
+
+- title: M-Quantile Estimation for GARCH Models
+  authors: Patrocinio, Reisen, Bondon, Monte & Danilevicz
+  year: 2024
+  venue: Computational Economics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=M-Quantile+Estimation+for+GARCH+Models
+  source: scholar
+
+- title: Detection of the Indonesian financial crisis using Markov switching dynamic conditional correlation GARCH
+  authors: Sugiyanto, Rojanah, Zukhronah, Subanti, Slamet, Susanto et al.
+  year: 2024
+  venue: AIP Conference Proceedings
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Detection+of+the+Indonesian+financial+crisis+using+Markov+switching+dynamic+conditional+correlation+GARCH
+  source: scholar
+  show: false
+
+- title: 'Multi-step ahead ozone level forecasting using a component-based technique: A case study in Lima, Peru'
+  authors: Quispe, Salcedo, Iftikhar, Zafar, Khan, Turpo-Chaparro et al.
+  year: 2024
+  venue: AIMS Environmental Science
+  type: article
+  themes: [forecasting]
+  doi: 10.3934/environsci.2024020
+
+- title: 'Evaluating cultivar intensity and dataset size for reliable cultivar recommendation in winter wheat: A systematic research of environmental and genotype factors'
+  authors: Iwańska, Paderewski, Žukovskis & Wójcik-Gront
+  year: 2024
+  venue: Crop Science
+  type: article
+  themes: [genetics]
+  url: https://scholar.google.com/scholar?q=Evaluating+cultivar+intensity+and+dataset+size+for+reliable+cultivar+recommendation+in+winter+wheat%3A+A+systematic+research+of+environmental+and+genotype+factors
+  source: scholar
+
+- title: An exploratory analysis of PM2.5/PM10 ratio during spring 2016–2018 in Metropolitan Lima
+  authors: Cabello-Torres, Carbo-Bustinza, Romero-Cabello et al.
+  year: 2024
+  venue: Scientific Reports
+  type: article
+  themes: [forecasting]
+  doi: 10.1038/s41598-024-59831-9
+
+- title: 'CPI da Covid-19 no Twitter: uma análise da participação de robôs nas discussões e sentimentos observados'
+  authors: de Oliveira, Paixão, Morita, de Barros & Ferreira
+  year: 2024
+  venue: Esferas
+  type: article
+  themes: [ml, bigdata]
+  url: https://scholar.google.com/scholar?q=CPI+da+Covid-19+no+Twitter%3A+uma+an%C3%A1lise+da+participa%C3%A7%C3%A3o+de+rob%C3%B4s+nas+discuss%C3%B5es+e+sentimentos+observados
+  source: scholar
+  show: false
+
+- title: Implementation of transfer learning in convolutional neural network architecture for android-based handwriting quality detection
+  authors: Subarkah, Sulandari & Respatiwulan
+  year: 2024
+  venue: AIP Conference Proceedings
+  type: proceedings
+  themes: [ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Implementation+of+transfer+learning+in+convolutional+neural+network+architecture+for+android-based+handwriting+quality+detection
+  source: scholar
+  show: false
+
+- title: 'Bacillus species as tools for biocontrol of plant diseases: A meta-analysis of twenty-two years of research, 2000–2021'
+  authors: Serrão, Ortega, Rodrigues & de Souza
+  year: 2024
+  venue: World Journal of Microbiology and Biotechnology
+  type: article
+  url: https://scholar.google.com/scholar?q=Bacillus+species+as+tools+for+biocontrol+of+plant+diseases%3A+A+meta-analysis+of+twenty-two+years+of+research%2C+2000%E2%80%932021
+  source: scholar
+  themes: []
+
+- title: Multiple combined gamma kernel estimations for nonnegative data with Bayesian adaptive bandwidths
+  authors: Somé, Kokonendji, Adjabi, Mamode Khan & Beddek
+  year: 2024
+  venue: Computational Statistics
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Multiple+combined+gamma+kernel+estimations+for+nonnegative+data+with+Bayesian+adaptive+bandwidths
+  source: scholar
+
+- title: Fostering data science and statistics education in Africa via online team-based learning
+  authors: Awe, Love & Vance
+  year: 2024
+  venue: IASE Conference Proceedings Series
+  type: proceedings
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Fostering+data+science+and+statistics+education+in+Africa+via+online+team-based+learning
+  source: scholar
+  show: false
+
+- title: Disposition to critical thinking, anxiety due to COVID-19 and academic self-efficacy in university students
+  authors: Abanto-Ramirez, Turpo-Chaparro, Apaza & López-Gonzales
+  year: 2024
+  venue: Frontiers in Education
+  type: article
+  url: https://scholar.google.com/scholar?q=Disposition+to+critical+thinking%2C+anxiety+due+to+COVID-19+and+academic+self-efficacy+in+university+students
+  source: scholar
+  themes: []
+
+- title: Implementing Time Series Cross Validation to Evaluate the Forecasting Model Performance
+  authors: Sulandari, Yudhanto, Subanti, Zukhronah & Subarkah
+  year: 2024
+  venue: KnE Life Sciences
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Implementing+Time+Series+Cross+Validation+to+Evaluate+the+Forecasting+Model+Performance
+  source: scholar
+  show: false
+
+- title: Implementation of Neural Network in Early Detection of Financial Crisis in Singapore
+  authors: Mulyarti, Subanti, Zukhronah & Sulandari
+  year: 2024
+  venue: KnE Life Sciences
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Implementation+of+Neural+Network+in+Early+Detection+of+Financial+Crisis+in+Singapore
+  source: scholar
+  show: false
+
+- title: Forecasting the Export Unit Value Index in Indonesia Using the Single Input Transfer Function
+  authors: Millenia, Zukhronah & Sulandari
+  year: 2024
+  venue: KnE Life Sciences
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Forecasting+the+Export+Unit+Value+Index+in+Indonesia+Using+the+Single+Input+Transfer+Function
+  source: scholar
+  show: false
+
+- title: Electricity theft detection in smart grid using machine learning
+  authors: Iftikhar, Khan, Raza, Abbas, Khan, Aoudia, Touti et al.
+  year: 2024
+  venue: Frontiers in Energy Research
+  type: article
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=Electricity+theft+detection+in+smart+grid+using+machine+learning
+  source: scholar
+
+- title: Bivariate INAR (1) model under negative binomial innovations with non-homogeneous over-dispersed indices and application
+  authors: Mamode Khan, Sunecher & Jowaheer
+  year: 2024
+  venue: Journal of Statistical Computation and Simulation
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Bivariate+INAR+%281%29+model+under+negative+binomial+innovations+with+non-homogeneous+over-dispersed+indices+and+application
+  source: scholar
+
+- title: On Comparing and Assessing Robustness of Some Popular Non-Stationary BINAR (1) Models
+  authors: Sunecher & Mamode Khan
+  year: 2024
+  venue: Journal of Risk and Financial Management
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=On+Comparing+and+Assessing+Robustness+of+Some+Popular+Non-Stationary+BINAR+%281%29+Models
+  source: scholar
+
+- title: 'Assessing the factors affecting building construction collapse casualty using machine learning techniques: a case of Lagos, Nigeria'
+  authors: Awe, Atofarati, Adeyinka, Musa & Onasanya
+  year: 2024
+  venue: International Journal of Construction Management
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Assessing+the+factors+affecting+building+construction+collapse+casualty+using+machine+learning+techniques%3A+a+case+of+Lagos%2C+Nigeria
+  source: scholar
+
+- title: The role of AI in managing the supply chain effectiveness for equipment in the healthcare sector
+  authors: Iftikhar & Iftikhar
+  year: 2024
+  venue: Frontiers in Health Informatics
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=The+role+of+AI+in+managing+the+supply+chain+effectiveness+for+equipment+in+the+healthcare+sector
+  source: scholar
+
+- title: 'Forecasting stock prices using a novel filtering-combination technique: Application to the Pakistan stock exchange'
+  authors: Iftikhar, Khan, Turpo-Chaparro, Rodrigues et al.
+  year: 2024
+  venue: AIMS Mathematics
+  type: article
+  themes: [forecasting]
+  doi: 10.3934/math.2024159
+
+- title: The multilateral spatial integer-valued process of order 1
+  authors: Karlis, Chutoo, Mamode Khan & Jowaheer
+  year: 2024
+  venue: Statistica Neerlandica
+  type: article
+  themes: [forecasting, spatiotemporal]
+  url: https://scholar.google.com/scholar?q=The+multilateral+spatial+integer-valued+process+of+order+1
+  source: scholar
+
+- title: Rancang Bangun Aplikasi GoHRD Online untuk Start-Up
+  authors: Yudhanto, Sulandari, Hidayat & Purnomo
+  year: 2024
+  venue: IJAI (Indonesian Journal of Applied Informatics)
+  type: article
+  url: https://scholar.google.com/scholar?q=Rancang+Bangun+Aplikasi+GoHRD+Online+untuk+Start-Up
+  source: scholar
+  show: false
+  themes: []
+
+- title: Demand forecasting with a better LSTM network in supply chain management though machine learning
+  authors: Iftikhar & Jamil
+  year: 2024
+  venue: Int. J. Innov. Stud.
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Demand+forecasting+with+a+better+LSTM+network+in+supply+chain+management+though+machine+learning
+  source: scholar
+  show: false
+
+- title: 'Endangered Ostericum palustre: ecological spectrum in the Natura 2000 Bagno Bubnów site and protection methods'
+  authors: Sienkiewicz-Paderewska & Paderewski
+  year: 2024
+  venue: Journal of Water and Land Development
+  type: article
+  url: https://scholar.google.com/scholar?q=Endangered+Ostericum+palustre%3A+ecological+spectrum+in+the+Natura+2000+Bagno+Bubn%C3%B3w+site+and+protection+methods
+  source: scholar
+  themes: []
+
+- title: 'Comparing logistic regression and neural networks for predicting skewed credit score: a LIME-based explainability approach'
+  authors: Wanjohi, Mpinda & Awe
+  year: 2024
+  venue: Statistics in Transition new series
+  type: article
+  themes: [ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Comparing+logistic+regression+and+neural+networks+for+predicting+skewed+credit+score%3A+a+LIME-based+explainability+approach
+  source: scholar
+
+- title: Peramalan harga saham PT Indofood Sukses Makmur Tbk menggunakan model hibrida Singular Spectrum Analysis (SSA)-Autoregressive Integrated Moving Average (ARIMA)
+  authors: Dewanti, Zukhronah & Sulandari
+  year: 2024
+  venue: Jurnal Gaussian
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Peramalan+harga+saham+PT+Indofood+Sukses+Makmur+Tbk+menggunakan+model+hibrida+Singular+Spectrum+Analysis+%28SSA%29-Autoregressive+Integrated+Moving+Average+%28ARIMA%29
+  source: scholar
+  show: false
+
+- title: 'Analysis and forecasting of electricity prices using an improved time series ensemble approach: An application to the Peruvian electricity market'
+  authors: Gonzales, Iftikhar & López-Gonzales
+  year: 2024
+  venue: AIMS Mathematics
+  type: article
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=Analysis+and+forecasting+of+electricity+prices+using+an+improved+time+series+ensemble+approach%3A+An+application+to+the+Peruvian+electricity+market
+  source: scholar
+
+- title: Existence of a periodic and seasonal INAR process
+  authors: Ispány, Bondon, Reisen & Prezotti Filho
+  year: 2024
+  venue: Journal of Time Series Analysis
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Existence+of+a+periodic+and+seasonal+INAR+process
+  source: scholar
+
+- title: 'Classification of Obesity among South African Female Adolescents: Comparative Analysis of Logistic Regression and Random Forest Algorithms'
+  authors: Sewpaul, Awe, Dogbey, Sekgala & Dukhi
+  year: 2024
+  venue: International Journal of Environmental Research and Public Health
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Classification+of+Obesity+among+South+African+Female+Adolescents%3A+Comparative+Analysis+of+Logistic+Regression+and+Random+Forest+Algorithms
+  source: scholar
+
+- title: 'Self-Organizing Topological Multilayer Perceptron: A Hybrid Method to Improve the Forecasting of Extreme Pollution Values'
+  authors: López-Gonzales, Gómez Lamus, Torres, Canas Rodrigues & Salas
+  year: 2023
+  venue: Stats
+  type: article
+  themes: [forecasting, ml]
+  doi: 10.3390/stats6040077
+
+- title: Comparing the Simple to Complex Automatic Methods with the Ensemble Approach in Forecasting Electrical Time Series Data
+  authors: Sulandari, Yudhanto, Subanti, Setiawan, Hapsari & Canas Rodrigues
+  year: 2023
+  venue: Energies
+  type: article
+  themes: [forecasting, ml]
+  doi: 10.3390/en16227495
+
+- title: Day-Ahead Electricity Demand Forecasting Using a Novel Decomposition Combination Method
+  authors: Iftikhar, Turpo-Chaparro, Canas Rodrigues & López-Gonzales
+  year: 2023
+  venue: Energies
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/en16186675
+
+- title: Forecasting Day-Ahead Electricity Prices for the Italian Electricity Market Using a New Decomposition—Combination Technique
+  authors: Iftikhar, Turpo-Chaparro, Canas Rodrigues & López-Gonzales
+  year: 2023
+  venue: Energies
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/en16186669
+
+- title: Forecasting Day-Ahead Brent Crude Oil Prices Using Hybrid Combinations of Time Series Models
+  authors: Iftikhar, Zafar, Turpo-Chaparro, Canas Rodrigues & López-Gonzales
+  year: 2023
+  venue: Mathematics
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/math11163548
+
+- title: 'Multiple Novel Decomposition Techniques for Time Series Forecasting: Application to Monthly Forecasting of Electricity Consumption in Pakistan'
+  authors: Iftikhar, Bibi, Canas Rodrigues & López-Gonzales
+  year: 2023
+  venue: Energies
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/en16062579
+
+- title: Spatio-temporal visualization and forecasting of PM10 in the Brazilian state of Minas Gerais
+  authors: da Silva, López-Gonzales, Turpo-Chaparro, Tocto-Cano & Rodrigues
+  year: 2023
+  venue: Scientific Reports
+  type: article
+  themes: [forecasting, spatiotemporal]
+  doi: 10.1038/s41598-023-30365-w
+
+- title: Kernel robust singular value decomposition
+  authors: Neto & Rodrigues
+  year: 2023
+  venue: Expert Systems with Applications
+  type: article
+  themes: [forecasting, ml]
+  doi: 10.1016/j.eswa.2022.118555
+
+- title: Comparative Analysis of Performance Levels of SVM and Naïve Bayes Algorithm for Lifestyle Classification on Twitter Social Media
+  authors: Nurwanda, Sulandari, Susanti & Reyhana
+  year: 2023
+  venue: International Conference on Digital Advanced Tourism Management and ...
+  type: proceedings
+  themes: [ml, bigdata]
+  url: https://scholar.google.com/scholar?q=Comparative+Analysis+of+Performance+Levels+of+SVM+and+Na%C3%AFve+Bayes+Algorithm+for+Lifestyle+Classification+on+Twitter+Social+Media
+  source: scholar
+  show: false
+
+- title: Missing value imputation in a data matrix using the regularised singular value decomposition
+  authors: Arciniegas-Alarcón, García-Peña, Krzanowski & Rengifo
+  year: 2023
+  venue: MethodsX
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Missing+value+imputation+in+a+data+matrix+using+the+regularised+singular+value+decomposition
+  source: scholar
+
+- title: 'Small CNN for Plant Disease Classification Using Quantization-Aware Training: A Case Study on MobileNetV3'
+  authors: Syaharani, Sulandari, Pardede, Heryana, Suryawati et al.
+  year: 2023
+  venue: 2023 International Conference on Radar, Antenna, Microwave, Electronics, and Telecommunications
+  type: proceedings
+  themes: [ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Small+CNN+for+Plant+Disease+Classification+Using+Quantization-Aware+Training%3A+A+Case+Study+on+MobileNetV3
+  source: scholar
+  show: false
+
+- title: Transformer with Time Vector Representation for Remaining Useful Life Prediction of Lithium-Ion Batteries
+  authors: Sari, Yuliani, Pardede, Ramdan, Sulandari, Zilvan et al.
+  year: 2023
+  venue: 2023 International Conference on Radar, Antenna, Microwave, Electronics, and Telecommunications
+  type: proceedings
+  themes: [ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Transformer+with+Time+Vector+Representation+for+Remaining+Useful+Life+Prediction+of+Lithium-Ion+Batteries
+  source: scholar
+  show: false
+
+- title: 'The balanced discrete triplet Lindley model and its INAR (1) extension: properties and COVID-19 applications'
+  authors: Shirozhan, Mamode Khan & Kokonendji
+  year: 2023
+  venue: The International Journal of Biostatistics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=The+balanced+discrete+triplet+Lindley+model+and+its+INAR+%281%29+extension%3A+properties+and+COVID-19+applications
+  source: scholar
+
+- title: Pemodelan Volatilitas
+  authors: Zukhronah & Sulandari
+  year: 2023
+  venue: Deepublish
+  type: book
+  url: https://scholar.google.com/scholar?q=Pemodelan+Volatilitas
+  source: scholar
+  show: false
+  themes: []
+
+- title: 'Impact of the program life in traffic and new zero-tolerance drinking and driving law on the prevalence of driving after alcohol abuse in Brazilian capitals: An interrupted time series analysis'
+  authors: Guimarães, de Morais Neto, Dos Santos, Mandacaru et al.
+  year: 2023
+  venue: PLoS One
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Impact+of+the+program+life+in+traffic+and+new+zero-tolerance+drinking+and+driving+law+on+the+prevalence+of+driving+after+alcohol+abuse+in+Brazilian+capitals%3A+An+interrupted+time+series+analysis
+  source: scholar
+
+- title: A hybrid forecasting technique for infection and death from the mpox virus
+  authors: Iftikhar, Daniyal, Qureshi, Tawiah, Ansah & Afriyie
+  year: 2023
+  venue: Digital Health
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+hybrid+forecasting+technique+for+infection+and+death+from+the+mpox+virus
+  source: scholar
+
+- title: Short-Term Forecasting of Ozone Concentration in Metropolitan Lima Using Hybrid Combinations of Time Series Models
+  authors: Carbo-Bustinza, Iftikhar, Belmonte, Cabello-Torres et al.
+  year: 2023
+  venue: Applied Sciences
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Short-Term+Forecasting+of+Ozone+Concentration+in+Metropolitan+Lima+Using+Hybrid+Combinations+of+Time+Series+Models
+  source: scholar
+
+- title: Networks analysis of Brazilian climate data based on the DCCA cross-correlation coefficient
+  authors: Oliveira Filho, Guedes & Rodrigues
+  year: 2023
+  venue: PLoS One
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Networks+analysis+of+Brazilian+climate+data+based+on+the+DCCA+cross-correlation+coefficient
+  source: scholar
+
+- title: Exploring limits for the Pearson Correlation Coefficient and its Application for Study of Insurance Losses
+  authors: Mahmoudvand
+  year: 2023
+  venue: Andishe-ye Amari
+  type: article
+  url: https://scholar.google.com/scholar?q=Exploring+limits+for+the+Pearson+Correlation+Coefficient+and+its+Application+for+Study+of+Insurance+Losses
+  source: scholar
+  show: false
+  themes: []
+
+- title: A new INAR model based on Poisson-BE2 innovations
+  authors: Zhang, Zhu & Khan
+  year: 2023
+  venue: Communications in Statistics-Theory and Methods
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+new+INAR+model+based+on+Poisson-BE2+innovations
+  source: scholar
+
+- title: Forecasting the Composite Stock Price Index Using Fuzzy Time Series Type 2
+  authors: Pramesti, Sulandari, Subanti & Yudhanto
+  year: 2023
+  venue: 'RADIANT: Journal of Applied, Social, and Education Studies'
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Forecasting+the+Composite+Stock+Price+Index+Using+Fuzzy+Time+Series+Type+2
+  source: scholar
+  show: false
+
+- title: Robust local bootstrap for weakly stationary time series in the presence of additive outliers
+  authors: Solci, Reisen & Rodrigues
+  year: 2023
+  venue: Stochastic Environmental Research and Risk Assessment
+  type: article
+  themes: [forecasting]
+  doi: 10.1007/s00477-023-02430-3
+
+- title: Perbandingan Metode Fuzzy Time Series Type 1 dan Fuzzy Time Series Type 2 dalam Meramalkan Harga Saham PT Astra Agro Lestari Tbk. (AALI)
+  authors: Sastra, Sulandari & Zukhronah
+  year: 2023
+  venue: Seminar Nasional Pendidikan Matematika Ahmad Dahlan
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Perbandingan+Metode+Fuzzy+Time+Series+Type+1+dan+Fuzzy+Time+Series+Type+2+dalam+Meramalkan+Harga+Saham+PT+Astra+Agro+Lestari+Tbk.+%28AALI%29
+  source: scholar
+  show: false
+
+- title: Statistical study of the EEG in motor tasks (real and imaginary)
+  authors: Oliveira Filho, Ribeiro, Cruz, de Castro & Zebende
+  year: 2023
+  venue: 'Physica A: Statistical Mechanics and its Applications'
+  type: article
+  url: https://scholar.google.com/scholar?q=Statistical+study+of+the+EEG+in+motor+tasks+%28real+and+imaginary%29
+  source: scholar
+  themes: []
+
+- title: A Novel Unconstrained Geometric BINAR (1) Model
+  authors: Sunecher & Mamode Khan
+  year: 2023
+  venue: Engineering Proceedings
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+Novel+Unconstrained+Geometric+BINAR+%281%29+Model
+  source: scholar
+  show: false
+
+- title: The Application of Recurrent Neural Network Method with the Long Short Term Memory (LSTM) Approach to Forecast Hybe Corporation’s Stock Price
+  authors: Rahmawati, Sulandari, Subanti & Yudhanto
+  year: 2023
+  venue: Jurnal Bumigora Information Technology (BITe)
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=The+Application+of+Recurrent+Neural+Network+Method+with+the+Long+Short+Term+Memory+%28LSTM%29+Approach+to+Forecast+Hybe+Corporation%27s+Stock+Price
+  source: scholar
+  show: false
+
+- title: Identification of novel putative alleles related to important agronomic traits of wheat using robust strategies in GWAS
+  authors: Abdi, Alipour, Bernousi, Jafarzadeh & Rodrigues
+  year: 2023
+  venue: Scientific Reports
+  type: article
+  themes: [genetics]
+  doi: 10.1038/s41598-023-36134-z
+
+- title: Regional economic performance and number of incumbent votes on regional head elections in Indonesia
+  authors: Subanti, Sulandari, Riani, Pratiwi & Hakim
+  year: 2023
+  venue: The 8th International Conference on Mathematics, Science and Education
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=Regional+economic+performance+and+number+of+incumbent+votes+on+regional+head+elections+in+Indonesia
+  source: scholar
+  show: false
+  themes: []
+
+- title: Peramalan harga saham PT Bank Central Asia Tbk menggunakan metode hybrid time series regression–autoregressive integrated moving average (TSR-ARIMA)
+  authors: Khasanah, Zukhronah & Sulandari
+  year: 2023
+  venue: Seminar Nasional Matematika, Statistika dan Aplikasinya (SNMSA)
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Peramalan+harga+saham+PT+Bank+Central+Asia+Tbk+menggunakan+metode+hybrid+time+series+regression%E2%80%93autoregressive+integrated+moving+average+%28TSR-ARIMA%29
+  source: scholar
+  show: false
+
+- title: 'Shrinkage heteroscedastic discriminant algorithms for classifying multi-class high-dimensional data: Insights from a national health survey'
+  authors: Awe, Dukhi & Dias
+  year: 2023
+  venue: Machine Learning with Applications
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Shrinkage+heteroscedastic+discriminant+algorithms+for+classifying+multi-class+high-dimensional+data%3A+Insights+from+a+national+health+survey
+  source: scholar
+
+- title: New bivariate Poisson extended exponential distributions and associated BINAR (1) processes with applications
+  authors: Maya, Krishna, Khan & Irshad
+  year: 2023
+  venue: Decision Analytics Journal
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=New+bivariate+Poisson+extended+exponential+distributions+and+associated+BINAR+%281%29+processes+with+applications
+  source: scholar
+
+- title: Short-term forecasting of monkeypox cases using a novel filtering and combining technique
+  authors: Iftikhar, Khan, Khan & Khan
+  year: 2023
+  venue: Diagnostics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Short-term+forecasting+of+monkeypox+cases+using+a+novel+filtering+and+combining+technique
+  source: scholar
+
+- title: Antibiotic use in infants within the first year of life is associated with the appearance of antibiotic-resistant genes in their feces
+  authors: Fadeyi, Oyedemi, Awe & Ayeni
+  year: 2023
+  venue: PeerJ
+  type: article
+  themes: [genetics]
+  url: https://scholar.google.com/scholar?q=Antibiotic+use+in+infants+within+the+first+year+of+life+is+associated+with+the+appearance+of+antibiotic-resistant+genes+in+their+feces
+  source: scholar
+
+- title: Inferential properties with a novel two parameter Poisson generalized Lindley distribution with regression and application to INAR (1) process
+  authors: Irshad, D'cruz, Maya & Mamode Khan
+  year: 2023
+  venue: Journal of Biopharmaceutical Statistics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Inferential+properties+with+a+novel+two+parameter+Poisson+generalized+Lindley+distribution+with+regression+and+application+to+INAR+%281%29+process
+  source: scholar
+
+- title: 'Revisiting economic diversification in Africa’s largest resource-rich nation: Empirical insights from unsupervised machine learning'
+  authors: Awe, Musa & Sanusi
+  year: 2023
+  venue: Resources Policy
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Revisiting+economic+diversification+in+Africa%27s+largest+resource-rich+nation%3A+Empirical+insights+from+unsupervised+machine+learning
+  source: scholar
+
+- title: Combined volatility and Markov switching models for currency crisis detection in Indonesia on real deposit rate indicators
+  authors: Soenardi, Sugiyanto & Sulandari
+  year: 2023
+  venue: International Conference on Economic Business and Social Science
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Combined+volatility+and+Markov+switching+models+for+currency+crisis+detection+in+Indonesia+on+real+deposit+rate+indicators
+  source: scholar
+  show: false
+
+- title: Analisis Perbandingan Peramalan Indeks Harga Saham Hang Seng Menggunakan Metode Naive, Holt’s Exponential Smoothing dan Neural Network Autoregressive (NNAR)
+  authors: Sucipto, Sulandari & Susanti
+  year: 2023
+  venue: Seminar Nasional LPPM UMMAT
+  type: proceedings
+  themes: [forecasting, ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Analisis+Perbandingan+Peramalan+Indeks+Harga+Saham+Hang+Seng+Menggunakan+Metode+Naive%2C+Holt%27s+Exponential+Smoothing+dan+Neural+Network+Autoregressive+%28NNAR%29
+  source: scholar
+  show: false
+
+- title: On the implementation of the artificial neural network approach for forecasting different healthcare events
+  authors: Alshanbari, Iftikhar, Khan, Rind, Ahmad & El-Bagoury
+  year: 2023
+  venue: Diagnostics
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=On+the+implementation+of+the+artificial+neural+network+approach+for+forecasting+different+healthcare+events
+  source: scholar
+
+- title: Models for integer data
+  authors: Karlis & Mamode Khan
+  year: 2023
+  venue: Annual Review of Statistics and Its Application
+  type: article
+  url: https://scholar.google.com/scholar?q=Models+for+integer+data
+  source: scholar
+  themes: []
+
+- title: Influence measures in nonparametric regression model with symmetric random errors
+  authors: Ibacache-Pulgar, Villegas, López-Gonzales & Moraga
+  year: 2023
+  venue: Statistical Methods & Applications
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Influence+measures+in+nonparametric+regression+model+with+symmetric+random+errors
+  source: scholar
+
+- title: On periodic integer-valued moving average (INMA (q)) models
+  authors: Aries & Mamode Khan
+  year: 2023
+  venue: Journal of Statistical Computation and Simulation
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=On+periodic+integer-valued+moving+average+%28INMA+%28q%29%29+models
+  source: scholar
+
+- title: 'A comparative analysis of machine learning models: a case study in predicting chronic kidney disease'
+  authors: Iftikhar, Khan, Khan, Khan, Alshanbari & Ahmad
+  year: 2023
+  venue: Sustainability
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=A+comparative+analysis+of+machine+learning+models%3A+a+case+study+in+predicting+chronic+kidney+disease
+  source: scholar
+
+- title: An INAR (1) Time Series Model via a Modified Discrete Burr–Hatke with Medical Applications
+  authors: Shirozhan, Mamode Khan & Bakouch
+  year: 2023
+  venue: Iranian Journal of Science
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=An+INAR+%281%29+Time+Series+Model+via+a+Modified+Discrete+Burr%E2%80%93Hatke+with+Medical+Applications
+  source: scholar
+
+- title: 'Solid Waste Management in Peru’s Cities: A Clustering Approach for an Andean District'
+  authors: Quispe, Martínez, da Costa, Romero Giron, Via y Rada Vittes et al.
+  year: 2023
+  venue: Applied Sciences
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Solid+Waste+Management+in+Peru%27s+Cities%3A+A+Clustering+Approach+for+an+Andean+District
+  source: scholar
+
+- title: Peramalan harga saham PT Unilever Indonesia menggunakan metode hibrida ARIMA-neural network
+  authors: Setiawan, Sulandari & Susanti
+  year: 2023
+  venue: Semnas Ristek (Seminar Nasional Riset dan Inovasi Teknologi)
+  type: proceedings
+  themes: [forecasting, ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Peramalan+harga+saham+PT+Unilever+Indonesia+menggunakan+metode+hibrida+ARIMA-neural+network
+  source: scholar
+  show: false
+
+- title: Penerapan Model Hibrida Arima-Runtun Waktu Fuzzy Chen pada Saham JII
+  authors: Rahmania, Sulandari & Slamet
+  year: 2023
+  venue: Prosiding Seminar Pendidikan Matematika dan Matematika
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Penerapan+Model+Hibrida+Arima-Runtun+Waktu+Fuzzy+Chen+pada+Saham+JII
+  source: scholar
+  show: false
+
+- title: 'Sustainable Statistical and Data Science Methods and Practices: Reports from LISA 2020 Global Network, Ghana, 2022'
+  authors: Awe & Vance
+  year: 2023
+  venue: Springer
+  type: book
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Sustainable+Statistical+and+Data+Science+Methods+and+Practices%3A+Reports+from+LISA+2020+Global+Network%2C+Ghana%2C+2022
+  source: scholar
+  show: false
+
+- title: The Autoregressive Integrated Moving Average and Fuzzy Time Series Cheng Hybrid for Predicting Stock Price
+  authors: Neyun, Sulandari & Slamet
+  year: 2023
+  venue: Jurnal Bumigora Information Technology (BITe)
+  type: article
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=The+Autoregressive+Integrated+Moving+Average+and+Fuzzy+Time+Series+Cheng+Hybrid+for+Predicting+Stock+Price
+  source: scholar
+  show: false
+
+- title: Data Science Structure and the role of Statistics
+  authors: Carfagna, Di Fonzo, Lasinio & Rodrigues
+  year: 2023
+  venue: Proceedings 64th ISI World Statistics Congress, Ottawa, Canada
+  type: proceedings
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Data+Science+Structure+and+the+role+of+Statistics
+  source: scholar
+  show: false
+
+- title: Modeling water table depth using singular spectrum analysis
+  authors: Mahmoudvand, Barati, Seif, Ranjbaran & Canas Rodrigues
+  year: 2023
+  venue: Statistics and Its Interface
+  type: article
+  themes: [forecasting]
+  doi: 10.4310/22-sii734
+
+- title: Perbandingan Proyeksi Harga Saham Menggunakan Fuzzy Time Series Tipe 1 dan 2
+  authors: Hanifah, Sulandari & Pratiwi
+  year: 2023
+  venue: Matematika dan Statistika
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Perbandingan+Proyeksi+Harga+Saham+Menggunakan+Fuzzy+Time+Series+Tipe+1+dan+2
+  source: scholar
+  show: false
+
+- title: Data science applied to environmental sciences
+  authors: Rodrigues & Carfagna
+  year: 2023
+  venue: Environmetrics
+  type: article
+  themes: [ml, bigdata]
+  doi: 10.1002/env.2783
+
+- title: Pyramiding of resistance alleles to grape powdery mildew assisted by molecular markers
+  authors: Sánchez-Mora, Saifert, Zanghelini, Paixão, Dal Vesco, Eibach & Welter
+  year: 2022
+  venue: Crop Breeding and Applied Biotechnology
+  type: article
+  themes: []
+
+- title: Diabetes diagnosis based on hard and soft voting classifiers combining statistical learning models
+  authors: Oliveira, Fonseca & Rodrigues
+  year: 2022
+  venue: Brazilian Journal of Biometrics
+  type: article
+  themes: [ml]
+  doi: 10.28951/bjb.v40i4.605
+
+- title: The Use of Singular Spectrum Analysis and K-Means Clustering-Based Bootstrap to Improve Multistep Ahead Load Forecasting
+  authors: Sulandari, Yudhanto & Rodrigues
+  year: 2022
+  venue: Energies
+  type: article
+  themes: [forecasting, ml]
+  doi: 10.3390/en15165838
+
+- title: Neural Networks for Financial Time Series Forecasting
+  authors: Sako, Mpinda & Rodrigues
+  year: 2022
+  venue: Entropy
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  doi: 10.3390/e24050657
+
+- title: All-NBA Teams' Selection Based on Unsupervised Learning
+  authors: Silva & Rodrigues
+  year: 2022
+  venue: Stats
+  type: article
+  themes: [ml, sports]
+  doi: 10.3390/stats5010011
+  featured: true
+
+- title: Statistical and Artificial Neural Networks Models for Electricity Consumption Forecasting in the Brazilian Industrial Sector
+  authors: Silva, da Costa, Rodrigues, Salas & López-Gonzales
+  year: 2022
+  venue: Energies
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  doi: 10.3390/en15020588
+
+- title: 'Caracterização da rede de internações por diabetes mellitus no estado da Bahia: teoria das redes'
+  authors: Dias, da Silva Filho, de Araújo, Guedes & Oliveira Filho
+  year: 2022
+  venue: Revista Baiana de Saúde Pública
+  type: article
+  url: https://scholar.google.com/scholar?q=Caracteriza%C3%A7%C3%A3o+da+rede+de+interna%C3%A7%C3%B5es+por+diabetes+mellitus+no+estado+da+Bahia%3A+teoria+das+redes
+  source: scholar
+  show: false
+  themes: []
+
+- title: Comparative analysis of ARIMA and artificial neural network techniques for forecasting non-stationary agricultural output time series
+  authors: Awe & Dias
+  year: 2022
+  venue: AGRIS on-line Papers in Economics and Informatics
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Comparative+analysis+of+ARIMA+and+artificial+neural+network+techniques+for+forecasting+non-stationary+agricultural+output+time+series
+  source: scholar
+
+- title: A machine learning approach to analyse ozone concentration in metropolitan area of Lima, Peru
+  authors: Carbo-Bustinza, Belmonte, Jimenez, Montalban, Rivera et al.
+  year: 2022
+  venue: Scientific Reports
+  type: article
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=A+machine+learning+approach+to+analyse+ozone+concentration+in+metropolitan+area+of+Lima%2C+Peru
+  source: scholar
+
+- title: Molecular Characterization of Successive Yeasts Strains and their Optimal Invertase Producing Conditions in Fresh Palm Wine (Raphia hookeri) obtained from Lagos, Nigeria
+  authors: Obidi, Awe, Shogbade & Akanji
+  year: 2022
+  venue: Journal of Applied Sciences & Environmental Management
+  type: article
+  url: https://scholar.google.com/scholar?q=Molecular+Characterization+of+Successive+Yeasts+Strains+and+their+Optimal+Invertase+Producing+Conditions+in+Fresh+Palm+Wine+%28Raphia+hookeri%29+obtained+from+Lagos%2C+Nigeria
+  source: scholar
+  show: false
+  themes: []
+
+- title: Parameters influencing population annoyance pertaining to air pollution
+  authors: Machado, Santos, Reisen, e Silva, Junior, Bondon et al.
+  year: 2022
+  venue: Journal of Environmental Management
+  type: article
+  url: https://scholar.google.com/scholar?q=Parameters+influencing+population+annoyance+pertaining+to+air+pollution
+  source: scholar
+  themes: []
+
+- title: A spectral approach to estimate the autocovariance function
+  authors: Lévy-Leduc, Bondon & Reisen
+  year: 2022
+  venue: Journal of Statistical Planning and Inference
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+spectral+approach+to+estimate+the+autocovariance+function
+  source: scholar
+
+- title: Evaluation of Machine Learning Models for Detecting Disambiguation on Medical Abbreviations
+  authors: Yuwana, Andini, Pardede, Sulandari, Suryawati, Ihsan et al.
+  year: 2022
+  venue: Proceedings of the 2022 International Conference on Computer, Control ...
+  type: proceedings
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Evaluation+of+Machine+Learning+Models+for+Detecting+Disambiguation+on+Medical+Abbreviations
+  source: scholar
+  show: false
+
+- title: Detection of Driver Drowsiness Based on Eye and Mouth Movements Using Convolutional Neural Networks
+  authors: Kusumo, Oktaviana, Sulandari, Heryana, Yuwana et al.
+  year: 2022
+  venue: Proceedings of the 2022 International Conference on Computer, Control ...
+  type: proceedings
+  themes: [ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Detection+of+Driver+Drowsiness+Based+on+Eye+and+Mouth+Movements+Using+Convolutional+Neural+Networks
+  source: scholar
+  show: false
+
+- title: Deep Learning for Robust Speech Command Recognition Using Convolutional Neural Networks (CNN)
+  authors: Cantiabela, Pardede, Zilvan, Sulandari, Yuwana et al.
+  year: 2022
+  venue: Proceedings of the 2022 International Conference on Computer, Control ...
+  type: proceedings
+  themes: [ml, deeplearning]
+  url: https://scholar.google.com/scholar?q=Deep+Learning+for+Robust+Speech+Command+Recognition+Using+Convolutional+Neural+Networks+%28CNN%29
+  source: scholar
+  show: false
+
+- title: Visual-Predictive Data Analysis Approach for the Academic Performance of Students from a Peruvian University
+  authors: Orrego Granados, Ugalde, Salas, Torres & López-Gonzales
+  year: 2022
+  venue: Applied Sciences
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Visual-Predictive+Data+Analysis+Approach+for+the+Academic+Performance+of+Students+from+a+Peruvian+University
+  source: scholar
+
+- title: Re-visiting the COVID-19 analysis using the class of high ordered integer-valued time series models with harmonic features
+  authors: Khan, Soobhug, Youssef, Fedally, Nadarajah & Heetun
+  year: 2022
+  venue: Healthcare Analytics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Re-visiting+the+COVID-19+analysis+using+the+class+of+high+ordered+integer-valued+time+series+models+with+harmonic+features
+  source: scholar
+
+- title: 'Vibrational spectroscopy and non-parametric analysis for biodegradation evaluation: The acrylic-emulsion paint scenario'
+  authors: Obidi, Awe, Vikesland, Leng, Chan, Oyagha, Akerele et al.
+  year: 2022
+  venue: Vibrational Spectroscopy
+  type: article
+  url: https://scholar.google.com/scholar?q=Vibrational+spectroscopy+and+non-parametric+analysis+for+biodegradation+evaluation%3A+The+acrylic-emulsion+paint+scenario
+  source: scholar
+  themes: []
+
+- title: Bivariate Poisson 2Sum-Lindley Distributions and the Associated BINAR (1) Processes
+  authors: Irshad, Chesneau, D'cruz, Khan & Maya
+  year: 2022
+  venue: Mathematics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Bivariate+Poisson+2Sum-Lindley+Distributions+and+the+Associated+BINAR+%281%29+Processes
+  source: scholar
+
+- title: Modeling air pollution using partially varying coefficient models with heavy tails
+  authors: Jeldes, Ibacache-Pulgar, Marchant & López-Gonzales
+  year: 2022
+  venue: Mathematics
+  type: article
+  url: https://scholar.google.com/scholar?q=Modeling+air+pollution+using+partially+varying+coefficient+models+with+heavy+tails
+  source: scholar
+  themes: []
+
+- title: Statistical modeling approach for PM10 prediction before and during confinement by COVID-19 in South Lima, Perú
+  authors: Cabello-Torres, Estela, Sánchez-Ccoyllo, Romero-Cabello et al.
+  year: 2022
+  venue: Scientific Reports
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Statistical+modeling+approach+for+PM10+prediction+before+and+during+confinement+by+COVID-19+in+South+Lima%2C+Per%C3%BA
+  source: scholar
+
+- title: Identifying customers' risk in auto insurance and calculating distorted insurance premiums
+  authors: Sepahvand, Ramandi & Mahmoudvand
+  year: 2022
+  venue: Iranian Journal of Insurance Research
+  type: article
+  url: https://scholar.google.com/scholar?q=Identifying+customers%27+risk+in+auto+insurance+and+calculating+distorted+insurance+premiums
+  source: scholar
+  show: false
+  themes: []
+
+- title: Modelling with the novel INAR (1)-PTE process
+  authors: Altun & Khan
+  year: 2022
+  venue: Methodology and Computing in Applied Probability
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Modelling+with+the+novel+INAR+%281%29-PTE+process
+  source: scholar
+
+- title: Presenting a Flexible Class of INAR(p) Models to Analyze the COVID-19 Series in Mauritius
+  authors: Youssef, Khan, Soobhug, Chutoo & Ameerudden
+  year: 2022
+  venue: International Conference on Recent Developments in Mathematics
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Presenting+a+Flexible+Class+of+INAR%28p%29+Models+to+Analyze+the+COVID-19+Series+in+Mauritius
+  source: scholar
+  show: false
+
+- title: Design and Development of UI/UX on Company Profile Web with Design Thinking Method
+  authors: Yudhanto, Susilo & Sulandari
+  year: 2022
+  venue: 2022 1st International Conference on Smart Technology, Applied Informatics ...
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=Design+and+Development+of+UI%2FUX+on+Company+Profile+Web+with+Design+Thinking+Method
+  source: scholar
+  show: false
+  themes: []
+
+- title: Design and Development SIOPIK Application
+  authors: Yudhanto, Titisari & Sulandari
+  year: 2022
+  venue: 2022 1st International Conference on Smart Technology, Applied Informatics ...
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=Design+and+Development+SIOPIK+Application
+  source: scholar
+  show: false
+  themes: []
+
+- title: Museum Virtual Reality with Design Thinking Methods
+  authors: Yudhanto, Hidayat, Purnomo & Sulandari
+  year: 2022
+  venue: 2022 1st International Conference on Smart Technology, Applied Informatics ...
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=Museum+Virtual+Reality+with+Design+Thinking+Methods
+  source: scholar
+  show: false
+  themes: []
+
+- title: Designing and Making UI/UX Designs on The Official Website with The Design Thinking Method
+  authors: Yudhanto, Pryhatyanto & Sulandari
+  year: 2022
+  venue: 2022 1st International Conference on Smart Technology, Applied Informatics ...
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=Designing+and+Making+UI%2FUX+Designs+on+The+Official+Website+with+The+Design+Thinking+Method
+  source: scholar
+  show: false
+  themes: []
+
+- title: Cross-validation for lower rank matrices containing outliers
+  authors: Arciniegas-Alarcón, García-Peña & Krzanowski
+  year: 2022
+  venue: Applied System Innovation
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Cross-validation+for+lower+rank+matrices+containing+outliers
+  source: scholar
+
+- title: A Case-Control Study of Female Breast Cancer Risk Factors in Mauritius
+  authors: Heenaye-Mamode Khan, Fauzee, Khan, Neetoo, Toorabally et al.
+  year: 2022
+  venue: Middle East Journal of Cancer
+  type: article
+  url: https://scholar.google.com/scholar?q=A+Case-Control+Study+of+Female+Breast+Cancer+Risk+Factors+in+Mauritius
+  source: scholar
+  themes: []
+
+- title: Predicting intensity function of nonhomogeneous Poisson process
+  authors: Yarmohammadi, Afshar, Mahmoudvand & Nasiri
+  year: 2022
+  venue: 'Journal of Statistical Modelling: Theory and Applications'
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Predicting+intensity+function+of+nonhomogeneous+Poisson+process
+  source: scholar
+  show: false
+
+- title: Generalized difference-based weighted mixed almost unbiased Liu estimator in semiparametric regression models
+  authors: Akdeniz, Roozbeh, Akdeniz & Khan
+  year: 2022
+  venue: Communications in Statistics-Theory and Methods
+  type: article
+  themes: [genetics]
+  url: https://scholar.google.com/scholar?q=Generalized+difference-based+weighted+mixed+almost+unbiased+Liu+estimator+in+semiparametric+regression+models
+  source: scholar
+
+- title: 'The Impacts of the Novel Coronavirus 2019 on Vulnerable Groups of Society: The Case for Mauritius'
+  authors: Soobhug, Khan & Gokulsing
+  year: 2022
+  venue: Exploring the Consequences of the COVID-19 Pandemic
+  type: chapter
+  url: https://scholar.google.com/scholar?q=The+Impacts+of+the+Novel+Coronavirus+2019+on+Vulnerable+Groups+of+Society%3A+The+Case+for+Mauritius
+  source: scholar
+  show: false
+  themes: []
+
+- title: Modeling Medical Data by Flexible Integer-Valued AR (1) Process with Zero-and-One-Inflated Geometric Innovations
+  authors: Mohammadi, Sajjadnia, Sharafi & Mamode Khan
+  year: 2022
+  venue: 'Iranian Journal of Science and Technology, Transactions A: Science'
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Modeling+Medical+Data+by+Flexible+Integer-Valued+AR+%281%29+Process+with+Zero-and-One-Inflated+Geometric+Innovations
+  source: scholar
+
+- title: The influence of the country governance environment on corporate environmental, social and governance (ESG) performance
+  authors: Mooneeapen, Abhayawansa & Mamode Khan
+  year: 2022
+  venue: Sustainability Accounting, Management and Policy Journal
+  type: article
+  url: https://scholar.google.com/scholar?q=The+influence+of+the+country+governance+environment+on+corporate+environmental%2C+social+and+governance+%28ESG%29+performance
+  source: scholar
+  themes: []
+
+- title: Spatio-Temporal dynamics of child mortality and relationship with a macroeconomic indicator in Africa
+  authors: Gayawan, Somo-Aina & Awe
+  year: 2022
+  venue: Applied Spatial Analysis and Policy
+  type: article
+  themes: [spatiotemporal]
+  url: https://scholar.google.com/scholar?q=Spatio-Temporal+dynamics+of+child+mortality+and+relationship+with+a+macroeconomic+indicator+in+Africa
+  source: scholar
+
+- title: 'Re-analyzing the SARS-CoV-2 series using an extended integer-valued time series models: A situational assessment of the COVID-19 in Mauritius'
+  authors: Soobhug, Jowaheer, Mamode Khan, Reetoo et al.
+  year: 2022
+  venue: PLoS One
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Re-analyzing+the+SARS-CoV-2+series+using+an+extended+integer-valued+time+series+models%3A+A+situational+assessment+of+the+COVID-19+in+Mauritius
+  source: scholar
+
+- title: Multiple imputation MIGAMMI algorithm
+  authors: Amoêdo, Piedade, Dias & Arciniegas-Alarcón
+  year: 2022
+  venue: Brazilian Journal of Biometrics
+  type: article
+  themes: [genetics]
+  url: https://scholar.google.com/scholar?q=Multiple+imputation+MIGAMMI+algorithm
+  source: scholar
+
+- title: Missing value imputation using least squares techniques in contaminated matrices
+  authors: García-Peña, Arciniegas-Alarcón & Krzanowski
+  year: 2022
+  venue: MethodsX
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Missing+value+imputation+using+least+squares+techniques+in+contaminated+matrices
+  source: scholar
+
+- title: 'Modeling and forecasting electricity demand and prices: A comparison of alternative approaches'
+  authors: Shah, Iftikhar & Ali
+  year: 2022
+  venue: Journal of Mathematics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Modeling+and+forecasting+electricity+demand+and+prices%3A+A+comparison+of+alternative+approaches
+  source: scholar
+
+- title: Poluição do ar e saúde respiratória
+  authors: Serpa, Reisen, Zandonade, Aranda & Solé
+  year: 2022
+  venue: Arquivos de Asma, Alergia e Imunologia
+  type: article
+  url: https://scholar.google.com/scholar?q=Polui%C3%A7%C3%A3o+do+ar+e+sa%C3%BAde+respirat%C3%B3ria
+  source: scholar
+  show: false
+  themes: []
+
+- title: Penerapan Metode Arimax Pada Peramalan Produksi Daging Sapi Di Sukoharjo
+  authors: Ardyansyah, Sulandari & Sugiyanto
+  year: 2022
+  venue: 'Pattimura Proceeding: Conference of Science and Technology'
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Penerapan+Metode+Arimax+Pada+Peramalan+Produksi+Daging+Sapi+Di+Sukoharjo
+  source: scholar
+  show: false
+
+- title: Promoting Statistical Practice and Collaboration in Developing Countries
+  authors: Awe, Love & Vance
+  year: 2022
+  venue: Taylor & Francis
+  type: book
+  url: https://scholar.google.com/scholar?q=Promoting+Statistical+Practice+and+Collaboration+in+Developing+Countries
+  source: scholar
+  show: false
+  themes: []
+
+- title: Predicting the Brexit outcome using singular spectrum analysis
+  authors: Mahmoudvand & Rodrigues
+  year: 2022
+  venue: Journal of Data Science and Modeling
+  type: article
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=Predicting+the+Brexit+outcome+using+singular+spectrum+analysis
+  source: scholar
+  show: false
+
+- title: Clustering the World Currency Exchange Rates Using Hierarchical Methods Based on Dynamic Time Warping
+  authors: Pimentel & Rodrigues
+  year: 2022
+  venue: Fluctuation and Noise Letters
+  type: article
+  themes: [forecasting, ml]
+  doi: 10.1142/s0219477522500018
+
+- title: Winter Wheat Cultivar Recommendation Based on Expected Environment Productivity
+  authors: Iwańska, Paderewski, Stępień & Rodrigues
+  year: 2021
+  venue: Agriculture
+  type: article
+  themes: [genetics]
+  doi: 10.3390/agriculture11060522
+
+- title: A Spatio-Temporal Visualization Approach of PM10 Concentration Data in Metropolitan Lima
+  authors: Encalada-Malca, Cochachi-Bustamante, Rodrigues, Salas & López-Gonzales
+  year: 2021
+  venue: Atmosphere
+  type: article
+  themes: [forecasting, spatiotemporal]
+  doi: 10.3390/atmos12050609
+
+- title: An analysis of simulated yield data for pepper shows how genotype × environment interaction in yield can be understood in terms of yield components and their QTLs
+  authors: Rodrigues, Heuvelink, Marcelis, Chapman & van Eeuwijk
+  year: 2021
+  venue: Crop Science
+  type: article
+  themes: [genetics]
+  doi: 10.1002/csc2.20476
+
+- title: 'The three Eras of the NBA regular seasons: Historical trend and success factors'
+  authors: Silva & Rodrigues
+  year: 2021
+  venue: Journal of Sports Analytics
+  type: article
+  themes: [sports]
+  doi: 10.3233/jsa-200525
+
+- title: Air quality assessment and pollution forecasting using artificial neural networks in Metropolitan Lima-Peru
+  authors: Cordova, Portocarrero, Salas, Torres, Rodrigues & López-Gonzales
+  year: 2021
+  venue: Scientific Reports
+  type: article
+  themes: [forecasting, ml, deeplearning]
+
+- title: 'Detection of crossover points in detrended fluctuation analysis: An application to EEG signals of patients with epilepsy'
+  authors: Mesquita, Oliveira Filho & Rodrigues
+  year: 2021
+  venue: Bioinformatics
+  type: article
+  themes: [forecasting]
+  doi: 10.1093/bioinformatics/btaa955
+
+- title: 'Learning time acceleration in support vector regression: a case study in educational data mining'
+  authors: Pimentel, Ospina & Ara
+  year: 2021
+  venue: Stats
+  type: article
+  themes: [ml, bigdata]
+
+- title: 'Floristic diversity versus utilization value of selected semi-natural Central-European grassland communities: A study from Poland'
+  authors: Sienkiewicz-Paderewska, Paderewski, Klarzyńska, Wolański et al.
+  year: 2021
+  venue: Ecological Indicators
+  type: article
+  url: https://scholar.google.com/scholar?q=Floristic+diversity+versus+utilization+value+of+selected+semi-natural+Central-European+grassland+communities%3A+A+study+from+Poland
+  source: scholar
+  themes: []
+
+- title: Functional singular spectrum analysis
+  authors: Haghbin, Najibi, Mahmoudvand, Trinka & Maadooliat
+  year: 2021
+  venue: Stat
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Functional+singular+spectrum+analysis
+  source: scholar
+
+- title: A high-dimensional counterpart for the ridge estimator in multicollinear situations
+  authors: Arashi, Norouzirad, Roozbeh & Khan
+  year: 2021
+  venue: Mathematics
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=A+high-dimensional+counterpart+for+the+ridge+estimator+in+multicollinear+situations
+  source: scholar
+
+- title: A Comparative Study on Supplementary Pension in Selected Countries
+  authors: Mahmoudvand
+  year: 2021
+  venue: Social Security Journal
+  type: article
+  url: https://scholar.google.com/scholar?q=A+Comparative+Study+on+Supplementary+Pension+in+Selected+Countries
+  source: scholar
+  show: false
+  themes: []
+
+- title: Comparison of Box Jenkins and Autoregressive High Order Fuzzy on Average Air Humidity Forecasting at I Gusti Ngurah Rai Airport
+  authors: Kayyisa, Sulandari & Slamet
+  year: 2021
+  venue: IndoMS International Conference on Mathematics and Its Application (IICMA 2021)
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Comparison+of+Box+Jenkins+and+Autoregressive+High+Order+Fuzzy+on+Average+Air+Humidity+Forecasting+at+I+Gusti+Ngurah+Rai+Airport
+  source: scholar
+  show: false
+
+- title: Estimation in partial linear model with spline modal function
+  authors: Kazemi, Shahsavani, Arashi & Rodrigues
+  year: 2021
+  venue: Communications in Statistics-Simulation and Computation
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Estimation+in+partial+linear+model+with+spline+modal+function
+  source: scholar
+
+- title: The application of singular spectrum analysis method in forecasting the number of foreign tourists visit to Special Capital Region of Jakarta
+  authors: Sodiqin & Sulandari
+  year: 2021
+  venue: Jurnal Riset dan Aplikasi Matematika (JRAM)
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=The+application+of+singular+spectrum+analysis+method+in+forecasting+the+number+of+foreign+tourists+visit+to+Special+Capital+Region+of+Jakarta
+  source: scholar
+  show: false
+
+- title: 'Generalized additive model for count time series: An application to quantify the impact of air pollutants on human health'
+  authors: Camara, Franco, Reisen & Bondon
+  year: 2021
+  venue: Pesquisa Operacional
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Generalized+additive+model+for+count+time+series%3A+An+application+to+quantify+the+impact+of+air+pollutants+on+human+health
+  source: scholar
+
+- title: Techniques for robust imputation in incomplete two-way tables
+  authors: Arciniegas-Alarcón, García-Peña, Rengifo & Krzanowski
+  year: 2021
+  venue: Applied System Innovation
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Techniques+for+robust+imputation+in+incomplete+two-way+tables
+  source: scholar
+
+- title: Time-varying Predictors of Non-oil Export Volatility in Nigeria
+  authors: Awe, Adepoju, Aromolaran, Oladosun, Azuh & Okorie
+  year: 2021
+  venue: African Journal of Business & Economic Research
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Time-varying+Predictors+of+Non-oil+Export+Volatility+in+Nigeria
+  source: scholar
+
+- title: 'Missing-value imputation using the robust singular-value decomposition: Proposals and numerical evaluation'
+  authors: García-Peña, Arciniegas-Alarcón, Krzanowski & Duarte
+  year: 2021
+  venue: Crop Science
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Missing-value+imputation+using+the+robust+singular-value+decomposition%3A+Proposals+and+numerical+evaluation
+  source: scholar
+
+- title: Deconstruction of annoyance due to air pollution by multiple correspondence analyses
+  authors: Machado, Santos, Frere, Chagnon, Reisen, Bondon et al.
+  year: 2021
+  venue: Environmental Science and Pollution Research
+  type: article
+  url: https://scholar.google.com/scholar?q=Deconstruction+of+annoyance+due+to+air+pollution+by+multiple+correspondence+analyses
+  source: scholar
+  themes: []
+
+- title: 'Exponential Smoothing on Modeling and Forecasting Multiple Seasonal Time Series: An Overview'
+  authors: Sulandari, Suhartono, Subanar & Rodrigues
+  year: 2021
+  venue: Fluctuation and Noise Letters
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Exponential+Smoothing+on+Modeling+and+Forecasting+Multiple+Seasonal+Time+Series%3A+An+Overview
+  source: scholar
+
+- title: A periodic and seasonal statistical model for non-negative integer-valued time series with an application to dispensed medications in respiratory diseases
+  authors: Prezotti Filho, Reisen, Bondon, Ispány, Melo & Serpa
+  year: 2021
+  venue: Applied Mathematical Modelling
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+periodic+and+seasonal+statistical+model+for+non-negative+integer-valued+time+series+with+an+application+to+dispensed+medications+in+respiratory+diseases
+  source: scholar
+
+- title: Structuring Genotype X Environment Interaction by Regression Techniques
+  authors: Pereira, Rodrigues, Mejza, Mejza & Mexia
+  year: 2021
+  venue: Recent Progress in Plant and Soil Research Vol.
+  type: chapter
+  themes: [genetics]
+  url: https://scholar.google.com/scholar?q=Structuring+Genotype+X+Environment+Interaction+by+Regression+Techniques
+  source: scholar
+  show: false
+
+- title: A new family of skewed distributions with application to some daily closing prices
+  authors: Bakouch, Salinas, Mamode Khan & Chesneau
+  year: 2021
+  venue: Computational and Mathematical Methods
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=A+new+family+of+skewed+distributions+with+application+to+some+daily+closing+prices
+  source: scholar
+
+- title: The unilateral spatial autoregressive process for the regular lattice two-dimensional spatial discrete data
+  authors: Chutoo, Karlis, Khan & Jowaheer
+  year: 2021
+  venue: SORT
+  type: article
+  themes: [forecasting, spatiotemporal]
+  url: https://scholar.google.com/scholar?q=The+unilateral+spatial+autoregressive+process+for+the+regular+lattice+two-dimensional+spatial+discrete+data
+  source: scholar
+
+- title: Peramalan jumlah kedatangan wisatawan mancanegara ke Bali menggunakan metode hibrida SSA-WFTS
+  authors: Clarissa, Sulandari & Respatiwulan
+  year: 2021
+  venue: Jurnal Ilmiah Matematika
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Peramalan+jumlah+kedatangan+wisatawan+mancanegara+ke+Bali+menggunakan+metode+hibrida+SSA-WFTS
+  source: scholar
+  show: false
+
+- title: 'Insights on the trend of the novel coronavirus 2019 series in some small Island developing states: a thinning-based modelling approach'
+  authors: Khan, Bakouch, Soobhug & Scotto
+  year: 2021
+  venue: Alexandria Engineering Journal
+  type: article
+  url: https://scholar.google.com/scholar?q=Insights+on+the+trend+of+the+novel+coronavirus+2019+series+in+some+small+Island+developing+states%3A+a+thinning-based+modelling+approach
+  source: scholar
+  themes: []
+
+- title: 'Artificial intelligence approach for analyzing anaemia prevalence in children and adolescents in BRICS countries: a review'
+  authors: Dukhi, Sewpaul, Sekgala & Awe
+  year: 2021
+  venue: Current Research in Nutrition and Food Science
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Artificial+intelligence+approach+for+analyzing+anaemia+prevalence+in+children+and+adolescents+in+BRICS+countries%3A+a+review
+  source: scholar
+
+- title: Urbanisation and globalised environmental discourse do not help to protect the bio-cultural legacy of rural landscapes
+  authors: Bobiec, Paderewski & Gajdek
+  year: 2021
+  venue: Landscape and Urban Planning
+  type: article
+  url: https://scholar.google.com/scholar?q=Urbanisation+and+globalised+environmental+discourse+do+not+help+to+protect+the+bio-cultural+legacy+of+rural+landscapes
+  source: scholar
+  themes: []
+
+- title: 'Naive statistical analyses for COVID-19: Application to data from Brazil and Italy'
+  authors: Pereira, Nakamura & Rodrigues
+  year: 2021
+  venue: Brazilian Journal of Biometrics
+  type: article
+  themes: []
+  doi: 10.28951/rbb.v39i1.515
+
+- title: Peramalan curah hujan bulanan di Pos Hujan Jatisrono dengan metode singular spectrum analysis (SSA)
+  authors: Utami, Sulandari & Handajani
+  year: 2021
+  venue: Prosiding SNAST
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Peramalan+curah+hujan+bulanan+di+Pos+Hujan+Jatisrono+dengan+metode+singular+spectrum+analysis+%28SSA%29
+  source: scholar
+  show: false
+
+- title: M-regression spectral estimator for periodic ARMA models. An empirical investigation
+  authors: Sarnaglia, Reisen, Bondon & Lévy-Leduc
+  year: 2021
+  venue: Stochastic Environmental Research and Risk Assessment
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=M-regression+spectral+estimator+for+periodic+ARMA+models.+An+empirical+investigation
+  source: scholar
+
+- title: Early detection of the financial crisis in Indonesia, Thailand, and South Korea based on real exchange rates
+  authors: Ratnasari, Sugiyanto & Sulandari
+  year: 2021
+  venue: 'Journal of Physics: Conference Series'
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Early+detection+of+the+financial+crisis+in+Indonesia%2C+Thailand%2C+and+South+Korea+based+on+real+exchange+rates
+  source: scholar
+  show: false
+
+- title: The importance of livestock grazing at woodland-grassland interface in the conservation of rich oakwood plant communities in temperate Europe
+  authors: Wolański, Bobiec, Ortyl, Makuch-Pietraś, Czarnota, Ziobro et al.
+  year: 2021
+  venue: Biodiversity and Conservation
+  type: article
+  url: https://scholar.google.com/scholar?q=The+importance+of+livestock+grazing+at+woodland-grassland+interface+in+the+conservation+of+rich+oakwood+plant+communities+in+temperate+Europe
+  source: scholar
+  themes: []
+
+- title: Application of linear and nonlinear seasonal autoregressive based methods for forecasting Grojogan Sewu tourism demand
+  authors: Sulandari, Subanti, Slamet, Sugiyanto, Zukhronah & Susanto
+  year: 2021
+  venue: AIP Conference Proceedings
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Application+of+linear+and+nonlinear+seasonal+autoregressive+based+methods+for+forecasting+Grojogan+Sewu+tourism+demand
+  source: scholar
+  show: false
+
+- title: The determinant of entrepreneurial work for elderly in Indonesia
+  authors: Subanti, Hakim & Sulandari
+  year: 2021
+  venue: AIP Conference Proceedings
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=The+determinant+of+entrepreneurial+work+for+elderly+in+Indonesia
+  source: scholar
+  show: false
+  themes: []
+
+- title: A comparison forecasting methods for trend and seasonal Indonesia tourist arrivals time series
+  authors: Subanar & Sulandari
+  year: 2021
+  venue: AIP Conference Proceedings
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+comparison+forecasting+methods+for+trend+and+seasonal+Indonesia+tourist+arrivals+time+series
+  source: scholar
+  show: false
+
+- title: Approximate controllability of non-autonomous mixed boundary control systems
+  authors: Sutrima, Mardiyana, Respatiwulan, Sulandari & Yunianto
+  year: 2021
+  venue: AIP Conference Proceedings
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=Approximate+controllability+of+non-autonomous+mixed+boundary+control+systems
+  source: scholar
+  show: false
+  themes: []
+
+- title: 'A new approach to model the counts of earthquakes: INARPQX (1) process'
+  authors: Altun, Bhati & Khan
+  year: 2021
+  venue: SN Applied Sciences
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+new+approach+to+model+the+counts+of+earthquakes%3A+INARPQX+%281%29+process
+  source: scholar
+
+- title: Spectral analysis of soil temperature and their coincidence with air temperature in Iran
+  authors: Khoshhal Jahromi, Sabziparvar & Mahmoudvand
+  year: 2021
+  venue: Environmental Monitoring and Assessment
+  type: article
+  url: https://scholar.google.com/scholar?q=Spectral+analysis+of+soil+temperature+and+their+coincidence+with+air+temperature+in+Iran
+  source: scholar
+  themes: []
+
+- title: Annual Soil Temperature Analysis in Iran Using Singular Spectrum
+  authors: Sabziparvar, Khoshhal Jahromi & Mahmoudvand
+  year: 2021
+  venue: Iranian Journal of Soil and Water Research
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Annual+Soil+Temperature+Analysis+in+Iran+Using+Singular+Spectrum
+  source: scholar
+  show: false
+
+- title: Mixing properties of integer-valued GARCH processes
+  authors: Doukhan, Mamode Khan & Neumann
+  year: 2021
+  venue: ALEA. Latin American Journal of Probability & Mathematical Statistics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Mixing+properties+of+integer-valued+GARCH+processes
+  source: scholar
+
+- title: Penerapan metode auto singular spectrum analysis pada peramalan data indeks harga saham gabungan di Indonesia
+  authors: Chrisantama, Sulandari & Sugiyanto
+  year: 2021
+  venue: 'Pattimura Proceeding: Conference of Science and Technology'
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Penerapan+metode+auto+singular+spectrum+analysis+pada+peramalan+data+indeks+harga+saham+gabungan+di+Indonesia
+  source: scholar
+  show: false
+
+- title: 'Comparative analysis of economic growth in Nigeria and Kenya: A fractional integration approach'
+  authors: Awe, Mudida & Gil-Alana
+  year: 2021
+  venue: International Journal of Finance & Economics
+  type: article
+  url: https://scholar.google.com/scholar?q=Comparative+analysis+of+economic+growth+in+Nigeria+and+Kenya%3A+A+fractional+integration+approach
+  source: scholar
+  themes: []
+
+- title: 'Anaemia in children and adolescents: a bibliometric analysis of BRICS countries (1990–2020)'
+  authors: Awe, Dogbey, Sewpaul, Sekgala & Dukhi
+  year: 2021
+  venue: International Journal of Environmental Research and Public Health
+  type: article
+  url: https://scholar.google.com/scholar?q=Anaemia+in+children+and+adolescents%3A+a+bibliometric+analysis+of+BRICS+countries+%281990%E2%80%932020%29
+  source: scholar
+  themes: []
+
+- title: A comparative time series analysis of crude mortality rate in the BRICS countries
+  authors: Oderinde, Ayeni, Sanusi & Awe
+  year: 2021
+  venue: BRICS Journal of Economics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+comparative+time+series+analysis+of+crude+mortality+rate+in+the+BRICS+countries
+  source: scholar
+
+- title: 'Fractional integration analysis of precipitation dynamics: empirical insights from Nigeria'
+  authors: Awe & Gil-Alana
+  year: 2021
+  venue: 'Tellus A: Dynamic Meteorology and Oceanography'
+  type: article
+  url: https://scholar.google.com/scholar?q=Fractional+integration+analysis+of+precipitation+dynamics%3A+empirical+insights+from+Nigeria
+  source: scholar
+  themes: []
+
+- title: Diversity of segetal flora in Salix viminalis L. crops established on former arable and fallow lands in Central Poland
+  authors: Janicka, Kutkowska & Paderewski
+  year: 2021
+  venue: Agriculture
+  type: article
+  url: https://scholar.google.com/scholar?q=Diversity+of+segetal+flora+in+Salix+viminalis+L.+crops+established+on+former+arable+and+fallow+lands+in+Central+Poland
+  source: scholar
+  themes: []
+
+- title: Model Variasi Kalender pada Regresi Runtun Waktu untuk Peramalan Jumlah Pengunjung Grojogan Sewu
+  authors: Zukhronah, Sulandari, Slamet, Sugiyanto & Susanto
+  year: 2021
+  venue: Indonesian Journal of Applied Statistics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Model+Variasi+Kalender+pada+Regresi+Runtun+Waktu+untuk+Peramalan+Jumlah+Pengunjung+Grojogan+Sewu
+  source: scholar
+  show: false
+
+- title: Profile of tourist visits in Sangiran Site Area, Sragen Regency
+  authors: Subanti, Slamet, Sulandari, Zukhronah, Sugiyanto & Susanto
+  year: 2021
+  venue: Journal of Mathematics and Mathematics Education
+  type: article
+  url: https://scholar.google.com/scholar?q=Profile+of+tourist+visits+in+Sangiran+Site+Area%2C+Sragen+Regency
+  source: scholar
+  show: false
+  themes: []
+
+- title: Implementing the RECONAC Marketing Strategy for the Interaction and Brand Adoption of Peruvian University Students
+  authors: Sánchez-Garcés, Soria, Turpo-Chaparro, Avila-George et al.
+  year: 2021
+  venue: Applied Sciences
+  type: article
+  url: https://scholar.google.com/scholar?q=Implementing+the+RECONAC+Marketing+Strategy+for+the+Interaction+and+Brand+Adoption+of+Peruvian+University+Students
+  source: scholar
+  themes: []
+
+- title: Exploratory Analysis of Fundamental Spiritual Support Factors to a Positive Attitude in Patients with COVID-19 Using Natural-Language Processing Algorithms
+  authors: Sánchez-Garcés, López-Gonzales, Palacio-Farfán et al.
+  year: 2021
+  venue: Applied Sciences
+  type: article
+  themes: [ml]
+  url: https://scholar.google.com/scholar?q=Exploratory+Analysis+of+Fundamental+Spiritual+Support+Factors+to+a+Positive+Attitude+in+Patients+with+COVID-19+Using+Natural-Language+Processing+Algorithms
+  source: scholar
+
+- title: Identification for partially linear regression model with autoregressive errors
+  authors: Kazemi, Shahsvani, Arashi & Rodrigues
+  year: 2021
+  venue: Journal of Statistical Computation and Simulation
+  type: article
+  themes: [forecasting]
+  doi: 10.1080/00949655.2020.1857763
+
+- title: Prediction intervals for the vector singular spectrum analysis forecasting algorithm in a median-based singular spectrum analysis
+  authors: Mahmoudvand & Rodrigues
+  year: 2021
+  venue: Computational and Mathematical Methods
+  type: article
+  themes: [forecasting]
+  doi: 10.1002/cmm4.1080
+
+- title: Simulated data from a genotype-to-phenotype crop growth model for pepper
+  authors: Rodrigues
+  year: 2021
+  venue: Data in Brief
+  type: article
+  themes: [genetics]
+  doi: 10.1016/j.dib.2021.107119
+
+- title: 'The usefulness of robust multivariate methods: A case study with the menu items of a fast food restaurant chain'
+  authors: Rodrigues, Almeida & Mustafa
+  year: 2020
+  venue: Ciência e Natura
+  type: article
+  themes: []
+  doi: 10.5902/2179460x39892
+  show: false
+
+- title: 'Non-Negative Time Series Reconstruction via Singular Spectrum Analysis: A Case Study of Precipitation Dynamics in Nigeria'
+  authors: Awe, Mahmoudvand & Rodrigues
+  year: 2020
+  venue: Fluctuation and Noise Letters
+  type: article
+  themes: [forecasting]
+  doi: 10.1142/s0219477520500455
+
+- title: Modelling the Behaviour of Currency Exchange Rates with Singular Spectrum Analysis and Artificial Neural Networks
+  authors: Rodrigues, Awe, Pimentel & Mahmoudvand
+  year: 2020
+  venue: Stats
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  doi: 10.3390/stats3020012
+
+- title: 'Adaptation of Winter Wheat Cultivars to Different Environments: A Case Study in Poland'
+  authors: Iwańska, Paderewski, Stępień & Rodrigues
+  year: 2020
+  venue: Agronomy
+  type: article
+  themes: [genetics]
+  doi: 10.3390/agronomy10050632
+
+- title: The Decomposition and Forecasting of Mutual Investment Funds Using Singular Spectrum Analysis
+  authors: Rodrigues, Pimentel, Messala & Kazemi
+  year: 2020
+  venue: Entropy
+  type: article
+  themes: [forecasting]
+  doi: 10.3390/e22010083
+
+- title: Indonesian electricity load forecasting using singular spectrum analysis, fuzzy systems and neural networks
+  authors: Sulandari, Subanar, Lee & Rodrigues
+  year: 2020
+  venue: Energy
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  doi: 10.1016/j.energy.2019.116408
+
+- title: 'Convolutional support vector models: Prediction of coronavirus disease using chest x-rays'
+  authors: Maia, Pimentel, Pereira, Gondim, Barreto & Ara
+  year: 2020
+  venue: Information
+  type: article
+  themes: [ml, deeplearning]
+
+- title: 'Viabilidade do uso da Função Discriminante de Fisher: comparação com a MANOVA'
+  authors: Campos, Morais & Paixão
+  year: 2020
+  venue: Brazilian Journal of Biometrics
+  type: article
+  themes: []
+
+- title: 'Mobile application as a learning aid for nurses and nursing students to identify and care for stroke patients: Pretest and posttest results'
+  authors: Baccin, Dal Sasso, Paixão & de Sousa
+  year: 2020
+  venue: 'CIN: Computers, Informatics, Nursing'
+  type: article
+  themes: [ml]
+
+- title: Growth and yield of carrot inoculated with Bacillus subtilis and Pseudomonas fluorescens
+  authors: França, Borcioni, Paixão, Araújo, Campos & Cruz
+  year: 2020
+  venue: Revista Colombiana de Ciencias Hortícolas
+  type: article
+  themes: []
+
+- title: Peramalan nilai tukar rupiah terhadap dolar Amerika Serikat menggunakan singular spectrum analysis
+  authors: Al Anshory, Sulandari & Susanti
+  year: 2020
+  venue: Seminar Nasional Pendidikan dan Ilmu Matematika (SENANDIKA)
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Peramalan+nilai+tukar+rupiah+terhadap+dolar+Amerika+Serikat+menggunakan+singular+spectrum+analysis
+  source: scholar
+  show: false
+
+- title: The characteristics of Salix viminalis L. crop flora established on soils with different phosphorus contents
+  authors: Kutkowska, Janicka & Paderewski
+  year: 2020
+  venue: Soil Science Annual
+  type: article
+  url: https://scholar.google.com/scholar?q=The+characteristics+of+Salix+viminalis+L.+crop+flora+established+on+soils+with+different+phosphorus+contents
+  source: scholar
+  themes: []
+
+- title: Aplikasi Fuzzy Pada Pemodelan Runtun Waktu
+  authors: Sulandari & Yudhanto
+  year: 2020
+  venue: Khazanah Intelektual
+  type: book
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Aplikasi+Fuzzy+Pada+Pemodelan+Runtun+Waktu
+  source: scholar
+  show: false
+
+- title: An overview of the systemic risk measures
+  authors: Basilio, Oliveira & Mahmoudvand
+  year: 2020
+  venue: AIP Conference Proceedings
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=An+overview+of+the+systemic+risk+measures
+  source: scholar
+  show: false
+  themes: []
+
+- title: Modeling road traffic accidents in Mauritius using clustered longitudinal COM-Poisson with gamma random effects
+  authors: Khan, Soobhug & Jannoo
+  year: 2020
+  venue: 'Communications in Statistics: Case Studies, Data Analysis and Applications'
+  type: article
+  themes: [forecasting, ml]
+  url: https://scholar.google.com/scholar?q=Modeling+road+traffic+accidents+in+Mauritius+using+clustered+longitudinal+COM-Poisson+with+gamma+random+effects
+  source: scholar
+
+- title: A Novel Approach for Stock Price Modeling based on Fractional Integration Analysis
+  authors: Adarabioyo, Awe, Agunloye & Gil-Alana
+  year: 2020
+  venue: Solid State Technology
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+Novel+Approach+for+Stock+Price+Modeling+based+on+Fractional+Integration+Analysis
+  source: scholar
+  show: false
+
+- title: SSA-based hybrid forecasting models and applications
+  authors: Sulandari, Subanar, Suhartono, Utami, Lee & Rodrigues
+  year: 2020
+  venue: Bulletin of Electrical Engineering and Informatics
+  type: article
+  themes: [forecasting]
+  doi: 10.11591/eei.v9i5.1950
+
+- title: A systematic review of the application of maturity models in universities
+  authors: Tocto-Cano, Paz Collado, López-Gonzales & Turpo-Chaparro
+  year: 2020
+  venue: Information
+  type: article
+  url: https://scholar.google.com/scholar?q=A+systematic+review+of+the+application+of+maturity+models+in+universities
+  source: scholar
+  themes: []
+
+- title: Association between the incidence of acute respiratory diseases in children and ambient concentrations of SO2, PM10 and chemical elements in fine particles
+  authors: Nascimento, Santos, Mill, de Almeida Albuquerque et al.
+  year: 2020
+  venue: Environmental Research
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Association+between+the+incidence+of+acute+respiratory+diseases+in+children+and+ambient+concentrations+of+SO2%2C+PM10+and+chemical+elements+in+fine+particles
+  source: scholar
+
+- title: Fen grassland vegetation under different land uses (Biebrza National Park, Poland)
+  authors: Sienkiewicz-Paderewska, Paderewski, Suwara & Kwasowski
+  year: 2020
+  venue: Global Ecology and Conservation
+  type: article
+  url: https://scholar.google.com/scholar?q=Fen+grassland+vegetation+under+different+land+uses+%28Biebrza+National+Park%2C+Poland%29
+  source: scholar
+  themes: []
+
+- title: New multiple imputation methods for genotype-by-environment data that combine singular value decomposition and Jackknife resampling or weighting schemes
+  authors: Arciniegas-Alarcón, García-Peña & Rodrigues
+  year: 2020
+  venue: Computers and Electronics in Agriculture
+  type: article
+  themes: [genetics]
+  doi: 10.1016/j.compag.2020.105617
+
+- title: Diversity of vascular flora accompanying Salix viminalis L. crops depending on soil conditions
+  authors: Janicka, Kutkowska & Paderewski
+  year: 2020
+  venue: Global Ecology and Conservation
+  type: article
+  url: https://scholar.google.com/scholar?q=Diversity+of+vascular+flora+accompanying+Salix+viminalis+L.+crops+depending+on+soil+conditions
+  source: scholar
+  themes: []
+
+- title: Bayesian estimation of time-varying parameters in dynamic state space models in the presence of discounted evolution variance
+  authors: Awe & Adepoju
+  year: 2020
+  venue: Journal of the Nigerian Mathematical Society
+  type: article
+  url: https://scholar.google.com/scholar?q=Bayesian+estimation+of+time-varying+parameters+in+dynamic+state+space+models+in+the+presence+of+discounted+evolution+variance
+  source: scholar
+  show: false
+  themes: []
+
+- title: Principal component analysis with autocorrelated data
+  authors: Zamprogno, Reisen, Bondon, Aranda Cotta & Reis Jr
+  year: 2020
+  venue: Journal of Statistical Computation and Simulation
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Principal+component+analysis+with+autocorrelated+data
+  source: scholar
+
+- title: Identification of redundant air quality monitoring stations using robust principal component analysis
+  authors: Cotta, Reisen, Bondon & Filho
+  year: 2020
+  venue: Environmental Modeling & Assessment
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Identification+of+redundant+air+quality+monitoring+stations+using+robust+principal+component+analysis
+  source: scholar
+
+- title: Studying the trend of the novel coronavirus series in Mauritius and its implications
+  authors: Mamode Khan, Soobhug & Heenaye-Mamode Khan
+  year: 2020
+  venue: PLoS One
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Studying+the+trend+of+the+novel+coronavirus+series+in+Mauritius+and+its+implications
+  source: scholar
+
+- title: 'BINMA (1) model with COM-Poisson innovations: Estimation and application'
+  authors: Sunecher, Mamode Khan & Jowaheer
+  year: 2020
+  venue: Communications in Statistics-Simulation and Computation
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=BINMA+%281%29+model+with+COM-Poisson+innovations%3A+Estimation+and+application
+  source: scholar
+
+- title: Modeling and forecasting medium-term electricity consumption using component estimation technique
+  authors: Shah, Iftikhar & Ali
+  year: 2020
+  venue: Forecasting
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Modeling+and+forecasting+medium-term+electricity+consumption+using+component+estimation+technique
+  source: scholar
+
+- title: Air quality biomonitoring of trace elements in the metropolitan area of Huancayo, Peru using transplanted Tillandsia capillaris as a biomonitor
+  authors: ARHDELA Cruz, Ayuque, RWHDELA Cruz, López-Gonzales et al.
+  year: 2020
+  venue: Anais da Academia Brasileira de Ciências
+  type: article
+  url: https://scholar.google.com/scholar?q=Air+quality+biomonitoring+of+trace+elements+in+the+metropolitan+area+of+Huancayo%2C+Peru+using+transplanted+Tillandsia+capillaris+as+a+biomonitor
+  source: scholar
+  themes: []
+
+- title: Forecasting of Jabodetabek train passengers using singular spectrum analysis and Holt-Winters methods
+  authors: Safitri, Utami & Sulandari
+  year: 2020
+  venue: 'Journal of Physics: Conference Series'
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Forecasting+of+Jabodetabek+train+passengers+using+singular+spectrum+analysis+and+Holt-Winters+methods
+  source: scholar
+  show: false
+
+- title: Change-point detection in CO2 emission-energy consumption nexus using a recursive Bayesian estimation approach
+  authors: Awe & Adepoju
+  year: 2020
+  venue: Statistics in Transition new series
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Change-point+detection+in+CO2+emission-energy+consumption+nexus+using+a+recursive+Bayesian+estimation+approach
+  source: scholar
+
+- title: An alternative algorithm for ARIMA model selection
+  authors: Awe, Okeyinka & Fatokun
+  year: 2020
+  venue: 2020 International Conference in Mathematics, Computer Engineering and ...
+  type: proceedings
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=An+alternative+algorithm+for+ARIMA+model+selection
+  source: scholar
+  show: false
+
+- title: Application of Bayesian tobit regression to global radiation
+  authors: Adarabioyo & Awe
+  year: 2020
+  venue: 2020 International Conference in Mathematics, Computer Engineering and ...
+  type: proceedings
+  url: https://scholar.google.com/scholar?q=Application+of+Bayesian+tobit+regression+to+global+radiation
+  source: scholar
+  show: false
+  themes: []
+
+- title: Multivariate analysis on perceived annoyance caused by air pollution and their determinants
+  authors: Machado, Santana, Reisen, Santos & Bondon
+  year: 2020
+  venue: International Conference on Air Quality-Science and Application
+  type: proceedings
+  themes: []
+  url: https://scholar.google.com/scholar?q=Multivariate+analysis+on+perceived+annoyance+caused+by+air+pollution+and+their+determinants
+  source: scholar
+  show: false
+
+- title: The family of the bivariate integer-valued autoregressive process (BINAR (1)) with Poisson–Lindley (PL) innovations
+  authors: Khan, Oncel Cekim & Ozel
+  year: 2020
+  venue: Journal of Statistical Computation and Simulation
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=The+family+of+the+bivariate+integer-valued+autoregressive+process+%28BINAR+%281%29%29+with+Poisson%E2%80%93Lindley+%28PL%29+innovations
+  source: scholar
+
+- title: A new approach for the vector forecast algorithm in singular spectrum analysis
+  authors: Rodrigues & Mahmoudvand
+  year: 2020
+  venue: Communications in Statistics-Simulation and Computation
+  type: article
+  themes: [forecasting]
+  doi: 10.1080/03610918.2019.1664578
+
+- title: 'A non-stationary bivariate INAR (1) process with a simple cross-dependence: Estimation with some properties'
+  authors: Bakouch, Sunecher, Mamode Khan & Jowaheer
+  year: 2020
+  venue: Australian & New Zealand Journal of Statistics
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+non-stationary+bivariate+INAR+%281%29+process+with+a+simple+cross-dependence%3A+Estimation+with+some+properties
+  source: scholar
+
+- title: Use of multivariate time series techniques to estimate the impact of particulate matter on the perceived annoyance
+  authors: Machado, Reisen, Santos, Júnior, Frere, Bondon et al.
+  year: 2020
+  venue: Atmospheric Environment
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=Use+of+multivariate+time+series+techniques+to+estimate+the+impact+of+particulate+matter+on+the+perceived+annoyance
+  source: scholar
+
+- title: Empirical study of robust estimation methods for PAR models with application to the air quality area
+  authors: Solci, Anselmo Reisen, Queiroz Sarnaglia & Bondon
+  year: 2020
+  venue: Communications in Statistics-Theory and Methods
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Empirical+study+of+robust+estimation+methods+for+PAR+models+with+application+to+the+air+quality+area
+  source: scholar
+
+- title: 'Imputation using the singular-value decomposition: Variants of existing methods, proposed and assessed'
+  authors: Arciniegas-Alarcón, García-Peña & Krzanowski
+  year: 2020
+  venue: International Journal of Innovative Computing, Information and Control
+  type: article
+  themes: []
+  url: https://scholar.google.com/scholar?q=Imputation+using+the+singular-value+decomposition%3A+Variants+of+existing+methods%2C+proposed+and+assessed
+  source: scholar
+
+- title: ¿Qué tan válidas y confiables son las interpretaciones derivadas del Florida Patient Acceptance Survey en español?
+  authors: Carranza Esteban, López-Gonzales & Caycho-Rodríguez
+  year: 2020
+  venue: Revista Colombiana de Cardiología
+  type: article
+  url: https://scholar.google.com/scholar?q=%C2%BFQu%C3%A9+tan+v%C3%A1lidas+y+confiables+son+las+interpretaciones+derivadas+del+Florida+Patient+Acceptance+Survey+en+espa%C3%B1ol%3F
+  source: scholar
+  themes: []
+
+- title: Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks
+  authors: Sulandari, Subanar, Lee & Rodrigues
+  year: 2020
+  venue: MethodsX
+  type: article
+  themes: [forecasting, ml, deeplearning]
+  doi: 10.1016/j.mex.2020.101015
+
+- title: A review of INMA integer-valued model class, application and further development
+  authors: Quoreshi, Uddin & Khan
+  year: 2020
+  venue: Filomat
+  type: article
+  themes: [forecasting]
+  url: https://scholar.google.com/scholar?q=A+review+of+INMA+integer-valued+model+class%2C+application+and+further+development
+  source: scholar
+
+- title: 'Regeneration of Araucaria angustifolia in pine plantations in the South of Brazil: a silvicultural approach'
+  authors: Huss, Dobner Jr, Paixão, Caten & Siminski
+  year: 2020
+  venue: Scientia Forestalis
+  type: article
+  url: https://scholar.google.com/scholar?q=Regeneration+of+Araucaria+angustifolia+in+pine+plantations+in+the+South+of+Brazil%3A+a+silvicultural+approach
+  source: scholar
+  themes: []
+
+- title: The spatio-temporal epidemic dynamics of COVID-19 outbreak in Africa
+  authors: Gayawan, Awe, Oseni, Uzochukwu, Adekunle, Samuel et al.
+  year: 2020
+  venue: Epidemiology & Infection
+  type: article
+  themes: [spatiotemporal]
+  url: https://scholar.google.com/scholar?q=The+spatio-temporal+epidemic+dynamics+of+COVID-19+outbreak+in+Africa
+  source: scholar
+
+- title: Effect of high pig slurry doses on yields and ionic balance of white mustard
+  authors: Kwasowski, Brogowski & Paderewski
+  year: 2020
+  venue: Journal of Elementology
+  type: article
+  url: https://scholar.google.com/scholar?q=Effect+of+high+pig+slurry+doses+on+yields+and+ionic+balance+of+white+mustard
+  source: scholar
+  themes: []
+
+- title: Simulation of the Energy Efficiency Auction Prices via the Markov Chain Monte Carlo Method
+  authors: López-Gonzales, Castro Souza, Leite Coelho da Silva et al.
+  year: 2020
+  venue: Energies
+  type: article
+  url: https://scholar.google.com/scholar?q=Simulation+of+the+Energy+Efficiency+Auction+Prices+via+the+Markov+Chain+Monte+Carlo+Method
+  source: scholar
+  themes: []

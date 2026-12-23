@@ -1,0 +1,10 @@
+---
+title: "SaLLy no LinStat 2026 e no COMPSTAT 2026"
+date: 2026-08-28
+description: "Trabalhos de membros do SaLLy em dois congressos internacionais de estatística na Europa."
+categories: [Pesquisa]
+---
+
+**LinStat 2026.** Um trabalho com a coautoria de Sergio Arciniegas-Alarcón, membro do SaLLy, foi apresentado na International Conference on Trends and Perspectives in Linear Statistical Inference (LinStat 2026), de 24 a 28 de agosto de 2026, na Universidade de Tecnologia de Poznań, Polônia. O trabalho, *Matrix Reduced-Rank Approximation Through Cross-Validation*, foi feito com Marisol García-Peña, Johannes Forkman e Diego Duarte, e avalia os métodos propostos com simulações e dados reais de interação genótipo × ambiente.
+
+**COMPSTAT 2026.** O diretor do SaLLy, Paulo Canas Rodrigues, participou da 27ª International Conference on Computational Statistics (COMPSTAT 2026), em Atenas, Grécia, de 25 a 28 de agosto de 2026, com a pesquisa do grupo em previsão de séries temporais.

@@ -1,0 +1,48 @@
+---
+title: "Courses and training"
+aliases:
+  - software.html
+description: "Courses in statistics, data science and AI offered by SaLLy for students, companies and public bodies."
+---
+
+SaLLy organises introductory, intermediate and advanced courses in statistics, data science and artificial intelligence, for undergraduate and graduate students and for professionals in the public and private sectors. Courses can be in person or online, and we adapt the content and length to each group. We use R and Python, among other software.
+
+## Topics we offer
+
+These are some examples. We can prepare courses on other topics.
+
+- **Foundations:** R and Python programming for data science, data visualisation, Bayesian statistics, multivariate statistics, high-dimensional data.
+- **Machine learning and AI:** machine learning, deep learning, large language models (LLMs) and generative AI, big data, business intelligence.
+- **Modelling:** time series forecasting, spatio-temporal modelling, quantitative statistical genetics, sports analytics.
+
+## Courses we have taught
+
+- **July 2026. IBC 2026, Seoul, South Korea.** *Large Language Models: Statistical Foundations, Transformer Architectures, and Applications in Biostatistics*, a 7-hour course with 43 participants from many countries. Paulo Canas Rodrigues; notebooks by Matheus Augusto. [News](news/posts/2026-07-16-ibc-2026/index.qmd)
+- **March 2026. Salvador City Comptroller's Office (Controladoria Geral do Município).** *Statistics and Sampling Applied to Auditing*, a 7-hour course for CGM professionals. Paulo Canas Rodrigues. [News](news/posts/2026-11-02-cgm-training/index.qmd)
+- **September 2025. 3rd SaLLy Day, UFBA.** Short courses *Smart solutions for research with LLM APIs*, by Ricardo Rocha, and *Data mining and machine learning with Orange Data Mining*, by Crysttian Paixão (both in Portuguese). [Event](events/sally-day-2025.qmd)
+- **August 2025. Surigao del Norte State University, the Philippines.** *Time Series Forecasting in the Age of AI: From ARIMA to Neural Networks*, a 20-hour course. Paulo Canas Rodrigues.
+- **August 2025. Caraga State University, Butuan, the Philippines.** *From Data to Intelligence: Foundations and Frontiers in Machine Learning and AI*, a 20-hour course. Paulo Canas Rodrigues.
+- **January 2024 and January 2025. AIMS Cameroon.** *High-dimensional Data Analysis*, a 30-hour course in the master's programme of the African Institute for Mathematical Sciences. Paulo Canas Rodrigues.
+- **December 2024. 18th Mathematics Meeting (XVIII Encontro de Matemática), UFBA.** *LaTeX: what is it, what is it for and how to use it?*, a short course by Vanessa Barros de Oliveira.
+- **November 2024. 2nd SaLLy Day, UFBA.** *Turn your PDFs into chatbots: a complete guide to RAG with R and Python*, a short course by Magno T. F. Severino (Insper). [Event](events/sally-day-2024.qmd)
+- **October 2024. Universitas Negeri Yogyakarta, Indonesia.** *Introduction to time series forecasting and ARIMA models*, a 6-hour lecture. Paulo Canas Rodrigues.
+- **August 2024. AIMM 2024, UNICAMP.** A three-day training in AI and machine learning for modelling malaria and other infectious diseases. [Event](events/aimm-2024.qmd)
+- **June 2024. Universitas Sebelas Maret, Surakarta, Indonesia.** *Advanced Time Series Forecasting: Methodology and Applications*, a 4-hour course. Paulo Canas Rodrigues and Winita Sulandari.
+- **June and July 2024. Universitas Islam Indonesia, Yogyakarta, Indonesia.** The courses *Statistical Methods II* and *Trending Topics in Statistics*, and a course on writing scientific papers and research projects. Paulo Canas Rodrigues.
+- **October 2023. 1st SaLLy Day, UFBA.** Short courses *Introduction to unsupervised machine learning: theory and practice*, by Arthur Rios de Azevedo and João Vítor Rocha da Silva, and *Data mining with Orange Data Mining*, by Crysttian Paixão (both in Portuguese). [Event](events/sally-day-2023.qmd)
+
+## Materials {#materials}
+
+We believe in open and reproducible research. The group's code is on [SaLLy's GitHub](https://github.com/SaLLy-laboratory), which also holds the source code of this website.
+
+- [Tutorial with *tidymodels* in R](https://github.com/samarafk/AIMM2024) used at AIMM 2024
+- [AIMM 2024 workshop report](../assets/docs/workshop-report-aimm-2024.pdf) (PDF)
+- [Da Estatística à IA Generativa: construindo pontes entre inferência e algoritmos](../assets/docs/rodriguespc-3rdsallyday.pdf), opening talk by Paulo Canas Rodrigues at the 3rd SaLLy Day (PDF, in Portuguese)
+- [Soluções inteligentes para pesquisa com APIs de LLMs](../assets/docs/ricardo-3rdsallyday.pdf), short course by Ricardo Rocha at the 3rd SaLLy Day (PDF, in Portuguese)
+- SaLLy Day books of abstracts: [2023](../assets/docs/livro-de-resumos-1st-sally-day.pdf), [2024](../assets/docs/livro-de-resumos-2nd-sally-day.pdf) and [2025](../assets/docs/livro-de-resumos-3rd-sally-day.pdf) (PDF, in Portuguese)
+
+SaLLy members who publish a package, the code of a paper or the material of a course can send the link to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+## How to ask for a course
+
+Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com) and tell us the topic, the audience, the number of participants, the format (in person or online) and the dates you have in mind. Some courses are free; others have a registration fee, which depends on the course.

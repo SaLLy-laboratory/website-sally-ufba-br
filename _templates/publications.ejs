@@ -1,0 +1,88 @@
+```{=html}
+<%
+const P = (typeof templateParams !== 'undefined' && templateParams) ? templateParams : {};
+const lang = P.lang || 'pt';
+const TH = lang === 'en'
+  ? {forecasting:'Time series forecasting', ml:'Machine learning', deeplearning:'Deep learning and AI', genai:'Generative AI', bigdata:'Big data', spatiotemporal:'Spatio-temporal modelling', genetics:'Statistical genetics', sports:'Sports analytics'}
+  : {forecasting:'Previsão de séries temporais', ml:'Aprendizado de máquina', deeplearning:'Deep learning e IA', genai:'IA generativa', bigdata:'Big data', spatiotemporal:'Modelagem espaço-temporal', genetics:'Estatística genética', sports:'Análise esportiva'};
+const L = lang === 'en'
+  ? {search:'Search titles, authors or journals', all:'All areas', other:'Other areas', shown:'publications shown', of:'of', none:'No paper from this area is in our list yet.', year:'Year', allyears:'All years'}
+  : {search:'Busque por título, autor ou periódico', all:'Todas as áreas', other:'Outras áreas', shown:'publicações exibidas', of:'de', none:'Ainda não há artigos desta área na nossa lista.', year:'Ano', allyears:'Todos os anos'};
+let list = items.filter(i => i.show !== false);   // only papers in journals indexed in JCR or SCImago
+if (P.theme) list = list.filter(i => (i.themes || []).includes(P.theme));
+list.sort((a,b) => (b.year - a.year) || ((b.featured?1:0) - (a.featured?1:0)) || a.title.localeCompare(b.title));
+if (P.max) list = list.slice(0, P.max);
+const years = [...new Set(list.map(i => i.year))];
+const esc = s => String(s || '').replace(/"/g, '&quot;');
+%>
+<div>
+<% if (P.theme && list.length === 0) { %><p class="text-muted"><%= L.none %></p><% } %>
+<% if (!P.theme) { %>
+<div class="pub-tools" role="search">
+  <input type="search" id="pub-q" placeholder="<%= L.search %>" aria-label="<%= L.search %>">
+  <span class="year-row" role="group" aria-label="<%= L.year %>">
+  <button class="ychip" type="button" data-year="" aria-pressed="true"><%= L.allyears %></button>
+  <% for (const y of years) { %><button class="ychip" type="button" data-year="<%= y %>" aria-pressed="false"><%= y %><span class="yn"><%= list.filter(i => i.year === y).length %></span></button><% } %>
+  </span>
+  <span class="chip-row">
+  <button class="chip" type="button" data-theme="" aria-pressed="true"><%= L.all %></button>
+  <% for (const k of Object.keys(TH)) { %><button class="chip t-<%= k %>" type="button" data-theme="<%= k %>" aria-pressed="false"><span class="theme-dot"></span><%= TH[k] %></button><% } %>
+  <button class="chip t-other" type="button" data-theme="other" aria-pressed="false"><span class="theme-dot"></span><%= L.other %></button>
+  </span>
+</div>
+<p class="pub-count" aria-live="polite"><span id="pub-n"><%= list.length %></span> <%= L.of %> <%= list.length %> <%= L.shown %></p>
+<% } %>
+<% for (const y of years) { %>
+  <% if (!P.theme) { %><h3 class="pub-year" data-year="<%= y %>"><%= y %></h3><% } %>
+  <ul class="pubs">
+  <% for (const item of list.filter(i => i.year === y)) {
+       const link = item.doi ? 'https://doi.org/' + item.doi : (item.url || ''); %>
+    <li class="pub" data-year="<%= y %>" data-themes="<%= (item.themes && item.themes.length ? item.themes : ['other']).join(' ') %>" data-text="<%= esc((item.title + ' ' + item.authors + ' ' + item.venue).toLowerCase()) %>">
+      <% if (link) { %><a class="ti" href="<%= link %>"><%= item.title %></a><% } else { %><span class="ti"><%= item.title %></span><% } %>
+      <span class="au"><%= item.authors %> (<%= item.year %>).</span> <span class="ve"><%= item.venue %></span>
+      <div class="meta">
+        <% if (item.doi) { %><a class="doi" href="https://doi.org/<%= item.doi %>">DOI <%= item.doi %></a><% } %>
+        <% for (const t of (item.themes || [])) { %><span class="theme-tag t-<%= t %>"><span class="theme-dot"></span><%= TH[t] %></span><% } %>
+      </div>
+    </li>
+  <% } %>
+  </ul>
+<% } %>
+</div>
+<% if (!P.theme) { %>
+<script>
+(function () {
+  var q = document.getElementById('pub-q'), ybtns = document.querySelectorAll('.pub-tools .ychip'),
+      chips = document.querySelectorAll('.pub-tools .chip'), n = document.getElementById('pub-n');
+  var theme = '', year = '';
+  function apply() {
+    var text = (q.value || '').toLowerCase().trim(), shown = 0;
+    document.querySelectorAll('li.pub').forEach(function (li) {
+      var ok = (!theme || li.dataset.themes.split(' ').indexOf(theme) >= 0) && (!text || li.dataset.text.indexOf(text) >= 0)
+               && (!year || li.dataset.year === year);
+      li.hidden = !ok; if (ok) shown++;
+    });
+    document.querySelectorAll('h3.pub-year').forEach(function (h) {
+      var any = document.querySelector('li.pub[data-year="' + h.dataset.year + '"]:not([hidden])');
+      h.hidden = !any; h.nextElementSibling.hidden = !any;
+    });
+    n.textContent = shown;
+  }
+  q.addEventListener('input', apply);
+  function setYear(y) {
+    year = y; ybtns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.year === y ? 'true' : 'false'); }); apply();
+  }
+  ybtns.forEach(function (b) { b.addEventListener('click', function () { setYear(b.dataset.year); }); });
+  // a link such as publications.html#2025 opens the list filtered to that year
+  function fromHash() {
+    var h = (location.hash || '').slice(1);
+    if (/^\d{4}$/.test(h) && document.querySelector('.pub-tools .ychip[data-year="' + h + '"]')) setYear(h);
+  }
+  fromHash(); window.addEventListener('hashchange', fromHash);
+  chips.forEach(function (c) { c.addEventListener('click', function () {
+    theme = c.dataset.theme; chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); }); apply();
+  }); });
+})();
+</script>
+<% } %>
+```

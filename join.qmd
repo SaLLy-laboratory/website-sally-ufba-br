@@ -1,0 +1,40 @@
+---
+title: "Junte-se a nós"
+description: "Como participar do SaLLy: iniciação científica, mestrado, doutorado, pós-doutorado e colaborações."
+---
+
+O SaLLy está sempre aberto a pessoas interessadas em estatística, ciência de dados e inteligência artificial. Veja abaixo as formas de participar.
+
+## Estudantes de graduação
+
+Estudantes da UFBA podem fazer iniciação científica e trabalhos de conclusão de curso no SaLLy. Muitos dos nossos estudantes começaram assim.
+
+## Mestrado e doutorado
+
+Orientamos estudantes de mestrado e doutorado, por exemplo no [Programa de Pós-Graduação em Estatística e Ciência de Dados (PGECD)](https://pgecd.ufba.br) e no [Programa de Pós-Graduação em Matemática](https://pgmat.ufba.br), ambos da UFBA e com mestrado e doutorado. Também colaboramos com estudantes de outros programas e instituições, no Brasil e no exterior. Antes de se candidatar, escreva para conversarmos sobre temas possíveis.
+
+## Pós-doutorado
+
+::: {.notice}
+**Chamada aberta para pós-doutorado no SaLLy.** No momento não há bolsa disponível, mas buscaremos ativamente oportunidades de financiamento para os candidatos selecionados. As atividades podem ser feitas na UFBA ou a distância.
+:::
+
+Para se candidatar, envie para [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com):
+
+1. uma carta de apresentação com uma breve biografia e a sua motivação;
+2. um currículo detalhado;
+3. uma proposta de pesquisa com cerca de 1.500 a 2.000 palavras.
+
+A proposta deve ter: título; resumo não técnico (até 250 palavras); problema e objetivo; introdução com revisão da literatura; metodologia; resultados esperados; plano de trabalho com cronograma; possíveis fontes de financiamento; nome dos supervisores propostos; referências.
+
+## Pesquisadores visitantes e colaboradores
+
+Recebemos pesquisadores visitantes e trabalhamos com grupos de pesquisa de outras instituições. Se você tem um projeto em uma das nossas [áreas de pesquisa](research/index.qmd), entre em contato.
+
+## Empresas e órgãos públicos
+
+Veja as páginas de [consultoria](consultancy.qmd) e de [cursos e treinamento](training.qmd).
+
+## Acompanhe o SaLLy
+
+Entre na [lista de e-mails do SaLLy](https://groups.google.com/g/sally-lab) para receber notícias, eventos e oportunidades, e siga o grupo no [LinkedIn](https://www.linkedin.com/company/sally-ufba/) e no [Instagram](https://www.instagram.com/sally.laboratory/).

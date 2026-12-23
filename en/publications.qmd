@@ -1,0 +1,15 @@
+---
+title: "Publications"
+description: "Papers published by members of the Statistical Learning Laboratory (SaLLy), with search and filters by year and research area."
+listing:
+  - id: pubs
+    contents: ../data/publications.yml
+    template: ../_templates/publications.ejs
+    template-params:
+      lang: en
+---
+
+Papers by SaLLy members since 2020 that are on [SaLLy's Google Scholar profile](https://scholar.google.com/citations?user=lF9yHwcAAAAJ), published in journals indexed in the Journal Citation Reports or in SCImago (Scopus), and in the Brazilian Journal of Biometrics. Use the search box, the year or a research area to filter the list. For papers without a DOI, the title opens a Google Scholar search.
+
+::: {#pubs}
+:::

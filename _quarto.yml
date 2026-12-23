@@ -1,0 +1,41 @@
+# Shared settings for both languages. Language-specific menus are in _quarto-pt.yml and _quarto-en.yml.
+# Configurações comuns às duas línguas. Os menus de cada língua estão em _quarto-pt.yml e _quarto-en.yml.
+#
+# Build / Gerar o site:
+#   quarto render --profile pt
+#   quarto render --profile en --no-clean
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "assets/img/**"
+    - "assets/docs/**"
+  post-render: tools/lang-merge.ts
+
+profile:
+  default: pt
+  group: [pt, en]
+
+website:
+  title: "SaLLy"
+  site-url: "https://sally.ufba.br"
+  favicon: assets/img/brand/favicon.png
+  open-graph: true
+  twitter-card: true
+  search:
+    location: navbar
+    type: overlay
+  page-navigation: false
+  back-to-top-navigation: true
+
+format:
+  html:
+    theme: [cosmo, assets/styles.scss]
+    toc: false
+    smooth-scroll: true
+    html-math-method: plain
+    link-external-newwindow: true
+    anchor-sections: false
+    include-after-body: assets/lang-switch.html
+    grid:
+      body-width: 960px

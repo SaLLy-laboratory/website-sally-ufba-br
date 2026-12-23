@@ -1,0 +1,10 @@
+---
+title: "Miriam Sitienei joins SaLLy"
+date: 2026-03-01
+description: "PhD in Biostatistics and Teaching Assistant at AIMS Rwanda."
+categories: [People]
+---
+
+SaLLy welcomes Dr Miriam C. Sitienei, from Kenya, a Teaching Assistant at the African Institute for Mathematical Sciences (AIMS) in Rwanda.
+
+Miriam holds a BSc in Applied Statistics, and an MSc and a PhD in Biostatistics. Her interests include statistical and Bayesian inference, uncertainty quantification and machine learning in public health. She strengthens SaLLy's international network. Meet the [team](../../../people.qmd).

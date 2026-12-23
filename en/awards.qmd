@@ -1,0 +1,48 @@
+---
+title: "Awards and honours"
+description: "Awards and honours received by members of the Statistical Learning Laboratory (SaLLy)."
+---
+
+Awards, honours and recognition received by SaLLy members and for work done in the group. Do you know of one that is missing? Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+## 2026
+
+**1st place, UFBA Undergraduate Research Award (PIBIC/PIBITI), Multidisciplinary category.** F. O. Silva, for the project *Data Science and Spatio-Temporal Modeling and Forecasting for Disasters*, supervised by Paulo Canas Rodrigues.
+
+## 2025
+
+**IBS Distinguished Lecture.** Paulo Canas Rodrigues was invited by the International Biometric Society (IBS) to give a Distinguished Lecture: *From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI*.
+
+**ISI Service Award 2025.** Paulo Canas Rodrigues received the Service Award of the International Statistical Institute (ISI) for chairing the ISI Special Interest Group on Data Science.
+
+**Web of Science Highly Cited Papers.** Three of the group's papers in *Mathematics* were named Web of Science Highly Cited Papers: [forecasting inflation](https://doi.org/10.3390/math13071121) (Iftikhar et al., 2025), [forecasting Bitcoin prices](https://doi.org/10.3390/math12233666) (Qureshi et al., 2024) and [forecasting Brent crude oil prices](https://doi.org/10.3390/math11163548) (Iftikhar et al., 2023).
+
+**Honourable mention, UFBA Best MSc Thesis Award in Exact and Natural Sciences.** Kim Leone Silva, for a thesis on the analysis and forecasting of particulate matter in Minas Gerais with statistical models, neural networks and hybrid models, supervised by Paulo Canas Rodrigues.
+
+## 2024
+
+**1st place, UFBA Best MSc Thesis Award in Exact and Natural Sciences.** Nayguel Costa, for a thesis on deep active learning for seismic facies classification, supervised by Paulo Canas Rodrigues and L. R. Oliveira.
+
+**1st place, Best Poster Award, IX Encontro Baiano de Estatística (EBEST 2024).** Ana Caroline Pinheiro da Cruz, for work on hierarchical forecasting of wildfire hotspots in Brazil.
+
+**ASA Educational Ambassador 2024.** Paulo Canas Rodrigues was selected as a 2024 Educational Ambassador by the Committee on International Relations in Statistics of the American Statistical Association (ASA).
+
+## 2023
+
+**3rd place (tie), Best Poster Award, 1st SaLLy Day.** Arthur Rios de Azevedo, for *MDM: package development and applications*, and João Vítor Rocha da Silva, for work on efficiency in the NBA with machine learning and time series analysis.
+
+## 2022
+
+**Outstanding Paper Award, Crop Science Society of America (December 2022).** CSSA Division Outstanding Paper Award for Rodrigues et al., *Crop Science*, 2021 ([doi:10.1002/csc2.20476](https://doi.org/10.1002/csc2.20476)). The award looks at how the paper advanced knowledge, and at its clarity, originality and impact.
+
+**2nd best poster, 4th Conference on Statistics and Data Science (1–3 December 2022).** Silva, J. V. R. and Rodrigues, P. C.: *Different faces of defense: studying the National Basketball Association's (NBA) defensive positions*.
+
+**3rd best poster, 4th Conference on Statistics and Data Science (1–3 December 2022).** Solci, C. C., Reisen, V. A. and Rodrigues, P. C.: *Robust local bootstrap for stationary time series with missing data*.
+
+## 2021
+
+**1st place, IASC Data Analysis Competition 2021 (May 2021).** Pimentel, J., Bulhões, R., Mesquita, V. and Rodrigues, P. C.: *Spatio-temporal modelling of Brazilian wildfires*. International Association for Statistical Computing ([results](https://iasc-isi.org/2021/05/26/results-of-the-iasc-data-analysis-competition-2021/)).
+
+## 2019
+
+**Best Paper Award, ICW-Telkomnika (19–20 November 2019).** Sulandari, W., Subanar, Suhartono, Utami, H., Lee, M. H. and Rodrigues, P. C.: *SSA-based hybrid forecasting models and applications*. 2nd International Conference and Workshop on Telecommunication, Computing, Electrical, Electronics and Control.

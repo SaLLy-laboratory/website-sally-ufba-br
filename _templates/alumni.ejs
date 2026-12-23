@@ -1,0 +1,12 @@
+```{=html}
+<%
+// Former members: name only, linked to Lattes or a personal website when we have one.
+// Ex-membros: só o nome, com link para o Lattes ou para um site pessoal quando houver.
+const list = items.slice().sort((a,b) => a.name.localeCompare(b.name, 'pt'));
+%>
+<ul class="alumni-list">
+<% for (const item of list) { const l = (item.links || {}); const url = l.lattes || l.website; %>
+  <li><% if (url) { %><a href="<%= url %>"><%= item.name %></a><% } else { %><%= item.name %><% } %></li>
+<% } %>
+</ul>
+```

@@ -1,0 +1,10 @@
+---
+title: "Luana Azevêdo faz estágio de doutorado na Universidade do Porto"
+date: 2026-09-01
+description: "Bolsa CAPES para sete meses de pesquisa em Portugal, de setembro de 2026 a março de 2027."
+categories: [Estudantes, Pesquisa]
+---
+
+Luana Lúcia Alves de Azevêdo, membro do SaLLy e doutoranda do Programa de Pós-Graduação em Estatística e Ciência de Dados (PGECD/UFBA), recebeu uma bolsa da CAPES para um estágio de doutorado de sete meses, de setembro de 2026 a março de 2027.
+
+Na Faculdade de Economia da Universidade do Porto, Luana trabalha com Paula Brito e Paulo Teles no projeto *Spatio-Temporal Analysis and Clustering of Interval Time Series for Environmental Data in Brazil*, sobre análise espaço-temporal e agrupamento de séries temporais intervalares com dados ambientais.

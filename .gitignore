@@ -1,0 +1,6 @@
+/_site/
+/.quarto/
+/_freeze/
+**/*.quarto_ipynb
+.DS_Store
+Thumbs.db

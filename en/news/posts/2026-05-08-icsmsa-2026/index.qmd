@@ -1,0 +1,10 @@
+---
+title: "Paulo Canas Rodrigues gives a keynote at ICSMSA 2026 in the Philippines"
+date: 2026-05-08
+description: "Statistics and artificial intelligence at the 4th International Conference on Statistical Modelling and Software Applications."
+categories: [Events]
+---
+
+SaLLy’s director, Paulo Canas Rodrigues, was a keynote speaker at the 4th International Conference on Statistical Modelling and Software Applications (ICSMSA), organised by PARSSU-Mindanao with Caraga State University in Butuan City, Philippines, on 7 and 8 May 2026.
+
+The talk was about the links between statistics and artificial intelligence, a central topic of SaLLy's new [generative AI](../../../research/generative-ai.qmd) area.
