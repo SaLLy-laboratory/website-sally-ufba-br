@@ -157,7 +157,7 @@ h1.hero-h1 { font-size: 2.7rem; font-weight: 700; margin: .4rem 0 .6rem; line-he
   border-image-source: linear-gradient($sally-mist, $sally-mist);
   border-image-slice: 0 fill; border-image-width: 0; border-image-outset: 0 100vmax;
 }
-.about-logo { display: block; width: 100%; max-width: 400px; height: auto; margin: .4rem 0 1.4rem; }
+.about-logo { display: block; width: 100%; max-width: 420px; height: auto; margin: .2rem 0 1.2rem; border-radius: 10px; }
 .facts { display: flex; flex-wrap: wrap; gap: 2.5rem; margin: .5rem 0 0; }
 .facts div { font-size: .95rem; color: #3c4256; }
 .facts strong { display: block; font-size: 1.9rem; font-weight: 700; color: $sally-ink; font-variant-numeric: tabular-nums; }
