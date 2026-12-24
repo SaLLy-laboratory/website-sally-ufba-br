@@ -1,7 +1,7 @@
 ---
 pagetitle: "Statistical Learning Laboratory"
 description: "A hub for research, training and consultancy in statistics, data science and artificial intelligence."
-image: ../assets/img/brand/logo-sally-social.png
+image: ../assets/img/brand/logo-sally-share.png
 listing:
   - id: chart
     contents: ../data/publications.yml

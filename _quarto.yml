@@ -37,5 +37,8 @@ format:
     link-external-newwindow: true
     anchor-sections: false
     include-after-body: assets/lang-switch.html
+    # the site has only a light theme: ask browsers not to darken it (Chrome respects this; Samsung Internet may not)
+    include-in-header:
+      text: '<meta name="color-scheme" content="only light">'
     grid:
       body-width: 960px
