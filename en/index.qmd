@@ -96,6 +96,11 @@ Genotype × environment interaction, heritability, QTLs and association studies,
 Statistics and machine learning applied to data on players, teams and competitions, with studies on the NBA.
 :::
 
+::: {.theme-row .t-gender}
+### [Gender equality, women’s empowerment and social inclusion](research/gender-equality.qmd)
+Gender relations, women’s empowerment, gender-based violence and social inclusion, studied with qualitative and mixed methods.
+:::
+
 :::
 
 ::: {.band}

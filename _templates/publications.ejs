@@ -3,8 +3,8 @@
 const P = (typeof templateParams !== 'undefined' && templateParams) ? templateParams : {};
 const lang = P.lang || 'pt';
 const TH = lang === 'en'
-  ? {forecasting:'Time series forecasting', ml:'Machine learning', deeplearning:'Deep learning and AI', genai:'Generative AI', bigdata:'Big data', spatiotemporal:'Spatio-temporal modelling', genetics:'Statistical genetics', sports:'Sports analytics'}
-  : {forecasting:'Previsão de séries temporais', ml:'Aprendizado de máquina', deeplearning:'Deep learning e IA', genai:'IA generativa', bigdata:'Big data', spatiotemporal:'Modelagem espaço-temporal', genetics:'Estatística genética', sports:'Análise esportiva'};
+  ? {forecasting:'Time series forecasting', ml:'Machine learning', deeplearning:'Deep learning and AI', genai:'Generative AI', bigdata:'Big data', spatiotemporal:'Spatio-temporal modelling', genetics:'Statistical genetics', sports:'Sports analytics', gender:'Gender equality, women’s empowerment and social inclusion'}
+  : {forecasting:'Previsão de séries temporais', ml:'Aprendizado de máquina', deeplearning:'Deep learning e IA', genai:'IA generativa', bigdata:'Big data', spatiotemporal:'Modelagem espaço-temporal', genetics:'Estatística genética', sports:'Análise esportiva', gender:'Igualdade de gênero, empoderamento das mulheres e inclusão social'};
 const L = lang === 'en'
   ? {search:'Search titles, authors or journals', all:'All areas', other:'Other areas', shown:'publications shown', of:'of', none:'No paper from this area is in our list yet.', year:'Year', allyears:'All years'}
   : {search:'Busque por título, autor ou periódico', all:'Todas as áreas', other:'Outras áreas', shown:'publicações exibidas', of:'de', none:'Ainda não há artigos desta área na nossa lista.', year:'Ano', allyears:'Todos os anos'};
@@ -26,7 +26,7 @@ const esc = s => String(s || '').replace(/"/g, '&quot;');
   </span>
   <span class="chip-row">
   <button class="chip" type="button" data-theme="" aria-pressed="true"><%= L.all %></button>
-  <% for (const k of Object.keys(TH)) { %><button class="chip t-<%= k %>" type="button" data-theme="<%= k %>" aria-pressed="false"><span class="theme-dot"></span><%= TH[k] %></button><% } %>
+  <% for (const k of Object.keys(TH).filter(k => list.some(i => (i.themes || []).includes(k)))) { %><button class="chip t-<%= k %>" type="button" data-theme="<%= k %>" aria-pressed="false"><span class="theme-dot"></span><%= TH[k] %></button><% } %>
   <button class="chip t-other" type="button" data-theme="other" aria-pressed="false"><span class="theme-dot"></span><%= L.other %></button>
   </span>
 </div>

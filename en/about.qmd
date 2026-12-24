@@ -22,7 +22,7 @@ Our motto is **transforming data into knowledge**.
 
 ## What we do
 
-- **Research:** we develop and apply statistical and machine learning methods in [eight areas](research/index.qmd).
+- **Research:** we develop and apply statistical and machine learning methods in [nine areas](research/index.qmd).
 - **Training:** we supervise undergraduate and graduate students and offer [courses](training.qmd) for students and professionals.
 - **Consultancy:** we help researchers, companies and public bodies to analyse their data ([consultancy](consultancy.qmd)).
 - **Events:** we organise [SaLLy Day](events/index.qmd), training events and seminars.

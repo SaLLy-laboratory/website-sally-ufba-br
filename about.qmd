@@ -22,7 +22,7 @@ Nosso lema é **transformar dados em conhecimento**.
 
 ## O que fazemos
 
-- **Pesquisa:** desenvolvemos e aplicamos métodos estatísticos e de aprendizado de máquina em [oito áreas](research/index.qmd).
+- **Pesquisa:** desenvolvemos e aplicamos métodos estatísticos e de aprendizado de máquina em [nove áreas](research/index.qmd).
 - **Formação:** orientamos estudantes de graduação e pós-graduação e oferecemos [cursos](training.qmd) para estudantes e profissionais.
 - **Consultoria:** ajudamos pesquisadores, empresas e órgãos públicos a analisar os seus dados ([consultoria](consultancy.qmd)).
 - **Eventos:** organizamos o [SaLLy Day](events/index.qmd), treinamentos e seminários.

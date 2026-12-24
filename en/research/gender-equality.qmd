@@ -1,0 +1,41 @@
+---
+title: "Gender equality, women’s empowerment and social inclusion"
+description: "Gender relations, women’s empowerment and social inclusion, studied with qualitative and mixed methods."
+listing:
+  - id: team
+    contents: ../../data/people.yml
+    template: ../../_templates/people.ejs
+    template-params:
+      lang: en
+      root: "../../"
+      theme: gender
+      compact: true
+      showRole: true
+---
+
+::: {.theme-row .t-gender}
+We study gender relations, women’s empowerment and social inclusion. We bring together qualitative and mixed-methods research with SaLLy’s statistics and data science, with attention to governance and sustainable development.
+:::
+
+## What we study
+
+- Gender relations and women’s empowerment.
+- Gender-based violence.
+- Family dynamics.
+- Social inclusion, migration and diaspora.
+- Gender-responsive governance and sustainable development.
+
+## How we work
+
+Qualitative and mixed-methods research, which we combine with the group’s statistics and data science.
+
+## Team
+
+Team leader: Zareen Nishaat Beebeejaun-Muslum.
+
+::: {#team}
+:::
+
+Would you like to collaborate in this area? Write to [sally.laboratory@gmail.com](mailto:sally.laboratory@gmail.com).
+
+[All research areas](index.qmd)
