@@ -135,3 +135,7 @@ Universidades com acordo de cooperação com o SaLLy e empresa parceira.
 [![](assets/img/brand/logo-snsu.png){alt="Surigao del Norte State University (SNSU), Filipinas"}](https://snsu.edu.ph/)
 ![](assets/img/brand/ppv-consultoria.png){alt="PPV Consultoria"}
 :::
+
+```{=html}
+<div class="flag-counter"><a href="https://s01.flagcounter.com/more/YZku/"><img src="https://s01.flagcounter.com/count2/YZku/bg_FFFFFF/txt_000000/border_CCCCCC/columns_5/maxflags_50/viewers_1/labels_0/pageviews_1/flags_1/percent_0/" alt="Flag Counter: visitantes do site por país" loading="lazy"></a></div>
+```

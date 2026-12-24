@@ -157,6 +157,9 @@ h1.hero-h1 { font-size: 2.7rem; font-weight: 700; margin: .4rem 0 .6rem; line-he
   border-image-source: linear-gradient($sally-mist, $sally-mist);
   border-image-slice: 0 fill; border-image-width: 0; border-image-outset: 0 100vmax;
 }
+// visitor counter at the end of the home page, as on the old site
+.flag-counter { text-align: center; margin: 2.5rem 0 .5rem; }
+.flag-counter img { max-width: 100%; height: auto; }
 .about-logo { display: block; width: 100%; max-width: 420px; height: auto; margin: .2rem 0 1.2rem; border-radius: 10px; }
 .facts { display: flex; flex-wrap: wrap; gap: 2.5rem; margin: .5rem 0 0; }
 .facts div { font-size: .95rem; color: #3c4256; }
