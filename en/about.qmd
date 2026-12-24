@@ -16,13 +16,13 @@ For news, events and opportunities, join the [SaLLy mailing list](https://groups
 
 ## About SaLLy
 
-![](../assets/img/brand/logo-sally.png){.about-logo alt="SaLLy logo, Statistical Learning Laboratory"}
+![](../assets/img/brand/SaLLy-logo-retangular.png){.about-logo alt="SaLLy logo, Statistical Learning Laboratory"}
 
 The **Statistical Learning Laboratory (SaLLy)** is a hub for research, training and consultancy in statistics, data science and artificial intelligence. It was created in 2020 at the Federal University of Bahia (UFBA) in Salvador, Brazil, and brings together the research group of Prof. Paulo Canas Rodrigues, with collaborators and students from Brazil and other countries.
 
 Our motto is **transforming data into knowledge**.
 
-To use the SaLLy logo, download the [file with all versions](../assets/img/brand/SaLLy-logo.zip) (ZIP with SVG and PNG: horizontal, square, dark background and one colour).
+SaLLy logo, on a white background: [rectangular](../assets/img/brand/SaLLy-logo-retangular.png) and [square](../assets/img/brand/SaLLy-logo-quadrado.png).
 
 ## What we do
 
