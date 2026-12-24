@@ -373,7 +373,23 @@
   themes: [forecasting]
   bio_pt: 'Professora (Senior Lecturer) de Estatística na Universidade de Maurício, doutora em Estatística pela Universiti Teknologi MARA (Malásia). Fez pós-doutorado no SaLLy (2023–2024). Interesses de pesquisa: bioestatística e psicometria.'
   bio_en: 'Senior Lecturer in Statistics at the University of Mauritius, with a PhD in Statistics from Universiti Teknologi MARA, Malaysia. Postdoctoral researcher at SaLLy (2023–2024). Research interests: biostatistics and psychometrics.'
-  links: {}
+  links: {email: z.jannoo@uom.ac.mu}
+  check: 'E-mail from the University of Mauritius list of academic staff (uom.ac.mu, research themes PDF), Dec 2026.'
+
+- id: zareen-nishaat-beebeejaun-muslum
+  name: Zareen Nishaat Beebeejaun-Muslum
+  group: collaborator
+  role_pt: Colaboradora
+  role_en: Collaborator
+  institution: Mahatma Gandhi Institute
+  country: MU
+  origin: MU
+  photo: zareen-nishaat-beebeejaun-muslum.jpg
+  themes: []
+  bio_pt: 'Professora (Senior Lecturer) de Sociologia no Departamento de Estudos Mauricianos e de Área do Mahatma Gandhi Institute (MGI), em Maurício, e ex-diretora da Escola de Estudos Mauricianos e de Área. Interesses de pesquisa: relações de gênero, empoderamento das mulheres, violência de gênero, dinâmicas familiares, inclusão social, migração e diáspora, governança com perspectiva de gênero, desenvolvimento sustentável e pesquisa qualitativa e de métodos mistos.'
+  bio_en: 'Senior Lecturer in Sociology at the Department of Mauritian and Area Studies, Mahatma Gandhi Institute (MGI), Mauritius, and former Head of the School of Mauritian and Area Studies. Research interests: gender relations, women’s empowerment, gender-based violence, family dynamics, social inclusion, migration and diaspora studies, gender-responsive governance, sustainable development, and qualitative and mixed-methods research.'
+  links: {email: z.beebeejaun@mgi.ac.mu, orcid: 'https://orcid.org/0009-0004-7678-8102', scholar: 'https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=beebeejaun+muslum+zareen&btnG=', linkedin: 'https://www.linkedin.com/in/beebeejaun-zareen-217939a2', researchgate: 'https://www.researchgate.net/profile/Beebeejaun-Muslum-Zareen-Nishaat'}
+  check: 'New member (Paulo, Dec 2026), collaborator from Mauritius. The Google Scholar link is a search, as sent; replace it with her profile if she has one.'
 
 - id: ana-carolina-andrade
   name: Ana Carolina Andrade

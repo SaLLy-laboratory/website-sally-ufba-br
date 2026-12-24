@@ -1,6 +1,6 @@
 /*-- scss:defaults --*/
-// SaLLy identity: the five viridis colours of the logo's stacked bars.
-// Identidade do SaLLy: as cinco cores viridis das barras do logotipo.
+// SaLLy identity: the five viridis colours of the logo (the bands of the brain's right half).
+// Identidade do SaLLy: as cinco cores viridis do logotipo (as faixas da metade direita do cérebro).
 $sally-purple: #440154;   // machine learning & AI
 $sally-blue:   #3b528b;   // time series forecasting
 $sally-teal:   #21918c;   // spatio-temporal modelling
@@ -68,7 +68,7 @@ main.content { padding-bottom: 2rem; }
   }
   .navbar-brand-container, .navbar-brand { flex-shrink: 0; }
   .navbar-brand { margin-right: .6rem; }
-  .navbar-brand img { max-height: 34px; }
+  .navbar-brand img { max-height: 38px; }
   .nav-link { font-weight: 500; white-space: nowrap; }
   // links to e-mail, Google Scholar, LinkedIn, Instagram and GitHub: one row, always visible
   .quarto-navbar-tools, .quarto-navbar-tools.tools-wide {
@@ -309,7 +309,7 @@ h1.hero-h1 { font-size: 2.7rem; font-weight: 700; margin: .4rem 0 .6rem; line-he
 // small phones: keep logo, icons and search on one line
 @media (max-width: 575.98px) {
   .navbar .navbar-brand { margin-right: .2rem; }
-  .navbar .navbar-brand img { max-height: 28px; }
+  .navbar .navbar-brand img { max-height: 30px; }
   .navbar .quarto-navbar-tools { margin-left: 0; }
   .navbar .quarto-navbar-tools .quarto-navigation-tool { padding: .2rem .2rem !important; font-size: .95rem; }
   .navbar #quarto-search { margin-left: 0; }
