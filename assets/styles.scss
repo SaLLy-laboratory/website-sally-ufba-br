@@ -148,7 +148,14 @@ h1.hero-h1 { font-size: 2.7rem; font-weight: 700; margin: .4rem 0 .6rem; line-he
 
 // ---------- home: sections ----------
 // full-width grey band without horizontal scrolling
-.band { background: $sally-mist; box-shadow: 0 0 0 100vmax $sally-mist; clip-path: inset(0 -100vmax); margin: 2.5rem 0; padding: 1.6rem 0; }
+// full-width grey band: border-image paints the colour beyond the text column without a scrollbar
+// (the old box-shadow + clip-path trick showed grey bars over the text in some phone browsers)
+.band {
+  background: $sally-mist; margin: 2.5rem 0; padding: 1.6rem 0;
+  border-image-source: linear-gradient($sally-mist, $sally-mist);
+  border-image-slice: 0 fill; border-image-width: 0; border-image-outset: 0 100vmax;
+}
+.about-logo { display: block; width: 100%; max-width: 400px; height: auto; margin: .4rem 0 1.4rem; }
 .facts { display: flex; flex-wrap: wrap; gap: 2.5rem; margin: .5rem 0 0; }
 .facts div { font-size: .95rem; color: #3c4256; }
 .facts strong { display: block; font-size: 1.9rem; font-weight: 700; color: $sally-ink; font-variant-numeric: tabular-nums; }
