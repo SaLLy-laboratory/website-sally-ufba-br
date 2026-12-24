@@ -1,9 +1,9 @@
 ---
 title: "Pesquisa"
-description: "As nove áreas de pesquisa do SaLLy, da previsão de séries temporais e da IA generativa à estatística genética e à igualdade de gênero."
+description: "As oito áreas de pesquisa do SaLLy, da previsão de séries temporais à IA generativa e à estatística genética."
 ---
 
-A pesquisa no SaLLy combina **novos métodos** e **aplicações a problemas reais**. Trabalhamos em nove áreas, que muitas vezes se cruzam. Cada área tem coordenadores, estudantes e colaboradores de várias instituições.
+A pesquisa no SaLLy combina **novos métodos** e **aplicações a problemas reais**. Trabalhamos em oito áreas, que muitas vezes se cruzam. Cada área tem coordenadores, estudantes e colaboradores de várias instituições.
 
 ::: {.theme-rows}
 ::: {.theme-row .t-forecasting}
@@ -60,13 +60,6 @@ Interação genótipo × ambiente, herdabilidade, QTLs e estudos de associação
 Estatística e aprendizado de máquina aplicados a dados de jogadores, equipes e competições, com estudos sobre a NBA.
 
 *Coordenação: João Vítor Rocha da Silva.*
-:::
-
-::: {.theme-row .t-gender}
-### [Igualdade de gênero, empoderamento das mulheres e inclusão social](gender-equality.qmd)
-Relações de gênero, empoderamento das mulheres, violência de gênero e inclusão social, estudados com métodos qualitativos e mistos.
-
-*Coordenação: Zareen Nishaat Beebeejaun-Muslum.*
 :::
 
 :::

@@ -92,11 +92,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 
 // ---------- theme colours (used for tags, bars and research rows) ----------
-// nine research areas: the five logo colours plus four added for deep learning, generative AI,
-// big data and gender equality (always shown next to the area's name, never colour alone)
+// eight research areas: the five logo colours plus three added for deep learning, generative AI
+// and big data (always shown next to the area's name, never colour alone)
 $themes: (forecasting: $sally-blue, ml: $sally-purple, deeplearning: #a3479c, genai: #e8605a,
-          bigdata: #f5a524, spatiotemporal: $sally-teal, genetics: $sally-green, sports: $sally-yellow,
-          gender: #3f9fd8);
+          bigdata: #f5a524, spatiotemporal: $sally-teal, genetics: $sally-green, sports: $sally-yellow);
 @each $name, $col in $themes {
   .t-#{$name} { --t: #{$col}; }
 }

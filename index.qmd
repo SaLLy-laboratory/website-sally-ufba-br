@@ -96,11 +96,6 @@ Interação genótipo × ambiente, herdabilidade, QTLs e estudos de associação
 Estatística e aprendizado de máquina aplicados a dados de jogadores, equipes e competições, com estudos sobre a NBA.
 :::
 
-::: {.theme-row .t-gender}
-### [Igualdade de gênero, empoderamento das mulheres e inclusão social](research/gender-equality.qmd)
-Relações de gênero, empoderamento das mulheres, violência de gênero e inclusão social, estudados com métodos qualitativos e mistos.
-:::
-
 :::
 
 ::: {.band}

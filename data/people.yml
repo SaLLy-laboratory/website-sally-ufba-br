@@ -3,7 +3,7 @@
 # Um registro por pessoa. O site monta todas as listas de pessoas a partir deste arquivo.
 #
 # group: director | leader | postdoc | phd | msc | undergrad | collaborator | alumni
-# themes: forecasting | ml | deeplearning | genai | bigdata | spatiotemporal | genetics | sports | gender
+# themes: forecasting | ml | deeplearning | genai | bigdata | spatiotemporal | genetics | sports
 # leads: the research areas a person coordinates (shown on the People page and the research pages)
 # country: two-letter code of the country where the person is based (BR, PT, DE, ...). The home page counts countries from this field.
 # origin: two-letter code of the person's country of origin, shown as a flag next to the name (a list for two, e.g. [CU, BR]).
@@ -275,22 +275,6 @@
   links: {email: n.mamodekhan@uom.ac.mu, orcid: 'https://orcid.org/0000-0002-9125-7121', linkedin: 'https://mu.linkedin.com/in/naushad-mamode-khan-48300522a', researchgate: 'https://www.researchgate.net/profile/Naushad-Mamode-Khan', scholar: 'https://scholar.google.com/citations?user=qSaXsW8AAAAJ'}
   leads: [forecasting]
 
-- id: zareen-nishaat-beebeejaun-muslum
-  name: Zareen Nishaat Beebeejaun-Muslum
-  group: leader
-  role_pt: Coordenadora de pesquisa
-  role_en: Research team leader
-  institution: Mahatma Gandhi Institute
-  country: MU
-  origin: ''
-  photo: zareen-nishaat-beebeejaun-muslum.jpg
-  themes: [gender]
-  bio_pt: 'Professora (Senior Lecturer) de Sociologia no Departamento de Estudos Mauricianos e de Área do Mahatma Gandhi Institute (MGI), em Maurício, e ex-diretora da Escola de Estudos Mauricianos e de Área. Interesses de pesquisa: relações de gênero, empoderamento das mulheres, violência de gênero, dinâmicas familiares, inclusão social, migração e diáspora, governança com perspectiva de gênero, desenvolvimento sustentável e pesquisa qualitativa e de métodos mistos.'
-  bio_en: 'Senior Lecturer in Sociology at the Department of Mauritian and Area Studies, Mahatma Gandhi Institute (MGI), Mauritius, and former Head of the School of Mauritian and Area Studies. Research interests: gender relations, women’s empowerment, gender-based violence, family dynamics, social inclusion, migration and diaspora studies, gender-responsive governance, sustainable development, and qualitative and mixed-methods research.'
-  links: {email: z.beebeejaun@mgi.ac.mu, orcid: 'https://orcid.org/0009-0004-7678-8102', scholar: 'https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=beebeejaun+muslum+zareen&btnG=', linkedin: 'https://www.linkedin.com/search/results/people/?keywords=Beebeejaun%20zareen', researchgate: 'https://www.researchgate.net/search/researcher?q=Beebeejaun-Muslum%20ZAREEN%20NISHAAT'}
-  leads: [gender]
-  check: 'New member (Paulo, Dec 2026). Country of origin not confirmed: ask Paulo before adding a flag. Scholar, LinkedIn and ResearchGate links are searches, as sent; replace with profile links if she has them.'
-
 - id: rahim-mahmoudvand
   name: Rahim Mahmoudvand
   group: collaborator
@@ -390,6 +374,21 @@
   bio_pt: 'Professora (Senior Lecturer) de Estatística na Universidade de Maurício, doutora em Estatística pela Universiti Teknologi MARA (Malásia). Fez pós-doutorado no SaLLy (2023–2024). Interesses de pesquisa: bioestatística e psicometria.'
   bio_en: 'Senior Lecturer in Statistics at the University of Mauritius, with a PhD in Statistics from Universiti Teknologi MARA, Malaysia. Postdoctoral researcher at SaLLy (2023–2024). Research interests: biostatistics and psychometrics.'
   links: {}
+
+- id: zareen-nishaat-beebeejaun-muslum
+  name: Zareen Nishaat Beebeejaun-Muslum
+  group: collaborator
+  role_pt: Colaboradora
+  role_en: Collaborator
+  institution: Mahatma Gandhi Institute
+  country: MU
+  origin: MU
+  photo: zareen-nishaat-beebeejaun-muslum.jpg
+  themes: []
+  bio_pt: 'Professora (Senior Lecturer) de Sociologia no Departamento de Estudos Mauricianos e de Área do Mahatma Gandhi Institute (MGI), em Maurício, e ex-diretora da Escola de Estudos Mauricianos e de Área. Interesses de pesquisa: relações de gênero, empoderamento das mulheres, violência de gênero, dinâmicas familiares, inclusão social, migração e diáspora, governança com perspectiva de gênero, desenvolvimento sustentável e pesquisa qualitativa e de métodos mistos.'
+  bio_en: 'Senior Lecturer in Sociology at the Department of Mauritian and Area Studies, Mahatma Gandhi Institute (MGI), Mauritius, and former Head of the School of Mauritian and Area Studies. Research interests: gender relations, women’s empowerment, gender-based violence, family dynamics, social inclusion, migration and diaspora studies, gender-responsive governance, sustainable development, and qualitative and mixed-methods research.'
+  links: {email: z.beebeejaun@mgi.ac.mu, orcid: 'https://orcid.org/0009-0004-7678-8102', scholar: 'https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=beebeejaun+muslum+zareen&btnG=', linkedin: 'https://www.linkedin.com/in/beebeejaun-zareen-217939a2', researchgate: 'https://www.researchgate.net/profile/Beebeejaun-Muslum-Zareen-Nishaat'}
+  check: 'New member (Paulo, Dec 2026), collaborator from Mauritius. The Google Scholar link is a search, as sent; replace it with her profile if she has one.'
 
 - id: ana-carolina-andrade
   name: Ana Carolina Andrade

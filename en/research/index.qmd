@@ -1,9 +1,9 @@
 ---
 title: "Research"
-description: "SaLLy's nine research areas, from time series forecasting and generative AI to statistical genetics and gender equality."
+description: "SaLLy's eight research areas, from time series forecasting to generative AI and statistical genetics."
 ---
 
-Research at SaLLy combines **new methods** and **applications to real problems**. We work in nine areas, which often overlap. Each area has team leaders, students and collaborators from several institutions.
+Research at SaLLy combines **new methods** and **applications to real problems**. We work in eight areas, which often overlap. Each area has team leaders, students and collaborators from several institutions.
 
 ::: {.theme-rows}
 ::: {.theme-row .t-forecasting}
@@ -60,13 +60,6 @@ Genotype × environment interaction, heritability, QTLs and association studies,
 Statistics and machine learning applied to data on players, teams and competitions, with studies on the NBA.
 
 *Team leader: João Vítor Rocha da Silva.*
-:::
-
-::: {.theme-row .t-gender}
-### [Gender equality, women’s empowerment and social inclusion](gender-equality.qmd)
-Gender relations, women’s empowerment, gender-based violence and social inclusion, studied with qualitative and mixed methods.
-
-*Team leader: Zareen Nishaat Beebeejaun-Muslum.*
 :::
 
 :::
