@@ -373,7 +373,8 @@
   themes: [forecasting]
   bio_pt: 'Professora (Senior Lecturer) de Estatística na Universidade de Maurício, doutora em Estatística pela Universiti Teknologi MARA (Malásia). Fez pós-doutorado no SaLLy (2023–2024). Interesses de pesquisa: bioestatística e psicometria.'
   bio_en: 'Senior Lecturer in Statistics at the University of Mauritius, with a PhD in Statistics from Universiti Teknologi MARA, Malaysia. Postdoctoral researcher at SaLLy (2023–2024). Research interests: biostatistics and psychometrics.'
-  links: {}
+  links: {email: z.jannoo@uom.ac.mu}
+  check: 'E-mail from the University of Mauritius list of academic staff (uom.ac.mu, research themes PDF), Dec 2026.'
 
 - id: zareen-nishaat-beebeejaun-muslum
   name: Zareen Nishaat Beebeejaun-Muslum
